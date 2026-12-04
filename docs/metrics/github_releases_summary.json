@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "ready",
-  "latestSnapshotDate": "2026-12-03",
-  "currentTotalDownloads": 2010,
+  "latestSnapshotDate": "2026-12-04",
+  "currentTotalDownloads": 2017,
   "milestoneThresholds": [
     100,
     250,
@@ -12,20 +12,20 @@
     5000,
     10000
   ],
-  "gainSincePreviousSnapshot": 11,
-  "gain7Days": 57,
-  "gain30Days": 318,
-  "averageDaily7Days": 8.142857142857142,
-  "averageDaily30Days": 10.6,
+  "gainSincePreviousSnapshot": 7,
+  "gain7Days": 59,
+  "gain30Days": 325,
+  "averageDaily7Days": 8.428571428571429,
+  "averageDaily30Days": 10.833333333333334,
   "trackedRepositoryCount": 2,
   "trackedReleaseCount": 4,
   "repositories": [
     {
       "repo": "uxillary/font-size-tweak",
       "label": "FontSize Tweak",
-      "downloads": 1989,
-      "gain7": 55,
-      "gain30": 312
+      "downloads": 1996,
+      "gain7": 57,
+      "gain30": 319
     },
     {
       "repo": "uxillary/maintenance-goblin",
@@ -43,7 +43,7 @@
       "tag": "v1.1.0",
       "publishedAt": "2026-08-26T00:35:59Z",
       "prerelease": false,
-      "downloads": 928
+      "downloads": 935
     },
     {
       "id": "uxillary/font-size-tweak#233617246",
@@ -96,7 +96,7 @@
       "release": "uxillary/font-size-tweak#376794812",
       "name": "FontSizeTweak.exe",
       "size": 19864943,
-      "downloads": 742
+      "downloads": 749
     },
     {
       "id": "uxillary/font-size-tweak#233617246#274204651",
@@ -134,16 +134,16 @@
   "topRepository": {
     "repo": "uxillary/font-size-tweak",
     "label": "FontSize Tweak",
-    "downloads": 1989,
-    "gain7": 55,
-    "gain30": 312
+    "downloads": 1996,
+    "gain7": 57,
+    "gain30": 319
   },
   "fastestGrowingRepository": {
     "repo": "uxillary/font-size-tweak",
     "label": "FontSize Tweak",
-    "downloads": 1989,
-    "gain7": 55,
-    "gain30": 312
+    "downloads": 1996,
+    "gain7": 57,
+    "gain30": 319
   },
   "highestDownloadedRelease": {
     "id": "uxillary/font-size-tweak#233617246",
@@ -169,12 +169,12 @@
     "tag": "v1.1.0",
     "publishedAt": "2026-08-26T00:35:59Z",
     "prerelease": false,
-    "downloads": 928
+    "downloads": 935
   },
   "milestones": {
     "latestAchieved": 1000,
     "next": 2500,
-    "progressPercent": 67.3
+    "progressPercent": 67.8
   },
   "daily": [
     {
@@ -508,6 +508,10 @@
     {
       "date": "2026-12-03",
       "downloads": 11
+    },
+    {
+      "date": "2026-12-04",
+      "downloads": 7
     }
   ]
 }
