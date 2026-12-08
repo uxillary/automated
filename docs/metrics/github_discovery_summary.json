@@ -6,7 +6,7 @@
       "projectId": "font-size-tweak",
       "label": "FontSize Tweak",
       "repository": "uxillary/font-size-tweak",
-      "latestObservationDate": "2026-12-07",
+      "latestObservationDate": "2026-12-08",
       "latestDailyViews": null,
       "latestDailyUniqueVisitors": null,
       "latestDailyClones": null,
@@ -16,10 +16,6 @@
       "currentSubscribers": 1,
       "views7Days": null,
       "uniqueVisitorsDaily7Days": [
-        {
-          "date": "2026-12-01",
-          "uniqueVisitors": 6
-        },
         {
           "date": "2026-12-02",
           "uniqueVisitors": 1
@@ -39,14 +35,14 @@
         {
           "date": "2026-12-06",
           "uniqueVisitors": 4
+        },
+        {
+          "date": "2026-12-07",
+          "uniqueVisitors": 3
         }
       ],
       "clones7Days": null,
       "uniqueClonersDaily7Days": [
-        {
-          "date": "2026-12-01",
-          "uniqueCloners": 6
-        },
         {
           "date": "2026-12-02",
           "uniqueCloners": 2
@@ -66,12 +62,16 @@
         {
           "date": "2026-12-06",
           "uniqueCloners": 24
+        },
+        {
+          "date": "2026-12-07",
+          "uniqueCloners": 10
         }
       ],
       "availableHistoryStart": "2026-09-10",
-      "availableHistoryEnd": "2026-12-07",
+      "availableHistoryEnd": "2026-12-08",
       "coverage": {
-        "observations": 89,
+        "observations": 90,
         "daysWithViews": 6,
         "daysWithClones": 6,
         "expectedDaysIn7DayWindow": 7,
@@ -84,7 +84,7 @@
       "projectId": "maintenance-goblin",
       "label": "Maintenance Goblin",
       "repository": "uxillary/maintenance-goblin",
-      "latestObservationDate": "2026-12-07",
+      "latestObservationDate": "2026-12-08",
       "latestDailyViews": null,
       "latestDailyUniqueVisitors": null,
       "latestDailyClones": null,
@@ -94,10 +94,6 @@
       "currentSubscribers": 1,
       "views7Days": null,
       "uniqueVisitorsDaily7Days": [
-        {
-          "date": "2026-12-01",
-          "uniqueVisitors": 0
-        },
         {
           "date": "2026-12-02",
           "uniqueVisitors": 0
@@ -117,14 +113,14 @@
         {
           "date": "2026-12-06",
           "uniqueVisitors": 1
+        },
+        {
+          "date": "2026-12-07",
+          "uniqueVisitors": 1
         }
       ],
       "clones7Days": null,
       "uniqueClonersDaily7Days": [
-        {
-          "date": "2026-12-01",
-          "uniqueCloners": 9
-        },
         {
           "date": "2026-12-02",
           "uniqueCloners": 14
@@ -144,12 +140,16 @@
         {
           "date": "2026-12-06",
           "uniqueCloners": 0
+        },
+        {
+          "date": "2026-12-07",
+          "uniqueCloners": 2
         }
       ],
       "availableHistoryStart": "2026-09-10",
-      "availableHistoryEnd": "2026-12-07",
+      "availableHistoryEnd": "2026-12-08",
       "coverage": {
-        "observations": 89,
+        "observations": 90,
         "daysWithViews": 6,
         "daysWithClones": 6,
         "expectedDaysIn7DayWindow": 7,
