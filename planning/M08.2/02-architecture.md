@@ -1,5 +1,7 @@
 # Proposed information architecture
 
+Owner clarification, 9 December 2026: this architecture/interaction direction is provisionally accepted. Its shell dimensions and prototype styling are starting points, not final visual approval. The current production dashboard is the primary aesthetic reference; apply the updated [design specification](03-design-system.md) and [future visual acceptance gate](06-roadmap.md). M08.3 remains a data-foundation milestone with no production GUI redesign.
+
 ## Shared shell
 
 Use a compact 208px sidebar, a 64px header and one content scroll area. Navigation: Overview, Projects, Discovery & SEO, YouTube, Activity, Sources. Preferences lives in the sidebar footer. A future separate private application provides Revenue; a public lock/description may explain availability but must never preload private data. Keep the current dashboard reachable until parity is accepted.
@@ -23,6 +25,8 @@ Persist theme (dark/light/system), density, default range, pinned projects and r
 | Revenue (private, future) | What was earned after fees/refunds? | Authenticated cash/revenue definitions, currencies, refunds, fees and reconciliation. Private project/product mapping. No public totals by default. |
 
 KPI contract: label, value+unit, source, scope, observation date, coverage and compatible comparison. A period gain and a lifetime total must never share an unlabeled number. Totals can be summed only when definitions and project membership agree. Do not sum unique counts across days/projects/channels. A project with two editions sharing a repository counts that repository once in portfolio aggregates.
+
+Prioritise visual communication in every view: compact metric summaries, meaningful icons, coloured series, sparklines, progress, achievements and comparative graphics. Keep detailed definitions/methodology in accessible tooltips, disclosures and source-information panels. Important data-quality warnings remain visible beside the affected metrics. Preserve the current dashboard's visual richness and reward cues while making growth, new records, milestones and activity immediately noticeable without excessive gamification.
 
 ## Data pipeline proposal
 

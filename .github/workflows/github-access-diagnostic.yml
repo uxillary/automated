@@ -1,0 +1,44 @@
+name: GitHub Tracker Access Diagnostic
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-access-diagnostic
+  cancel-in-progress: false
+
+jobs:
+  diagnose:
+    if: github.event_name == 'workflow_dispatch' && github.repository == 'uxillary/automated'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout reviewed revision
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify diagnostic safety with mocked providers
+        run: node --test tests/github_access_diagnostic.test.cjs
+
+      - name: Read-only endpoint checks and collector dry runs
+        env:
+          API_GITHUB: ${{ secrets.API_GITHUB }}
+          METRICS_GITHUB_TOKEN: ${{ secrets.METRICS_GITHUB_TOKEN }}
+        run: node scripts/github_access_diagnostic.cjs
+
+      - name: Verify checkout was not modified
+        if: always()
+        run: |
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+
+      # Intentionally no schedule, artifact upload, commit, push or Pages deployment.

@@ -1,0 +1,644 @@
+{
+  "browser": "Isolated headless Microsoft Edge, Playwright, localhost only",
+  "checks": [
+    {
+      "name": "Overview wider portfolio",
+      "pass": true
+    },
+    {
+      "name": "Dark desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": [
+          {
+            "width": 790.484375,
+            "height": 225.53125
+          }
+        ]
+      }
+    },
+    {
+      "name": "Date filter heatmap",
+      "pass": true
+    },
+    {
+      "name": "Keyboard chart inspection",
+      "pass": true
+    },
+    {
+      "name": "github renders",
+      "pass": true
+    },
+    {
+      "name": "github desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "charts": [
+          {
+            "width": 751.328125,
+            "height": 210
+          }
+        ]
+      }
+    },
+    {
+      "name": "github desktop fixed square heatmap",
+      "pass": true
+    },
+    {
+      "name": "discovery renders",
+      "pass": true
+    },
+    {
+      "name": "discovery desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": [
+          {
+            "width": 751.328125,
+            "height": 210
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects renders",
+      "pass": true
+    },
+    {
+      "name": "projects desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": [
+          {
+            "width": 751.328125,
+            "height": 210
+          }
+        ]
+      }
+    },
+    {
+      "name": "publishing renders",
+      "pass": true
+    },
+    {
+      "name": "publishing desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": [
+          {
+            "width": 1158,
+            "height": 275.21875
+          },
+          {
+            "width": 1158,
+            "height": 275.21875
+          }
+        ]
+      }
+    },
+    {
+      "name": "market renders",
+      "pass": true
+    },
+    {
+      "name": "market desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": []
+      }
+    },
+    {
+      "name": "trackers renders",
+      "pass": true
+    },
+    {
+      "name": "trackers desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": []
+      }
+    },
+    {
+      "name": "activity renders",
+      "pass": true
+    },
+    {
+      "name": "activity desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "charts": []
+      }
+    },
+    {
+      "name": "activity desktop fixed square heatmap",
+      "pass": true
+    },
+    {
+      "name": "sources renders",
+      "pass": true
+    },
+    {
+      "name": "sources desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": []
+      }
+    },
+    {
+      "name": "settings renders",
+      "pass": true
+    },
+    {
+      "name": "settings desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": []
+      }
+    },
+    {
+      "name": "Project search filters registry",
+      "pass": true
+    },
+    {
+      "name": "Private tracker cannot be activated",
+      "pass": true
+    },
+    {
+      "name": "Tracker hide changes view",
+      "pass": true
+    },
+    {
+      "name": "Tracker show restores history",
+      "pass": true
+    },
+    {
+      "name": "Optional market tracker actual history",
+      "pass": true
+    },
+    {
+      "name": "YouTube source-specific all range",
+      "pass": true
+    },
+    {
+      "name": "Empty channel cohort unavailable",
+      "pass": true
+    },
+    {
+      "name": "YouTube dark desktop no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "heat": [],
+        "charts": [
+          {
+            "width": 1158,
+            "height": 275.21875
+          },
+          {
+            "width": 1122,
+            "height": 266.671875
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reported cohort disables channel inference",
+      "pass": true
+    },
+    {
+      "name": "YouTube metric/mode/overlays update",
+      "pass": true
+    },
+    {
+      "name": "Individual channel focus updates selection",
+      "pass": true
+    },
+    {
+      "name": "Release/asset details retained",
+      "pass": true
+    },
+    {
+      "name": "GitHub total mode",
+      "pass": true
+    },
+    {
+      "name": "GitHub avg mode",
+      "pass": true
+    },
+    {
+      "name": "GitHub daily mode",
+      "pass": true
+    },
+    {
+      "name": "Daily uniqueness has explicit separate resource scope",
+      "pass": true
+    },
+    {
+      "name": "Project pin changes",
+      "pass": true
+    },
+    {
+      "name": "Tracker hidden overview headline cards",
+      "pass": true
+    },
+    {
+      "name": "Density preference persists",
+      "pass": true
+    },
+    {
+      "name": "Sidebar collapses",
+      "pass": true
+    },
+    {
+      "name": "Light mobile overview no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "heat": [],
+        "charts": [
+          {
+            "width": 340,
+            "height": 224.515625
+          }
+        ]
+      }
+    },
+    {
+      "name": "Light mobile youtube no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "heat": [],
+        "charts": [
+          {
+            "width": 340,
+            "height": 288.671875
+          }
+        ]
+      }
+    },
+    {
+      "name": "Light mobile projects no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "heat": [],
+        "charts": [
+          {
+            "width": 336,
+            "height": 218
+          }
+        ]
+      }
+    },
+    {
+      "name": "Light mobile publishing no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "heat": [],
+        "charts": [
+          {
+            "width": 340,
+            "height": 288.671875
+          },
+          {
+            "width": 340,
+            "height": 288.671875
+          }
+        ]
+      }
+    },
+    {
+      "name": "Light mobile trackers no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "heat": [],
+        "charts": []
+      }
+    },
+    {
+      "name": "Light mobile discovery no horizontal page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "heat": [],
+        "charts": [
+          {
+            "width": 336,
+            "height": 218
+          }
+        ]
+      }
+    },
+    {
+      "name": "No remote requests",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No browser runtime errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "screenshots": [
+    "overview-dark-desktop.png",
+    "youtube-dark-desktop.png",
+    "overview-light-mobile.png"
+  ],
+  "nativeZoom": {
+    "status": "HOLD — native browser zoom unavailable through headless keyboard; manual 200% check required",
+    "before": {
+      "width": 1440,
+      "dpr": 1
+    },
+    "after": {
+      "width": 1440,
+      "dpr": 1
+    }
+  }
+}

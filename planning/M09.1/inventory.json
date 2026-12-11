@@ -1,0 +1,386 @@
+{
+  "asOf": "2026-12-10",
+  "workflows": [
+    {
+      "file": "blog-post-count.yml",
+      "name": "Blog Post Total Counter",
+      "schedules": [
+        "0 */12 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "github-discovery-metrics.yml",
+      "name": "GitHub Discovery Metrics",
+      "schedules": [
+        "11 4 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "github-lifetime-stats.yml",
+      "name": "GitHub Lifetime Stats",
+      "schedules": [
+        "23 2 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "github-release-metrics.yml",
+      "name": "GitHub Release Metrics",
+      "schedules": [
+        "41 2 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "update-project-previews.yml",
+      "name": "Update project previews",
+      "schedules": [
+        "17 3 * * 1"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "update-stats.yml",
+      "name": "Update Stats",
+      "schedules": [
+        "0 */6 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "video-count.yml",
+      "name": "YouTube Video Count",
+      "schedules": [
+        "0 */24 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "xmr-btc.yml",
+      "name": "XMR-BTC Price Tracker",
+      "schedules": [
+        "0 8,14,20 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "youtube-metrics.yml",
+      "name": "YouTube Metrics (Derived)",
+      "schedules": [
+        "7 2 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "youtube-summed.yml",
+      "name": "YouTube Combined Stats (Summed)",
+      "schedules": [
+        "0 */24 * * *"
+      ],
+      "health": "unknown"
+    },
+    {
+      "file": "youtube.yml",
+      "name": "YouTube Combined Stats",
+      "schedules": [
+        "0 */24 * * *"
+      ],
+      "health": "unknown"
+    }
+  ],
+  "datasets": [
+    {
+      "source": "youtube/youtube-history.csv",
+      "sourceRows": 3007,
+      "observations": 2992,
+      "firstObservation": "2025-06-08",
+      "lastObservation": "2026-12-08",
+      "diagnostics": {
+        "invalidDates": 0,
+        "unavailableValues": 0
+      }
+    },
+    {
+      "source": "docs/youtube/youtube-history-sum.csv",
+      "sourceRows": 2879,
+      "observations": 2874,
+      "firstObservation": "2025-07-04",
+      "lastObservation": "2026-12-08",
+      "diagnostics": {
+        "invalidDates": 0,
+        "unavailableValues": 0
+      }
+    },
+    {
+      "source": "docs/youtube/youtube-history-summed.csv",
+      "sourceRows": 524,
+      "observations": 524,
+      "firstObservation": "2025-07-03",
+      "lastObservation": "2026-12-08"
+    },
+    {
+      "source": "docs/blog-total.csv",
+      "sourceRows": 969,
+      "observations": 486,
+      "firstObservation": "2025-08-10",
+      "lastObservation": "2026-12-08"
+    },
+    {
+      "source": "data/xmr-btc/history.csv",
+      "sourceRows": 1574,
+      "observations": 550,
+      "firstObservation": "2025-06-03",
+      "lastObservation": "2026-12-08"
+    }
+  ],
+  "github": {
+    "releaseSnapshots": 88,
+    "discoveryObservations": 180,
+    "first": "2026-09-10",
+    "last": "2026-12-08"
+  },
+  "counters": {
+    "repositories": {
+      "schemaVersion": 1,
+      "source": "docs/repos.txt",
+      "scope": "public owner repository count",
+      "unit": "repositories",
+      "value": 67,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    },
+    "rollingContributions": {
+      "schemaVersion": 1,
+      "source": "docs/contributions.txt",
+      "scope": "GraphQL default contribution window, not lifetime",
+      "unit": "contributions",
+      "value": 4569,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    },
+    "lifetimeContributions": {
+      "schemaVersion": 1,
+      "source": "docs/lifetime-contributions.txt",
+      "scope": "authenticated owner lifetime contribution-calendar total",
+      "unit": "contributions",
+      "value": 9499,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    },
+    "lifetimeDownloads": {
+      "schemaVersion": 1,
+      "source": "docs/release-downloads.txt",
+      "scope": "current release assets in all owned non-fork repositories, not tracked-only",
+      "unit": "downloads",
+      "value": 2043,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    },
+    "videoCount": {
+      "schemaVersion": 1,
+      "source": "docs/video-count.txt",
+      "scope": "last raw channel-date aggregate",
+      "unit": "videos",
+      "value": 499,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    },
+    "subscribers": {
+      "schemaVersion": 1,
+      "source": "docs/total-subscribers.txt",
+      "scope": "summed snapshot channel aggregate",
+      "unit": "subscribers",
+      "value": 824,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    },
+    "blogTotal": {
+      "schemaVersion": 1,
+      "source": "docs/blog-total.txt",
+      "scope": "combined configured blog counters",
+      "unit": "posts",
+      "value": 41,
+      "observedAt": null,
+      "collectedAt": null,
+      "freshness": "unknown",
+      "availability": "available"
+    }
+  },
+  "thumbnails": [
+    {
+      "slug": "404cache",
+      "name": "404cache",
+      "configuredUrl": "https://infinite-curios.pages.dev",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-09-29T18:59:39.312Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/404cache.webp"
+    },
+    {
+      "slug": "hex-labs",
+      "name": "Hex Labs",
+      "configuredUrl": "https://hex-labs.pages.dev",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-10-05T10:29:20.300Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/hex-labs.webp"
+    },
+    {
+      "slug": "virtual-stock-market",
+      "name": "Virtual Stock Market",
+      "configuredUrl": "https://404cache.pages.dev",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-12-07T13:30:27.677Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/virtual-stock-market.webp"
+    },
+    {
+      "slug": "youtube-tracker",
+      "name": "YouTube Channel Tracker",
+      "configuredUrl": "https://uxillary.github.io/automated/",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-12-07T13:30:29.999Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/youtube-tracker.webp"
+    },
+    {
+      "slug": "clipsift",
+      "name": "ClipSift",
+      "configuredUrl": "https://uxillary.github.io/clipsift/",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-11-09T11:35:52.683Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/clipsift.webp"
+    },
+    {
+      "slug": "get-optimized",
+      "name": "Get Optimized",
+      "configuredUrl": "https://get-optimized.pages.dev",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-10-12T10:52:48.676Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/get-optimized.webp"
+    },
+    {
+      "slug": "maintenance-goblin",
+      "name": "Maintenance Goblin",
+      "configuredUrl": "https://uxillary.github.io/maintenance-goblin/",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-09-29T12:46:39.610Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/maintenance-goblin.webp"
+    },
+    {
+      "slug": "font-size-tweak",
+      "name": "Font Size Tweak",
+      "configuredUrl": "https://uxillary.github.io/font-size-tweak/",
+      "canonicalVerified": false,
+      "status": "success",
+      "capturedAt": "2026-12-07T13:30:38.320Z",
+      "retainedImage": true,
+      "image": "../../generated/project-previews/font-size-tweak.webp"
+    },
+    {
+      "slug": "astrogenesis",
+      "name": "Astrogenesis",
+      "configuredUrl": "https://astrogenesis.wiki",
+      "canonicalVerified": false,
+      "status": "failed",
+      "capturedAt": null,
+      "retainedImage": true,
+      "image": "../../generated/project-previews/astrogenesis.webp"
+    }
+  ],
+  "enrichedRows": 524,
+  "provenance": [
+    {
+      "file": "docs/metrics/github_releases_history.json",
+      "sha256": "a1831de90efa8e0553584debdcdc5d008d0ed6e7cbe565881964656ecba9b6c2"
+    },
+    {
+      "file": "docs/metrics/github_discovery_history.json",
+      "sha256": "f452c8332f359a090d8233b60c3eb559eb25700cee9acc91d87fd44c12088751"
+    },
+    {
+      "file": "youtube/youtube-history.csv",
+      "sha256": "352f761225ae7a926d7f14e0c10698b3594f48fc76d4c2d3ea4d4569b5c81807"
+    },
+    {
+      "file": "docs/youtube/youtube-history-sum.csv",
+      "sha256": "2dd8fbe457df573b344bdb4d7a0e1930a80a5d2b8bae373efc35af600e9fbd85"
+    },
+    {
+      "file": "docs/youtube/youtube-history-summed.csv",
+      "sha256": "db0f32a7e601e927b21b2369b43b1c595b4a419a6ac1d5bef23b297d73375b94"
+    },
+    {
+      "file": "docs/metrics/youtube_enriched.csv",
+      "sha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7"
+    },
+    {
+      "file": "docs/metrics/youtube_summary.json",
+      "sha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35"
+    },
+    {
+      "file": "data/xmr-btc/history.csv",
+      "sha256": "38c2203c0944d7ccfd3a9831426ceea7f82fc21e8b81ccc26549c9078d47468c"
+    },
+    {
+      "file": "docs/blog-total.csv",
+      "sha256": "3c34c8a22d668a5b411c2d1c9e6a38091363011f66cda7751b268aedfdb0190e"
+    },
+    {
+      "file": "generated/project-previews/manifest.json",
+      "sha256": "9610d6bb891bca6647833fa5ca904e9ac7acbd1bd798e21147f1756877bef998"
+    },
+    {
+      "file": "docs/repos.txt",
+      "sha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+    },
+    {
+      "file": "docs/contributions.txt",
+      "sha256": "0b592c692713048fb10a6bce270a9e83557d469c7d9c8e4766a6356ea5f89452"
+    },
+    {
+      "file": "docs/lifetime-contributions.txt",
+      "sha256": "bc13b93fa1102736cf1f7458e6ef7b5841fe43145e7a4689c39bb7dfbefdac0b"
+    },
+    {
+      "file": "docs/release-downloads.txt",
+      "sha256": "189e0648059c1c8177d87748d393909bdd475a8b11f21d2cc1edf13463b25bb7"
+    },
+    {
+      "file": "docs/video-count.txt",
+      "sha256": "0b231e6276c80498fc00f64b619c255a79c9a7eeaa68ade2c7e871923fc5e397"
+    },
+    {
+      "file": "docs/total-subscribers.txt",
+      "sha256": "ef1de58fa9beaabbe5d9344615cd7c52bdf52c059911f055d3c191fd494fb9f3"
+    },
+    {
+      "file": "docs/blog-total.txt",
+      "sha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9"
+    }
+  ]
+}

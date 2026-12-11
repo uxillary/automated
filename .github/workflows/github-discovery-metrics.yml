@@ -26,7 +26,12 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Validate project registry and legacy mappings
+        run: node scripts/metrics/registry.js
+
       - name: Collect GitHub discovery metrics
+        id: collect
+        continue-on-error: true # Persist safe endpoint health even when every endpoint fails.
         env:
           METRICS_GITHUB_TOKEN: ${{ secrets.METRICS_GITHUB_TOKEN }}
         run: node scripts/github_discovery_metrics.js
@@ -35,7 +40,7 @@ jobs:
         run: |
           node -e "JSON.parse(require('fs').readFileSync('docs/metrics/github_discovery_history.json'))"
           node -e "JSON.parse(require('fs').readFileSync('docs/metrics/github_discovery_summary.json'))"
-          node --test tests/github_discovery_metrics.test.js tests/github_release_metrics.test.js
+          node --test tests/data_foundation.test.js tests/github_discovery_metrics.test.js tests/github_release_metrics.test.js
 
       - name: Commit and push if changed
         run: |
@@ -49,3 +54,7 @@ jobs:
           git commit -m "Update GitHub discovery metrics [skip ci]"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Report collection failure after preserving health
+        if: steps.collect.outcome == 'failure'
+        run: exit 1

@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "activationApproved": false,
+  "github": { "enabled": false, "profileId": null, "includeTraffic": false, "lookbackDays": 29 },
+  "cloudflare": { "enabled": false, "sites": [], "from": null, "to": null },
+  "searchConsole": { "enabled": false, "sites": [], "from": null, "to": null }
+}

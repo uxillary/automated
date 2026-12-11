@@ -1,0 +1,985 @@
+{
+  "capturedAt": "2026-12-10T06:21:16.356Z",
+  "files": [
+    {
+      "file": ".github/workflows/blog-post-count.yml",
+      "sha256": "40038bfd9bc607d48dd62af917450c893b7c5ba4a99792b603b38aef06edd86c"
+    },
+    {
+      "file": ".github/workflows/github-discovery-metrics.yml",
+      "sha256": "dbc072d33da94d820d8c7314840b10c4f39f18eddb052db3242cef9f8543f433"
+    },
+    {
+      "file": ".github/workflows/github-lifetime-stats.yml",
+      "sha256": "a419a01feb68465126836d633ecf789bcf25c37e752b50c0a696bcfd115c943d"
+    },
+    {
+      "file": ".github/workflows/github-release-metrics.yml",
+      "sha256": "ddf6f6bc3bf0a74672d38c32bdfa129b32ba11b498620714a1dbc33645b7137b"
+    },
+    {
+      "file": ".github/workflows/update-project-previews.yml",
+      "sha256": "a688122168c095d12bb2391b2589a497240b347ef660407adac8e2c8dc9ebad9"
+    },
+    {
+      "file": ".github/workflows/update-stats.yml",
+      "sha256": "4d7a614c75cd04715a4de477ac4fc5d2a2d37f8237d3d8e51745e70b129c550b"
+    },
+    {
+      "file": ".github/workflows/video-count.yml",
+      "sha256": "371d978c77e06e3e15aad240f1b877531b98f2bb84e029ad4a5b242bd3f11ba5"
+    },
+    {
+      "file": ".github/workflows/xmr-btc.yml",
+      "sha256": "2a4911c846ba27c3000f66396c49c67f7007ba2d44c56cf8c44880c3e712c146"
+    },
+    {
+      "file": ".github/workflows/youtube-metrics.yml",
+      "sha256": "2501f36a1bba1ff9098f6162a7a56d1d6fca89611e4dd4e7afef6a6d107208e3"
+    },
+    {
+      "file": ".github/workflows/youtube-summed.yml",
+      "sha256": "e743f21ef261377e24c8b2f833b372d2fe718e14b1207b21a636e073158ce9fc"
+    },
+    {
+      "file": ".github/workflows/youtube.yml",
+      "sha256": "b32861c993622806b4a72e3fca076d86f72afcfd5a6b195417c793392e2e8790"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "f81df5e251a559d2d4f0d1d2c6231e89121e8391ba5fb85de08ef8abe4650980"
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "92644847e51f811d1663bf73158414891c12af51e20a0c9523013be07e79b17d"
+    },
+    {
+      "file": "README.md",
+      "sha256": "acc1c6bf146c03580d7db6fb08c8e2d89a29f64bacdd110aa2ca092670d06379"
+    },
+    {
+      "file": "data/metrics/youtube_enriched.csv",
+      "sha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7"
+    },
+    {
+      "file": "data/metrics/youtube_summary.json",
+      "sha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35"
+    },
+    {
+      "file": "data/project-previews.json",
+      "sha256": "04772b4300d31f122c894809d3dd34bef62d8b824fac6697d412da0edf1052fd"
+    },
+    {
+      "file": "data/project-registry.json",
+      "sha256": "583f6d854876169429d77b16e2f466b342d321e05cedf5844abba9979fbb6c77"
+    },
+    {
+      "file": "data/project-registry.schema.json",
+      "sha256": "4e1505c793ff79eb05667479d32a7ab3fbd334f269ea9fd6eaae57db6ea907de"
+    },
+    {
+      "file": "data/xmr-btc/history.csv",
+      "sha256": "38c2203c0944d7ccfd3a9831426ceea7f82fc21e8b81ccc26549c9078d47468c"
+    },
+    {
+      "file": "data/xmr-btc/xmr-btc.json",
+      "sha256": "7f7c9f3feeb911f072d115e7b9749b6d463931b63be3b4a4a13a2e6e0c7c2684"
+    },
+    {
+      "file": "docs/blog-total.csv",
+      "sha256": "3c34c8a22d668a5b411c2d1c9e6a38091363011f66cda7751b268aedfdb0190e"
+    },
+    {
+      "file": "docs/blog-total.txt",
+      "sha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9"
+    },
+    {
+      "file": "docs/contributions.txt",
+      "sha256": "0b592c692713048fb10a6bce270a9e83557d469c7d9c8e4766a6356ea5f89452"
+    },
+    {
+      "file": "docs/css/brand.css",
+      "sha256": "bdbdafd6d6df82526b9e4fdf2a16d91a3f97cbcb3aedf5f759a009fb2dd60365"
+    },
+    {
+      "file": "docs/css/dashboard.css",
+      "sha256": "fb0ce95174aea24ab665e7467d232457b70500269fe007eb900258602460f47a"
+    },
+    {
+      "file": "docs/css/github-releases.css",
+      "sha256": "33ce41c83bc4216c9849ec29393744154c16df251f9cd8b5d05801912c22f92c"
+    },
+    {
+      "file": "docs/css/modern-stats.css",
+      "sha256": "6f714949de149a617b158056623975c57406fedce7c1f4ec9aef157197ea4ce6"
+    },
+    {
+      "file": "docs/css/stats.css",
+      "sha256": "5dd9db6a7080b33371f8800605ffd5fadeba80a800c7ade3a2bf185313c8c3af"
+    },
+    {
+      "file": "docs/index.html",
+      "sha256": "b6722cf971962ed33ba5e6d1bc1a65e7af0257e02b1528cf14aed29242a47e70"
+    },
+    {
+      "file": "docs/js/activity-pulse.js",
+      "sha256": "5f45cce4ee4036d513dbf2f6468c2b94ed2c101f2e0d0353060e9b5ea46ec42e"
+    },
+    {
+      "file": "docs/js/dashboard-controls.js",
+      "sha256": "431adb21d31f0411389748c27858411cccbd327f4a49ec04865f19ee441bb731"
+    },
+    {
+      "file": "docs/js/github-patterns.js",
+      "sha256": "7e68bc41f8d488319f51d4fca736f73ba2085cc8aaa22e21f23b623fe1d977b4"
+    },
+    {
+      "file": "docs/js/github-releases.js",
+      "sha256": "caafea0288180ca8662981ebf4eb03e27a230b1b6789b86ac9cdeada5a9e707e"
+    },
+    {
+      "file": "docs/js/while-away.js",
+      "sha256": "93e7eecc3fd2fa0053a0dc7640f4b10446de83ee859a3f10bbf19704bdfde481"
+    },
+    {
+      "file": "docs/js/yt-insights.js",
+      "sha256": "dc4c0cc49a1db7713c8767ceaba868c7368d4cddaa7d2589a0c2be0fcacdefd3"
+    },
+    {
+      "file": "docs/js/yt-metrics-card.js",
+      "sha256": "8277af4f3adf117c2c505393fb9620718b71300104461ff5f1602df0f8119b5b"
+    },
+    {
+      "file": "docs/js/yt-overlays.js",
+      "sha256": "78622daf63a3d4db7123502b5f16530100f4af32e97bdba5abdfd1b229476511"
+    },
+    {
+      "file": "docs/lifetime-contributions.txt",
+      "sha256": "bc13b93fa1102736cf1f7458e6ef7b5841fe43145e7a4689c39bb7dfbefdac0b"
+    },
+    {
+      "file": "docs/metrics/github_discovery_history.json",
+      "sha256": "f452c8332f359a090d8233b60c3eb559eb25700cee9acc91d87fd44c12088751"
+    },
+    {
+      "file": "docs/metrics/github_discovery_summary.json",
+      "sha256": "c1bb0bc5968348f0240fbeefe7e60b6b7f656a0229461cf6ba4d45f4e98aaf2d"
+    },
+    {
+      "file": "docs/metrics/github_releases_history.json",
+      "sha256": "a1831de90efa8e0553584debdcdc5d008d0ed6e7cbe565881964656ecba9b6c2"
+    },
+    {
+      "file": "docs/metrics/github_releases_summary.json",
+      "sha256": "4ae7acdd7aae3502a0d8d982d5d8483761b7bcbcb222a00f98304c1e1337adc4"
+    },
+    {
+      "file": "docs/metrics/youtube_enriched.csv",
+      "sha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7"
+    },
+    {
+      "file": "docs/metrics/youtube_summary.json",
+      "sha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35"
+    },
+    {
+      "file": "docs/release-downloads.txt",
+      "sha256": "189e0648059c1c8177d87748d393909bdd475a8b11f21d2cc1edf13463b25bb7"
+    },
+    {
+      "file": "docs/repos.txt",
+      "sha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+    },
+    {
+      "file": "docs/research/M08_DATA_SOURCE_AUDIT.md",
+      "sha256": "420fe59f5cd4be8e18bc6a20c3db108d530e2e3a123fc1e0ac5b2a92f500b2b1"
+    },
+    {
+      "file": "docs/total-subscribers.txt",
+      "sha256": "ef1de58fa9beaabbe5d9344615cd7c52bdf52c059911f055d3c191fd494fb9f3"
+    },
+    {
+      "file": "docs/video-count.txt",
+      "sha256": "0b231e6276c80498fc00f64b619c255a79c9a7eeaa68ade2c7e871923fc5e397"
+    },
+    {
+      "file": "docs/xmr-btc.json",
+      "sha256": "250baed4cb656f9f07c38ce403b2dc9ff36c66e87094cd1158e0f9ee6b00b079"
+    },
+    {
+      "file": "docs/youtube-sum.json",
+      "sha256": "9d9dce969721e700b86c0ce5ed32ed26f19a8979fdb258506d3d518d815b5467"
+    },
+    {
+      "file": "docs/youtube.json",
+      "sha256": "aa1c45c18a536a69fcf204f68bca65f6bbe17b8b53cce3372963505e7bd492b0"
+    },
+    {
+      "file": "docs/youtube/youtube-history-sum.csv",
+      "sha256": "2dd8fbe457df573b344bdb4d7a0e1930a80a5d2b8bae373efc35af600e9fbd85"
+    },
+    {
+      "file": "docs/youtube/youtube-history-summed.csv",
+      "sha256": "db0f32a7e601e927b21b2369b43b1c595b4a419a6ac1d5bef23b297d73375b94"
+    },
+    {
+      "file": "fetch_total_posts.py",
+      "sha256": "3ec4766d2175b6da97a264bdd2f5f7e3c707cb15b18c60ba3e46570911be787c"
+    },
+    {
+      "file": "generated/project-previews/404cache.webp",
+      "sha256": "d2d6918a74160e9dbe7fb2d1da42e22b389ed0d0f7e8226b3fbef1517b0c7fe6"
+    },
+    {
+      "file": "generated/project-previews/astrogenesis.webp",
+      "sha256": "dd5b8c5387ea0821a92e556ae440c4a831cfd48595768c08397ece5f0f4fa97f"
+    },
+    {
+      "file": "generated/project-previews/clipsift.webp",
+      "sha256": "91c6fd0ce916738e81a7ab15b9db56c223d5783149140dc8f98b4b3155f663e1"
+    },
+    {
+      "file": "generated/project-previews/font-size-tweak.webp",
+      "sha256": "11c0acf0f3bc307c1f801f6303537d4b3ddbf1fab654ac383e338f5603ce4918"
+    },
+    {
+      "file": "generated/project-previews/get-optimized.webp",
+      "sha256": "b68f5abc0ddd03e5ba900859fa736b8d7b59e45e5c7bc328c0e30bb1019d82e6"
+    },
+    {
+      "file": "generated/project-previews/hex-labs.webp",
+      "sha256": "e093bfd7ebc78715a66061c167af7dad698cb709de61685bf2a9b8e8d72d7821"
+    },
+    {
+      "file": "generated/project-previews/maintenance-goblin.webp",
+      "sha256": "ede648edbe8f5e6d732f675b516b00c22461258e670c519b78e95e10395dd016"
+    },
+    {
+      "file": "generated/project-previews/manifest.json",
+      "sha256": "9610d6bb891bca6647833fa5ca904e9ac7acbd1bd798e21147f1756877bef998"
+    },
+    {
+      "file": "generated/project-previews/virtual-stock-market.webp",
+      "sha256": "6eda2acbb6695e9d1a464635f42db791f44d81c4e239de933e0ae0b079b0e3ff"
+    },
+    {
+      "file": "generated/project-previews/youtube-tracker.webp",
+      "sha256": "4def5e48fa6b0c2187735b8fe9c1d5e5d05025dfc73a5ae21d02de55d2f0955f"
+    },
+    {
+      "file": "meta-prompts/create a token-efficient Codex context architecture prompt.md",
+      "sha256": "48b8af938041631f0bcc1ccc0514f1a54467bbf48cb4c5d369b74665f0509332"
+    },
+    {
+      "file": "meta-prompts/interactive-visual-discovery-workshop.md",
+      "sha256": "a291c6f0e406a6e3e284ddd5849063a2518fefa5d1e4be54a0cf4d9871ae8579"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "6e99bbccc79b4ac8220df84557770249bf81d8d35c1448f2859f527d9707fb49"
+    },
+    {
+      "file": "package.json",
+      "sha256": "00c707ce91a987091d8370ec82ee7e7fa83f3fd10ff483072d5c530a17ffc1d1"
+    },
+    {
+      "file": "planning/M08.2/01-current-audit.md",
+      "sha256": "6627a6a7d0c190ebc68d7cbb93e8bff58a9f440b23b4354ff4b65d64857da028"
+    },
+    {
+      "file": "planning/M08.2/02-architecture.md",
+      "sha256": "a0da7ff92f699eae8a98580de422a0bcab9fbb65cbb0cc14e8b97bea17329c4b"
+    },
+    {
+      "file": "planning/M08.2/03-design-system.md",
+      "sha256": "e3f62acbeefa0acabb9d5e598c697382e32379960035d685b299c99c3d8923b8"
+    },
+    {
+      "file": "planning/M08.2/04-data-sources.md",
+      "sha256": "65c90a9fe1f69e362291220bb3859210ab371d4775583ed85ec6f71f3fb4faca"
+    },
+    {
+      "file": "planning/M08.2/05-project-registry.md",
+      "sha256": "9bf7a5e29ec7a89345a8f1ea0a50ec25ca10b9e0b8d941c6be5c9317216cf087"
+    },
+    {
+      "file": "planning/M08.2/06-roadmap.md",
+      "sha256": "846f1fa2cea165bdb59f31fe4fb0a32f2c2135d0ee0e9556156fbc8fce7a0716"
+    },
+    {
+      "file": "planning/M08.2/README.md",
+      "sha256": "c9b4b7e000d42c388d5298807a5067cfe8bc1942dee1c6f5f390f7c12e6db47b"
+    },
+    {
+      "file": "planning/M08.2/preview.html",
+      "sha256": "8610e48bcadd3f0c4aab90aaadb8daa80068c399bdd307fc89ed4062fc601032"
+    },
+    {
+      "file": "planning/M08.2/project-registry.schema.json",
+      "sha256": "fb0a996dc3606a4d7413a39f657226a722927b64dd1f860c8d2ac585c98253b8"
+    },
+    {
+      "file": "planning/M08.2/verification.md",
+      "sha256": "6d44ac4013d75a17ec8ea14304ea2a8f5de724ce485507368bdeaf36b8161a40"
+    },
+    {
+      "file": "planning/M08.3/README.md",
+      "sha256": "a0d6cefbe71c4296fd591ed5beb3e9c20e467bbf264b80b54547003ab127fa61"
+    },
+    {
+      "file": "planning/M08.3/checksums-after.json",
+      "sha256": "1bef4f3e10e058f89b8c0ee1ad7ee15f7a1cc562b5e0530ee3c6dc92e061f3f2"
+    },
+    {
+      "file": "planning/M08.3/checksums-before.json",
+      "sha256": "1d10b94feba0cd7beef8cfefb3fe5462ed335b4124ff26a140270babb9177362"
+    },
+    {
+      "file": "planning/M08.3/verification.md",
+      "sha256": "f0b0012498edc7f0acf7c6b05694915252a7927072a25fdc4f0f528a3d6f31f5"
+    },
+    {
+      "file": "planning/M09.1/ICONS-LICENSE.txt",
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+    },
+    {
+      "file": "planning/M09.1/README.md",
+      "sha256": "98e573161c320a3e5a763ac7e9df69783c1249660e98877c9f7a22d7fbb413e1"
+    },
+    {
+      "file": "planning/M09.1/adapters.cjs",
+      "sha256": "a8b1d8facc39c75d22ee424bdf8f1a8531d32a5932f8a9b68556aba28ca60d39"
+    },
+    {
+      "file": "planning/M09.1/analytics.js",
+      "sha256": "629824305cc245d337a3885218028d2ce7f7800e569429e8acd8d8f842a6a38f"
+    },
+    {
+      "file": "planning/M09.1/assets/fonts/manrope-0.woff2",
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    {
+      "file": "planning/M09.1/assets/fonts/manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "file": "planning/M09.1/assets/fonts/spacegrotesk-0.woff2",
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "file": "planning/M09.1/assets/fonts/spacegrotesk-OFL.txt",
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+    },
+    {
+      "file": "planning/M09.1/baseline.json",
+      "sha256": "47b6b795a526a71dc2c313a3474fb32daae381200cfb52d9d714815eec6a76be"
+    },
+    {
+      "file": "planning/M09.1/build.cjs",
+      "sha256": "fccbf979063de5c5f2b36ce592620e1c6c5bf5605c30d0e601a0bbc83ccb1405"
+    },
+    {
+      "file": "planning/M09.1/charts-polished.js",
+      "sha256": "5e5b638dad4732ec68ad22e6b28417e6c53d4559fff95b37ea6d9ed93d46659d"
+    },
+    {
+      "file": "planning/M09.1/charts.js",
+      "sha256": "f7cf7eca4d5766c66fbe10642fde7be3fc1141ff74affad07551598505240a4b"
+    },
+    {
+      "file": "planning/M09.1/coverage-matrix.md",
+      "sha256": "561d424830930c6cfa19846ddd84a16e82c0eb28828b9095e17904a502e015e9"
+    },
+    {
+      "file": "planning/M09.1/data.js",
+      "sha256": "ad0f9fde2024bd51cbf9eff602301b34bfc82f8087e615788428004ca3d33f1b"
+    },
+    {
+      "file": "planning/M09.1/details.js",
+      "sha256": "b8d7447d27de7f2ba6c5453d27a3f930fe78108abe5fc2e1fde11f68ee8b3225"
+    },
+    {
+      "file": "planning/M09.1/evidence/browser-report.json",
+      "sha256": "475b53f7ce491e3a189db74af187f527c45aab2ff7975405dc723be0b5c87eaf"
+    },
+    {
+      "file": "planning/M09.1/evidence/overview-dark-desktop.png",
+      "sha256": "d31ad179de37742651c269a98fcb7a22daeb9720bde6797c4a80032b7e4b8045"
+    },
+    {
+      "file": "planning/M09.1/evidence/overview-light-mobile.png",
+      "sha256": "a0a08ff9985b3711e1e752235a27985c3a16da6fedc048cff073a856e2af6db8"
+    },
+    {
+      "file": "planning/M09.1/evidence/polish-momentum-feed.png",
+      "sha256": "2895e0dc653ad14a21c30b23b2bd618d28f5079c2166c03c0ed649bb4f1b0e23"
+    },
+    {
+      "file": "planning/M09.1/evidence/polish-projects.png",
+      "sha256": "2a1bf0379bf411dc8398a611471d5d8e248668e65adc431521aa01a906a5979a"
+    },
+    {
+      "file": "planning/M09.1/evidence/polish-report.json",
+      "sha256": "79704c9f870c8ea73d2ea15071945a9e582a78d9181a894b8b298fb415933175"
+    },
+    {
+      "file": "planning/M09.1/evidence/youtube-dark-desktop.png",
+      "sha256": "d2e833d9203f8397389dfe5f307d8e0b5d6822d9a16aa2291c7a6ce39e6bba9e"
+    },
+    {
+      "file": "planning/M09.1/extension.js",
+      "sha256": "2477127b8853718eb6cb9836d76635cda7b092bb923df6fdcc43f379b22ec15b"
+    },
+    {
+      "file": "planning/M09.1/feasibility-priorities.md",
+      "sha256": "3a4fd908bd488bf2ea33b4f03b8ba30147008595532105eba3f5252235367d49"
+    },
+    {
+      "file": "planning/M09.1/fetch-fonts.cjs",
+      "sha256": "d87e171c4e7624cbeb860e10bd01cf9a7ba60c6589006b591fc10248b2da7b1f"
+    },
+    {
+      "file": "planning/M09.1/fonts.css",
+      "sha256": "1b901b05ba8e3e37aa8e12281429afb9ef6a336cf4bb1e29057940ecabd0bd2b"
+    },
+    {
+      "file": "planning/M09.1/foundation.test.cjs",
+      "sha256": "db2811cd5623facfcfd348c0a686d1dcd32bdb8a0fd729400ee02cce9ed60a79"
+    },
+    {
+      "file": "planning/M09.1/icons.js",
+      "sha256": "1ee67aeedc613aea36bd55c25d4b1780fb9d38ada55a7353032b336ef2cb3c8c"
+    },
+    {
+      "file": "planning/M09.1/index.html",
+      "sha256": "c755f63e4940f9e3974b3936fd65a6b4daa3653e6d0e6edca1e94e9821eeabfc"
+    },
+    {
+      "file": "planning/M09.1/inventory.json",
+      "sha256": "a17abeb42d15bf704ddde6eaefc8aaa20eee4da175eb354775e3480ea39a048d"
+    },
+    {
+      "file": "planning/M09.1/model.js",
+      "sha256": "c519d60d35eacf80a83e57bb51747a05d4dd695e00629ccdb679e4ed1409dbc2"
+    },
+    {
+      "file": "planning/M09.1/navigation.css",
+      "sha256": "cd53b7388831ea445052dcb85b9b6f69b6c50ec10b42bf28c4e72a919fb940c9"
+    },
+    {
+      "file": "planning/M09.1/navigation.js",
+      "sha256": "af4d16f70698970bd3990a10ee54236d02b6a7e832fd27cf76e1b7fc0a50442f"
+    },
+    {
+      "file": "planning/M09.1/owner-actions.md",
+      "sha256": "e313cbb10d8e08057c5fab64a44f6cfd190d62f696e3e65801b463f9d1e0ebb1"
+    },
+    {
+      "file": "planning/M09.1/polish.css",
+      "sha256": "bf552d8144f31f26329ae1300252e99afbf943c0fc85ccb2869e3e1a81d95402"
+    },
+    {
+      "file": "planning/M09.1/preservation.cjs",
+      "sha256": "d59395b515e2b19bb250304df4510ce25519700da663248c0534ce32be4b54ea"
+    },
+    {
+      "file": "planning/M09.1/preservation.json",
+      "sha256": "3db542419ad502c5142005b5160b66a17b0e292013ceba591d62a676119a3493"
+    },
+    {
+      "file": "planning/M09.1/preview.css",
+      "sha256": "9ee4e917d7a473cda7c0613629f38b9a17fb37c5e73b069471e2d05230f9247a"
+    },
+    {
+      "file": "planning/M09.1/preview.js",
+      "sha256": "5bca8c213fbdb24756f722d4b72f77826eff083de9a5692a8f7421f630075edc"
+    },
+    {
+      "file": "planning/M09.1/refinements.css",
+      "sha256": "18000f107fb5746238971bb01d02da2eabf0481499488201b9fead0c19a28302"
+    },
+    {
+      "file": "planning/M09.1/roadmap.md",
+      "sha256": "117d00873cad9e6b3253cd4c946aa6ace345b8a008b9a24c9e68b12005f6fae0"
+    },
+    {
+      "file": "planning/M09.1/server.cjs",
+      "sha256": "26e74938ecb23a9996102964a181d88c8d0bdfa9e3a450f946741373e2d30b8f"
+    },
+    {
+      "file": "planning/M09.1/tracker-contract.md",
+      "sha256": "aa009c97f5320f2cb70a88bf11fb8ccc2e259474046359c1864a192bcac8689c"
+    },
+    {
+      "file": "planning/M09.1/trackers.js",
+      "sha256": "d81faf99910ae1d330ffe53aa2cdc8542aea1b29fe1a091522a26aff14c329ad"
+    },
+    {
+      "file": "planning/M09.1/ui.js",
+      "sha256": "9adefab7a9548156a91b9bf7cd03549e2e2430536ed6e13af1709b88628d6629"
+    },
+    {
+      "file": "planning/M09.1/verification.md",
+      "sha256": "c9ecbf4aa069d0b8c5af825994f9682b01533389d068840ceb23946b9e71f00f"
+    },
+    {
+      "file": "planning/M09.1/verify-browser.cjs",
+      "sha256": "2a54d5a9168a7e1de6b0836b2726c2421aa6e2d0584849fdfceeea6cd415e18f"
+    },
+    {
+      "file": "planning/M09.1/verify-polish.cjs",
+      "sha256": "74c181ff6001e7611f0104b262e8fd88cf23906f920fd0371eeff89145f7eeda"
+    },
+    {
+      "file": "planning/M09.1/visual-refinements.md",
+      "sha256": "1d6f6786fcffbd5b5566b5ea22312c5c3d711e9ea4549ca3d84e375fe71260ab"
+    },
+    {
+      "file": "planning/M09.1/while-away.js",
+      "sha256": "f23a844ec6bbd252ef6ed2252e6e39cb8ab871c6887a67a3e76daa91ee3f2dad"
+    },
+    {
+      "file": "planning/M09/M10-recommendations.md",
+      "sha256": "82d67ac642be0dc29578f849dd4e51b5f146dbf4396f444506a771b7801b6c19"
+    },
+    {
+      "file": "planning/M09/README.md",
+      "sha256": "48acc0f852fb03f7ba99d469b31cedaec5c216005861dfb6c05fe129ce48a626"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/favicon.ico",
+      "sha256": "df9688c84fac5f6e8b958658e6541e84f11c96229c474f69d5f4cf4812ac3f7f"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/favicon.svg",
+      "sha256": "9ebc3ca49ca19b4ee6ea1cc6c68b4bb2db96c50ef993a46b474572380ad177e0"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/icon-16.png",
+      "sha256": "e5895d847cfdf411f6d6333ff64553b0b0d89456b058a06546e1f77b1bbfcefe"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/icon-192.png",
+      "sha256": "ac7ee65d70f12fa7b8a2f8e0c3f457f050a15d9d7f9a25c8ab04283434484264"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/icon-32.png",
+      "sha256": "00da7e591125fde3b96368e8b851a7b4700e361f4ecf327ba9d8371feb8ff389"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/icon-48.png",
+      "sha256": "dc5659df85efd4492c29a48b94c8b15ee6ab0c7c11991fee6c306b25d6955d54"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/icon-512.png",
+      "sha256": "367e5f8f3698e2665af1d7a613f0332ab4cd070ae971f832cc7dc1d2f94fef0f"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/logo-light.svg",
+      "sha256": "470b2758cc5fd184947f283bddc416dd99df4d40efd4334842be02158754a1ac"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/logo.svg",
+      "sha256": "a5a50b03ba9458efd5980e1d8d75584b9f2170b3c716b318facf94748428a359"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/maskable-512.png",
+      "sha256": "c264afd9c41724c92afd476ad222544866f3e2309b8a00aaab9d2a12d0006a08"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/wordmark-light.svg",
+      "sha256": "89b27b4f25b4c7decf7d57a992611a03ae7683964ac39899c9025b4efceefacf"
+    },
+    {
+      "file": "planning/M09/assets/brand/a/wordmark.svg",
+      "sha256": "7b577361f41883146fd096cdac62f3e5e02c2b37a73282dcdcbbcf72df7e0c40"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/favicon.ico",
+      "sha256": "68d70ecb6f8dd1955dd99f9cff4905873be22a7fc75b2e75ccffd1cdfc71c7d7"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/favicon.svg",
+      "sha256": "dec1776933e7fcf84a50a3430c049e43cd8d8965e5f04ab8386ff56a61f8e982"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/icon-16.png",
+      "sha256": "261d2165778fbcb663b20dcdac1422692543ad70ff58d4cda9393c1b3adfae59"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/icon-192.png",
+      "sha256": "d909227905a920722864d52a599e6db72b93f9354210f7b85c4fdf1b36717dbb"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/icon-32.png",
+      "sha256": "dc10d1b457d9e706f358b2ddd99fd6044ca17f9bbdf698709c43dde1f049929d"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/icon-48.png",
+      "sha256": "f2c4d2a221bc791913e5308957f30fab2e9bab286aa26134e5ced790715a75fb"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/icon-512.png",
+      "sha256": "e073ae5be374b6286e45b3d0803748d1a5689a231ab9d4adbddffb28836b85b9"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/logo-light.svg",
+      "sha256": "778d5336ac7af197b271813617015dee600f71cd681ae3cba0333ac316ffb429"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/logo.svg",
+      "sha256": "21da2addb89265be6d5e390bd8cf1f89bcab0618f1f442d6005d823341debb63"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/maskable-512.png",
+      "sha256": "5414ff9f0c6900cc68a5e765ecc556e2bcc37d96897f44b15fbe19bab99197fe"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/wordmark-light.svg",
+      "sha256": "9cc732ea2320bb12a36e288b5baf2a63b8ebac1178bd0d8137766ceff2eb7b9b"
+    },
+    {
+      "file": "planning/M09/assets/brand/b/wordmark.svg",
+      "sha256": "330f73fd2d49897b80de9f5025655238e5ac8ec988293b0b4740fee2688bfbe8"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/favicon.ico",
+      "sha256": "ac41f4ffaf261455b74cdc8884a6dee55d0e2bfae484085e5df44fd69ca2271c"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/favicon.svg",
+      "sha256": "90048d0e37709584432245acc57e0db2db3fa5dc735e78d59241acf91555f141"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/icon-16.png",
+      "sha256": "ee76a450bfc388bdccb4aee561767a7ae8e9c72db2eb37a403fe177f1c4aa375"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/icon-192.png",
+      "sha256": "dce30a296f2853b7cf51596144f4a5e0a4bee351ec9f2021aba93f37c59a465c"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/icon-32.png",
+      "sha256": "55bc5af29c56df5d84de8bbeaf1f5c4b748d48d3794a43b244154f9e3aa26303"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/icon-48.png",
+      "sha256": "e66ed932b83bd17bb97363a7a06e483f2e66a725d8c7f05c5c9af92309ea02ca"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/icon-512.png",
+      "sha256": "2462356ffc33bfff7337d54fb3c73d6ec03c65e6e1321bbf93a0ff8c91c0bb5b"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/logo-light.svg",
+      "sha256": "3ad7dfb00bd3c7bf75410e2688d6b49b0f6e8cbc8a04ee1267a452e0ca38e744"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/logo.svg",
+      "sha256": "8260cafaebf2376af0ceab12749d4a4e044bca20b48bccdd275727616f05e843"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/maskable-512.png",
+      "sha256": "19b2aa58658710a65e85263cfccb6a139219cb8a9e0b5379529ba63e10a14c85"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/wordmark-light.svg",
+      "sha256": "3df440a2053f829ab10cb5bdbe07e52d8c71d73172df145dda58f9e8169d069a"
+    },
+    {
+      "file": "planning/M09/assets/brand/c/wordmark.svg",
+      "sha256": "a0e018a58bd5e7989b8b3335bc9c1c94793699cec92c6f78bc8853e0ea4a6461"
+    },
+    {
+      "file": "planning/M09/assets/brand/concepts.json",
+      "sha256": "600ffda1484e93814119f7bebb088dcc6ae7802e3832aaf55e29fa656887b363"
+    },
+    {
+      "file": "planning/M09/assets/providers/LICENSE.txt",
+      "sha256": "9b914eae88817d63b576eab5aafde7068c7a1abae125d7cdfb034f1da43a9afc"
+    },
+    {
+      "file": "planning/M09/assets/providers/github.svg",
+      "sha256": "84b8a97a7f121ece38c5f56d91912a003ef96f500b1d44ca5dc77a270b6e4791"
+    },
+    {
+      "file": "planning/M09/assets/providers/youtube.svg",
+      "sha256": "652f1ec4169ebe810803fba8e8a22e993255794e68d8d9cca3bc61d34eec26ab"
+    },
+    {
+      "file": "planning/M09/baseline.json",
+      "sha256": "ab8718801171d15243ed58b6d408a95f7785a3dd7c87787f7d7ba9916107931c"
+    },
+    {
+      "file": "planning/M09/brand.html",
+      "sha256": "a7150bba7a82b66b49d6d14f95b9b20ef46dd1ec324fb9383dd33bcb69472f2f"
+    },
+    {
+      "file": "planning/M09/build-preview.cjs",
+      "sha256": "dccac3761b7650d2787eeb0bb7447143e89f39d938b22fb71ab1c3f486ac05d8"
+    },
+    {
+      "file": "planning/M09/comparison.html",
+      "sha256": "b2600738efa4083772212106580c6e3a83c8cec4aeed1bc41b97534a167860a8"
+    },
+    {
+      "file": "planning/M09/comparison.md",
+      "sha256": "e7a6251af4b4e42e93f7d80e0ca7e9e1476de1364ad75834e6e2f48c0918b269"
+    },
+    {
+      "file": "planning/M09/data.js",
+      "sha256": "e3343a5299eb9181420f0adf41b21024844a0dc872a4323bed2f71bffaff5995"
+    },
+    {
+      "file": "planning/M09/design-system.md",
+      "sha256": "898939723aad0f3b9a4f8da2a093145d79bfca2cf61f4dc882f7ab8c2f8e8275"
+    },
+    {
+      "file": "planning/M09/evidence/brand-dark.png",
+      "sha256": "adf32b976fbb5f7ca7f21a9cbd42ef54d1a155dbe9e0d0f98a6422f21ee14154"
+    },
+    {
+      "file": "planning/M09/evidence/brand-light.png",
+      "sha256": "72ebeca8bc863b6f7b625529cf033bd7d2c7d76330f9b348bc42b91ca4fffa7c"
+    },
+    {
+      "file": "planning/M09/evidence/browser-report.json",
+      "sha256": "db2e06977c6408ecfcc3e57a698ceef2b4cb865b29547a9ac081692475da9748"
+    },
+    {
+      "file": "planning/M09/evidence/current-calendar-1440.png",
+      "sha256": "692dd0946fba09f41d464e06dbb6bc1ecbc7e8fae5fd77acdb44f14a88a3c3f9"
+    },
+    {
+      "file": "planning/M09/evidence/current-dark-1440.png",
+      "sha256": "8bfc688d6a6f1b49dfbfd2ce28efbb243c42a2180079a170c6f348bd65ceaa82"
+    },
+    {
+      "file": "planning/M09/evidence/current-full-dark-1440.png",
+      "sha256": "3dcba8a33f99786ed6e10dffd869332f917e0c7199e7efa45ad5191b60a88320"
+    },
+    {
+      "file": "planning/M09/evidence/current-light-1440.png",
+      "sha256": "d177ee9e4ea9ed9659127a7b1eaee35273759a7c9898a2802477ac9c2b8ed3d5"
+    },
+    {
+      "file": "planning/M09/evidence/discovery-1440.png",
+      "sha256": "841216f1aa041a75e55aba78b5b057ad7fb85ceefa4ab7a6c028f08a86153601"
+    },
+    {
+      "file": "planning/M09/evidence/preservation.json",
+      "sha256": "0fdf85541ecbc032c9153f021ae6dcea27f60f44a3f45b9566d004a78e6919a2"
+    },
+    {
+      "file": "planning/M09/evidence/preview-comfortable-1440.png",
+      "sha256": "0515a6c0a41475edaec18fb8e560548b0af44a6b8cf9b9fa8a12ff7d6ad97d90"
+    },
+    {
+      "file": "planning/M09/evidence/preview-dark-1024.png",
+      "sha256": "a515a4e928806981166045f80e5644bb6477c5b46259695fd57ba24026e71da2"
+    },
+    {
+      "file": "planning/M09/evidence/preview-dark-1440.png",
+      "sha256": "cdca4cf4e93a560ac72577debbe3e5dd85ae8fdb50d29755ac79a8b2ec73b647"
+    },
+    {
+      "file": "planning/M09/evidence/preview-dark-1920.png",
+      "sha256": "1dcf48e0ff31d2f52baeacf908e4fcf4ad2886f3a342f39479c07f244c7a08f2"
+    },
+    {
+      "file": "planning/M09/evidence/preview-dark-390.png",
+      "sha256": "7c738b54f650acfd4265a4e5b2acf22e74ab6a65d69673f67dfddb8455ddf3fe"
+    },
+    {
+      "file": "planning/M09/evidence/preview-dark-768.png",
+      "sha256": "5935107fc528562cbcf34317004eb219558272d1d67589a9b924951b9f076a0d"
+    },
+    {
+      "file": "planning/M09/evidence/preview-light-1024.png",
+      "sha256": "15d21f956ba2e0b371d3c43d3bdc76de48561a216cc7cbf3e416c779254c03ba"
+    },
+    {
+      "file": "planning/M09/evidence/preview-light-1440.png",
+      "sha256": "15416b05adc395ffd9e53ca673a8ca3d37a674ac895580ad2ff81711f3c846b8"
+    },
+    {
+      "file": "planning/M09/evidence/preview-light-1920.png",
+      "sha256": "9e2487c0c523128a12c75a513e2e42a24ba2a3ea4dadcd49cada4aa29e8f941d"
+    },
+    {
+      "file": "planning/M09/evidence/preview-light-390.png",
+      "sha256": "89cdd37c562b3cd22d71f21e029d1f2f3789084c533e33713e8ffd05317af814"
+    },
+    {
+      "file": "planning/M09/evidence/preview-light-768.png",
+      "sha256": "4ffa241973aff5a9a9927d966ef6bac2919a6b5e449ccf93ada5fea921246811"
+    },
+    {
+      "file": "planning/M09/evidence/preview-zoom-equivalent-200.png",
+      "sha256": "daf1d51bb5f3dae06c683fa00abc3aa1f90a4cce829f44ae692f5cefeb81a642"
+    },
+    {
+      "file": "planning/M09/evidence/proposed-dark-1440.png",
+      "sha256": "f6565012eb889d4123fcd92f6ab0d6da1518d25438eae34dbb1557a6772a6b1e"
+    },
+    {
+      "file": "planning/M09/evidence/proposed-full-dark-1440.png",
+      "sha256": "b4ef30ec1d203d65698604ddef094d3859a2485954e6dc67300b5db8fc026ed2"
+    },
+    {
+      "file": "planning/M09/evidence/youtube-1440.png",
+      "sha256": "58b98d8d9e9da68300f259572810d4e2d439ac5367b5df40c5453f588a50dd45"
+    },
+    {
+      "file": "planning/M09/evidence/youtube-390.png",
+      "sha256": "27a6f67a1e6e33be52750fa7d41089f27cd22428e0fdf97613a4517c4a516c11"
+    },
+    {
+      "file": "planning/M09/icon-inventory.md",
+      "sha256": "553c00ac019b90da22b616c31d1da091f81dbe965e89c1d8493789c43b1601b3"
+    },
+    {
+      "file": "planning/M09/icons-data.js",
+      "sha256": "0d4f78631fb98acc59c4e87065f95340aee9ca7dc6b05a551f5321a391a1292f"
+    },
+    {
+      "file": "planning/M09/icons.html",
+      "sha256": "c7998dde62bfd17bb07655505037cf6882de3f30160b649eaa523bdcafe9ac41"
+    },
+    {
+      "file": "planning/M09/index.html",
+      "sha256": "fbfee81d58e0c739362abf8ac22afc4d1c6518fc2dbc00e3cfdaca7ba7995eed"
+    },
+    {
+      "file": "planning/M09/model.js",
+      "sha256": "c519d60d35eacf80a83e57bb51747a05d4dd695e00629ccdb679e4ed1409dbc2"
+    },
+    {
+      "file": "planning/M09/model.test.cjs",
+      "sha256": "eb119ede2cf6327c85f018582d4a085577105604703a352afd025a0e2b71213b"
+    },
+    {
+      "file": "planning/M09/preview.css",
+      "sha256": "9ee4e917d7a473cda7c0613629f38b9a17fb37c5e73b069471e2d05230f9247a"
+    },
+    {
+      "file": "planning/M09/preview.js",
+      "sha256": "ba202c68a52cf164143464b55132abc8d52a9cea1cb95307c2f200984e40c164"
+    },
+    {
+      "file": "planning/M09/server.cjs",
+      "sha256": "f091503fb307b9821cfdabf9f73f2e8dacc815194ecd0121bd77158adf3bea47"
+    },
+    {
+      "file": "planning/M09/tokens.css",
+      "sha256": "b3de53fc17b6a83516a58088a54a70512656eb900a3be12c77d7b16f087522b9"
+    },
+    {
+      "file": "planning/M09/verification.md",
+      "sha256": "7ecf1f5e05c2556cd9eedb9992d18cd7bb9eb651aec2397065e00a07a0f207e7"
+    },
+    {
+      "file": "planning/M09/verify-browser.cjs",
+      "sha256": "43e63ed320389736511589edbc1f805862a55d8a6e37ddaf61e556f84db28dbf"
+    },
+    {
+      "file": "planning/M09/verify-creator.cjs",
+      "sha256": "eeae55dccc857985daff565decf65aeec49f15265371d1e1fed0406ac9413325"
+    },
+    {
+      "file": "scripts/capture-project-previews.js",
+      "sha256": "a9efcdb6625c8aad74dc7e6c834d706e755c4b1f5077675dc16d9add47888e43"
+    },
+    {
+      "file": "scripts/github_discovery_metrics.js",
+      "sha256": "4cddf13e0df08ca758decaf071f6b44abcdf501bfbd3720e07ecae3fe26d9050"
+    },
+    {
+      "file": "scripts/github_lifetime_stats.js",
+      "sha256": "a2fb53ac6d34873f53c07ca9a05e8be8443c5723e1fcd167dc1139a0ce717927"
+    },
+    {
+      "file": "scripts/github_release_config.js",
+      "sha256": "4c12ae1ef26a6e4211420aaba526ff4f64e00f192bb15e71d752947172db6685"
+    },
+    {
+      "file": "scripts/github_release_metrics.js",
+      "sha256": "d99c5599f5d6df200852174e8ae248b8d29d6dcce03287bdd092e98d0f7ed4b4"
+    },
+    {
+      "file": "scripts/metrics/adapters.js",
+      "sha256": "0f88c84951492f42f64f4d01768c1194a41578bd4a2ecb219f899c6fef87c480"
+    },
+    {
+      "file": "scripts/metrics/catalog.js",
+      "sha256": "788379ae99aec5469b84b02ef104ae6d0401582e5c374151d5cf667831cad7b6"
+    },
+    {
+      "file": "scripts/metrics/checksums.js",
+      "sha256": "96b1ded98b52908c92ef23a0d0005ed641668a789c0f229b164dd5afc300b611"
+    },
+    {
+      "file": "scripts/metrics/health.js",
+      "sha256": "390fcc09564d3875f1333f5963f414435a2b39c3379eea536a039ab5b9d551af"
+    },
+    {
+      "file": "scripts/metrics/registry.js",
+      "sha256": "e35cdf0426123ceeaebf8a4bb480b0f7c1d7f61272b10327a5f60be161059738"
+    },
+    {
+      "file": "scripts/metrics/time.js",
+      "sha256": "e6577d225492a706149b0ec37a7f46f347c9983d5e411c7fb2f35a917f0df09c"
+    },
+    {
+      "file": "scripts/project_metrics_config.js",
+      "sha256": "ffbc9290e1127d1ea4d7ba7937261881291accc4ddbf9f5702f8f60d730cc9fb"
+    },
+    {
+      "file": "scripts/update_stats.js",
+      "sha256": "fffc272414194bb2783b41f8930bbbc431a5ad6499c0bbf6bf1c8535b8e23c44"
+    },
+    {
+      "file": "scripts/update_total_subscribers.py",
+      "sha256": "7af30a4721e00ca5148cdbf11120f0eae9825a32dd9f4102fdfee08f6088dcb9"
+    },
+    {
+      "file": "scripts/yt_metrics.py",
+      "sha256": "a5d6373770603f4969d49f1df0c93f53a7cbe01a9945245d71834cc97ed2424f"
+    },
+    {
+      "file": "tests/data_foundation.test.js",
+      "sha256": "09bf7da220782aabce23906a56dcef9f49e68ac4620189126d537c62f6c193bb"
+    },
+    {
+      "file": "tests/github_discovery_metrics.test.js",
+      "sha256": "93c22e472c1cb3737ba627fa8ef4ad22d741bbbbbcfdd642b8e7570606e2046f"
+    },
+    {
+      "file": "tests/github_download_patterns.test.js",
+      "sha256": "1f0ca12cad41280e60bd37f47d5cad80a04d044adc3e9927f595c9a021370979"
+    },
+    {
+      "file": "tests/github_lifetime_stats.test.js",
+      "sha256": "0e3e9001e09bd0902f7a4d4e29dcbfd1f3bc93cb321f997362ec67a1670ffe6a"
+    },
+    {
+      "file": "tests/github_release_metrics.test.js",
+      "sha256": "3da49d8700da78ac23b2eca79bdd0e695fd078d1dc9760f02f0cb1a1756769b1"
+    },
+    {
+      "file": "tests/project_previews.test.js",
+      "sha256": "bedbe6a788855a38047621f500656adff01c1813b09bd69846a1f25db72b7c1d"
+    },
+    {
+      "file": "tests/test_fetch_total_posts.py",
+      "sha256": "1f25c720fda2d17f0ba03d73f937065ea452451d05838fdc9593df3a572b508a"
+    },
+    {
+      "file": "tests/while_away.test.js",
+      "sha256": "ba4a1228c1a7597cd2588d99648b668f7070bef39b58a6bf47869de3d69a8e09"
+    },
+    {
+      "file": "youtube/youtube-history.csv",
+      "sha256": "352f761225ae7a926d7f14e0c10698b3594f48fc76d4c2d3ea4d4569b5c81807"
+    }
+  ]
+}

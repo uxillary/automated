@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "font-size-tweak",
+      "name": "FontSize Tweak",
+      "kind": "product",
+      "status": "active",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Ft"
+      },
+      "repositories": [
+        "font-size-tweak-repo"
+      ],
+      "websites": [],
+      "metricSources": [
+        "font-size-tweak-github"
+      ],
+      "verification": {
+        "status": "verified",
+        "evidence": "Existing repository-level binding checked against scripts/project_metrics_config.js and stored GitHub project manifests. This verifies the legacy mapping only, not product-edition attribution or website ownership.",
+        "verifiedAt": "2026-12-09T04:25:05.346Z"
+      }
+    },
+    {
+      "id": "maintenance-goblin",
+      "name": "Maintenance Goblin",
+      "kind": "product",
+      "status": "active",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Mg"
+      },
+      "repositories": [
+        "maintenance-goblin-repo"
+      ],
+      "websites": [],
+      "metricSources": [
+        "maintenance-goblin-github"
+      ],
+      "verification": {
+        "status": "verified",
+        "evidence": "Existing repository-level binding checked against scripts/project_metrics_config.js and stored GitHub project manifests. This verifies the legacy mapping only, not product-edition attribution or website ownership.",
+        "verifiedAt": "2026-12-09T04:25:05.346Z"
+      }
+    },
+    {
+      "id": "font-size-tweak-free",
+      "name": "Font Size Tweak Free",
+      "kind": "product",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Ff"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Do not attribute the existing aggregate repository to Free until the edition relationship is verified.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "font-size-tweak-pro",
+      "name": "Font Size Tweak Pro",
+      "kind": "product",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Fp"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Repository, website and Free/Pro relationship unresolved.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "zenplay",
+      "name": "Zenplay",
+      "kind": "product",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Z"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Repository and website unresolved.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "kind": "product",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "E"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Repository and website unresolved.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "hex-labs",
+      "name": "Hex Labs",
+      "kind": "website",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Hx"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Preview configuration exists but canonical ownership/provider mapping remains unverified.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "infinite-curios",
+      "name": "Infinite Curios",
+      "kind": "website",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Ic"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Conflicting preview identity mapping; no site or repository assigned.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "404cache",
+      "name": "404Cache",
+      "kind": "website",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "404"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Conflicting Infinite Curios / Virtual Stock Market preview mapping; no site assigned.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "repo-doctor",
+      "name": "Repo Doctor",
+      "kind": "product",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Rd"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Repository and website unresolved.",
+        "verifiedAt": null
+      }
+    },
+    {
+      "id": "uxillary-profile",
+      "name": "Uxillary profile",
+      "kind": "profile",
+      "status": "planned",
+      "parentId": null,
+      "aliases": [],
+      "icon": {
+        "path": null,
+        "monogram": "Ux"
+      },
+      "repositories": [],
+      "websites": [],
+      "metricSources": [],
+      "verification": {
+        "status": "unresolved",
+        "evidence": "Known username in legacy collector; new profile/resource binding intentionally awaits verification.",
+        "verifiedAt": null
+      }
+    }
+  ],
+  "repositories": [
+    {
+      "id": "font-size-tweak-repo",
+      "fullName": "uxillary/font-size-tweak",
+      "providerId": null,
+      "role": "source",
+      "verification": {
+        "status": "verified",
+        "evidence": "Existing repository-level binding checked against scripts/project_metrics_config.js and stored GitHub project manifests. This verifies the legacy mapping only, not product-edition attribution or website ownership.",
+        "verifiedAt": "2026-12-09T04:25:05.346Z"
+      }
+    },
+    {
+      "id": "maintenance-goblin-repo",
+      "fullName": "uxillary/maintenance-goblin",
+      "providerId": null,
+      "role": "source",
+      "verification": {
+        "status": "verified",
+        "evidence": "Existing repository-level binding checked against scripts/project_metrics_config.js and stored GitHub project manifests. This verifies the legacy mapping only, not product-edition attribution or website ownership.",
+        "verifiedAt": "2026-12-09T04:25:05.346Z"
+      }
+    }
+  ],
+  "websites": [],
+  "channels": [],
+  "profiles": [],
+  "metricSources": [
+    {
+      "id": "font-size-tweak-github",
+      "provider": "github",
+      "resourceType": "repository",
+      "resourceId": "font-size-tweak-repo",
+      "metrics": [
+        "github.release.downloads.total",
+        "github.repo.views",
+        "github.repo.unique-visitors",
+        "github.repo.clones",
+        "github.repo.unique-cloners",
+        "github.repo.stars",
+        "github.repo.forks",
+        "github.repo.subscribers"
+      ],
+      "scopeKey": null,
+      "enabled": true,
+      "publicPropertyId": null,
+      "verification": {
+        "status": "verified",
+        "evidence": "Existing repository-level binding checked against scripts/project_metrics_config.js and stored GitHub project manifests. This verifies the legacy mapping only, not product-edition attribution or website ownership.",
+        "verifiedAt": "2026-12-09T04:25:05.346Z"
+      }
+    },
+    {
+      "id": "maintenance-goblin-github",
+      "provider": "github",
+      "resourceType": "repository",
+      "resourceId": "maintenance-goblin-repo",
+      "metrics": [
+        "github.release.downloads.total",
+        "github.repo.views",
+        "github.repo.unique-visitors",
+        "github.repo.clones",
+        "github.repo.unique-cloners",
+        "github.repo.stars",
+        "github.repo.forks",
+        "github.repo.subscribers"
+      ],
+      "scopeKey": null,
+      "enabled": true,
+      "publicPropertyId": null,
+      "verification": {
+        "status": "verified",
+        "evidence": "Existing repository-level binding checked against scripts/project_metrics_config.js and stored GitHub project manifests. This verifies the legacy mapping only, not product-edition attribution or website ownership.",
+        "verifiedAt": "2026-12-09T04:25:05.346Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-10T06:30:46.207Z",
+  "method": "Single public HTML read; no script execution, property IDs or health history",
+  "sites": [
+    {
+      "slug": "404cache",
+      "configuredUrl": "https://infinite-curios.pages.dev",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": true,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "hex-labs",
+      "configuredUrl": "https://hex-labs.pages.dev",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": true,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "virtual-stock-market",
+      "configuredUrl": "https://404cache.pages.dev",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": true,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "youtube-tracker",
+      "configuredUrl": "https://uxillary.github.io/automated/",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": false,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "clipsift",
+      "configuredUrl": "https://uxillary.github.io/clipsift/",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": false,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "get-optimized",
+      "configuredUrl": "https://get-optimized.pages.dev",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": true,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "maintenance-goblin",
+      "configuredUrl": "https://uxillary.github.io/maintenance-goblin/",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": false,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "font-size-tweak",
+      "configuredUrl": "https://uxillary.github.io/font-size-tweak/",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": false,
+      "result": "html_inspected"
+    },
+    {
+      "slug": "astrogenesis",
+      "configuredUrl": "https://astrogenesis.wiki",
+      "canonicalMappingVerified": false,
+      "beaconInReturnedHtml": null,
+      "result": "network_or_redirect_unverified"
+    }
+  ]
+}

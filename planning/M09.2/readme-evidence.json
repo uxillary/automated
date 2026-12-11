@@ -1,0 +1,40 @@
+{
+  "capturedAt": "2026-12-10",
+  "evidence": [
+    {
+      "repository": "uxillary/zenplay",
+      "source": "https://github.com/uxillary/zenplay/blob/main/README.md",
+      "sha": "c8ff6ac1bb2e1bcc17a14d5f9fb15784b9d8ca22",
+      "excerpt": "# ZenPlay\n\nZenPlay is a calm collection of familiar games: Solitaire, Sudoku, Pairs, Word Search, Noughts & Crosses, Fifteen Puzzle, Mahjong Solitaire, and Flags. There are no adverts or tracking, and an account is optional. Accessibility settings include larger text and game pieces, high contrast, reduced motion, and Simple Mode.\n\n## Install and o",
+      "scope": "Public README excerpt; existence/description evidence, not canonical website approval"
+    },
+    {
+      "repository": "uxillary/repo-doctor",
+      "source": "https://github.com/uxillary/repo-doctor/blob/main/README.md",
+      "sha": "3926169b06d7c8cb6e43bcd8c8e9d82c2624ba1e",
+      "excerpt": "# Repo Doctor\n\nRepo Doctor is an early, pre-release foundation for a local-first deterministic\nrepository health scanner. The long-term goal is to identify actionable problems\nin documentation, repository hygiene, package metadata, CI/CD configuration,\nsecurity-related repository settings, maintainability, and consistency.\n\nThis repository currentl",
+      "scope": "Public README excerpt; existence/description evidence, not canonical website approval"
+    },
+    {
+      "repository": "uxillary/maintenance-goblin",
+      "source": "https://github.com/uxillary/maintenance-goblin/blob/main/README.md",
+      "sha": "ff4105a82d36e1b482171a15aa5db1654909184d",
+      "excerpt": "# Maintenance Goblin\n\nMaintenance Goblin is a Windows 10/11 desktop utility for running legitimate built-in maintenance tools from one clear dashboard. It uses conservative defaults and explains what it runs instead of making “PC optimizer” claims.\n\nThe Overview keeps your selected maintenance plan and primary action together, with live CPU, memory",
+      "scope": "Public README excerpt; existence/description evidence, not canonical website approval"
+    },
+    {
+      "repository": "uxillary/astro-genesis",
+      "source": "https://github.com/uxillary/astro-genesis/blob/main/README.md",
+      "sha": "8e0c1ed39c8e7ae87c38a7aaa0f78c508c89cf67",
+      "excerpt": "# Astro Genesis BioArchive\n\nInstallable PWA for browsing NASA-inspired bioscience dossiers from local JSON exports. Built with Vite, React, and a futuristic HUD treatment.\n\n## Quick start\n\n```bash\nnpm i\nnpm run build:nasa-data\nnpm run dev\n```\n\n## Production build\n\n```bash\nnpm run build\nnpm run preview\n```\n\n## Scripts\n\n- `npm run dev` – start Vite d",
+      "scope": "Public README excerpt; existence/description evidence, not canonical website approval"
+    },
+    {
+      "repository": "uxillary/clipsift",
+      "source": "https://github.com/uxillary/clipsift/blob/main/README.md",
+      "sha": "a8213db805a9cfc01a1449803799b041660f8517",
+      "excerpt": "# ClipSift\n\n> [!WARNING]\n> **ClipSift v0.1.0 Alpha is pre-release software.** Expect rough edges, incomplete testing, and breaking changes. It is an automated review aid—not proof that a person is or is not present. Always review important footage yourself.\n\nClipSift scans a local folder of CCTV video, samples representative frames, and uses the vi",
+      "scope": "Public README excerpt; existence/description evidence, not canonical website approval"
+    }
+  ]
+}

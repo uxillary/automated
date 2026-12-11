@@ -3,6 +3,8 @@
 
 # 📊 automated
 
+The [M08.3 data foundation](planning/M08.3/README.md) documents the versioned project registry, read-only GitHub adapters, source-health contract and preservation checks. Validate current identities with `node scripts/metrics/registry.js`; run its focused tests with `node --test tests/data_foundation.test.js`. Additional project relationships remain explicitly unresolved until verified. This foundation does not redesign or deploy the dashboard.
+
 Welcome to **automated** – a GitHub-powered dashboard for tracking YouTube channel statistics, cryptocurrency prices (XMR + BTC), and daily GitHub activity streaks using GitHub Actions and GitHub Pages.
 
 ## 🔧 What This Repo Does

@@ -1,0 +1,299 @@
+{
+  "browser": "Microsoft Edge via Playwright; isolated profile, local HTTP server",
+  "checks": [
+    {
+      "name": "Actual dataset rendered",
+      "pass": true
+    },
+    {
+      "name": "dark 1920: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1920,
+        "page": 1920,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 1056.65625
+      }
+    },
+    {
+      "name": "dark 1920: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "dark 1440: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "page": 1440,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 736.65625
+      }
+    },
+    {
+      "name": "dark 1440: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "dark 1024: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1024,
+        "page": 1024,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 734
+      }
+    },
+    {
+      "name": "dark 1024: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "dark 768: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 768,
+        "page": 768,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 512
+      }
+    },
+    {
+      "name": "dark 768: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "dark 390: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "page": 390,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 336
+      }
+    },
+    {
+      "name": "dark 390: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "light 1920: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1920,
+        "page": 1920,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 1076.78125
+      }
+    },
+    {
+      "name": "light 1920: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "light 1440: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "page": 1440,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 736.65625
+      }
+    },
+    {
+      "name": "light 1440: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "light 1024: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 1024,
+        "page": 1024,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 737.84375
+      }
+    },
+    {
+      "name": "light 1024: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "light 768: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 768,
+        "page": 768,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 512
+      }
+    },
+    {
+      "name": "light 768: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "light 390: no page overflow",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "page": 390,
+        "heat": true,
+        "heatGap": "4px",
+        "chart": 336
+      }
+    },
+    {
+      "name": "light 390: square fixed heatmap",
+      "pass": true
+    },
+    {
+      "name": "Date filter updates chart coverage",
+      "pass": true
+    },
+    {
+      "name": "Project scope updates totals",
+      "pass": true
+    },
+    {
+      "name": "Unresolved identity stays unassigned",
+      "pass": true
+    },
+    {
+      "name": "Total chart toggle",
+      "pass": true
+    },
+    {
+      "name": "Keyboard chart inspection",
+      "pass": true
+    },
+    {
+      "name": "Keyboard heatmap inspection",
+      "pass": true
+    },
+    {
+      "name": "Sidebar collapses",
+      "pass": true
+    },
+    {
+      "name": "Density and concept persist",
+      "pass": true
+    },
+    {
+      "name": "Comfortable density keeps heat cells square",
+      "pass": true
+    },
+    {
+      "name": "Pin controls work",
+      "pass": true
+    },
+    {
+      "name": "System theme follows light",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion removes transitions",
+      "pass": true
+    },
+    {
+      "name": "Clone chart toggles correctly",
+      "pass": true
+    },
+    {
+      "name": "YouTube chart renders real period history",
+      "pass": true
+    },
+    {
+      "name": "True browser zoom 200%",
+      "pass": false,
+      "details": {
+        "before": {
+          "width": 1440,
+          "dpr": 1
+        },
+        "after": {
+          "width": 1440,
+          "dpr": 1
+        }
+      }
+    },
+    {
+      "name": "200% equivalent reflow: 720 CSS px at DPR 2, no overflow",
+      "pass": true
+    },
+    {
+      "name": "All candidate small icons load",
+      "pass": true
+    },
+    {
+      "name": "Preview needs no external network requests",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Final creator view 1440: readable full-width SVG and three actual-data cards",
+      "pass": true,
+      "details": {
+        "overflow": false,
+        "svgWidth": 1134,
+        "renderWidth": 1132,
+        "cards": 3
+      }
+    },
+    {
+      "name": "Final creator view 390: readable full-width SVG and three actual-data cards",
+      "pass": true,
+      "details": {
+        "overflow": false,
+        "svgWidth": 338,
+        "renderWidth": 336,
+        "cards": 3
+      }
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "preview-dark-1920.png",
+    "preview-dark-1440.png",
+    "preview-dark-1024.png",
+    "preview-dark-768.png",
+    "preview-dark-390.png",
+    "preview-light-1920.png",
+    "preview-light-1440.png",
+    "preview-light-1024.png",
+    "preview-light-768.png",
+    "preview-light-390.png",
+    "preview-comfortable-1440.png",
+    "discovery-1440.png",
+    "youtube-1440.png",
+    "preview-zoom-equivalent-200.png",
+    "brand-dark.png",
+    "brand-light.png",
+    "current-dark-1440.png",
+    "current-full-dark-1440.png",
+    "current-calendar-1440.png",
+    "current-light-1440.png",
+    "proposed-dark-1440.png",
+    "proposed-full-dark-1440.png",
+    "youtube-390.png"
+  ],
+  "visualAcceptance": "HOLD — owner approval pending",
+  "zoomLimitation": "Headless browser did not apply native zoom shortcuts. Verified 720 CSS px at DPR 2 as supplemental 200% equivalent reflow; native browser zoom remains unverified.",
+  "currentDashboard": {
+    "chartLoaded": true,
+    "canvases": 2,
+    "title": "Automated Metrics Tracker",
+    "unavailable": false,
+    "downloadCanvasTop": 835.28125
+  },
+  "proposedDownloadChartTop": 548.890625,
+  "browserVerification": "HOLD — see failed or limited checks"
+}

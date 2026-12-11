@@ -1,0 +1,14 @@
+# Follow-up roadmap and acceptance gates
+
+| Phase | Proposed work | Acceptance criteria |
+|---|---|---|
+| M09.1 delivery | Isolated actual-data preview, complete inventory, local adapters, tracker contract/library, evidence | Focused and existing tests pass; every workflow/dataset has an explicit disposition; baseline hashes unchanged; no remote preview calls; unresolved IDs untouched; no private output |
+| Owner visual/data review | Side-by-side production/M09/M09.1 review; canonical YouTube decision; manual 200% zoom; mobile/light/dark review | Explicit owner acceptance, recorded zoom result, no clipped controls/warnings, chart/table access by keyboard, unresolved mappings clearly separated. **Required before any production GUI replacement** |
+| Separately approved data repairs | Explicit derived YouTube input/provenance, date-aligned overlays, endpoint health collection, dated scalar snapshots | Preserve every historical file; source comparisons reconcile; nullable values and signed corrections tested; daily versus period uniqueness never conflated; individual endpoint health distinguishable; no broad workflow refactor |
+| Retention-first collection | Verified Cloudflare/site resources, GSC, optional profile/event/Actions/npm forward history in urgency order | Owner approval of each provider/permission/scheduler; secrets isolated; backfill covers only actually available observations; no made-up earlier history; original provider timezone, sampling, dimensions and completeness retained; quotas/cost confirmed |
+| Approved public production evolution | Promote reviewed components incrementally, keeping production fallback until parity verified | Existing tracker controls/analysis remain accessible; real data charts align, repository and channel filters don't reattribute sources; accessibility/viewport/zoom gates pass; owner approves deployment separately |
+| Optional public trackers | Bing, uptime/performance, expiry, packages | Verified identifiers, truthful availability, precise definitions, rate-limited collection, no inferred historical uptime or unique installs |
+| Private analytics architecture | Access-protected Cloudflare Worker/API/storage; Store and later Stripe only by separate authorization | All origin/alternate routes protected; server authorization tested; customer/raw/private business data absent from public source/build/artifacts; restricted credentials; approved currency/refund/revenue definitions; no customer fields in public exports |
+| Later product refinements | Configurable widgets, command palette, chart exports, reviewed project icons, PWA | Independently scoped interaction/a11y tests, export provenance, no stale private caching; explicit implementation and deployment approval |
+
+Retention order can move data preservation ahead of visual work only after approval. This milestone stops here for owner review; it does not start M10 or any external collector.

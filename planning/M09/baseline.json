@@ -1,0 +1,345 @@
+{
+  "capturedAt": "2026-12-09T06:07:56.296Z",
+  "files": [
+    {
+      "file": ".github/workflows/blog-post-count.yml",
+      "sha256": "40038bfd9bc607d48dd62af917450c893b7c5ba4a99792b603b38aef06edd86c"
+    },
+    {
+      "file": ".github/workflows/github-discovery-metrics.yml",
+      "sha256": "dbc072d33da94d820d8c7314840b10c4f39f18eddb052db3242cef9f8543f433"
+    },
+    {
+      "file": ".github/workflows/github-lifetime-stats.yml",
+      "sha256": "a419a01feb68465126836d633ecf789bcf25c37e752b50c0a696bcfd115c943d"
+    },
+    {
+      "file": ".github/workflows/github-release-metrics.yml",
+      "sha256": "ddf6f6bc3bf0a74672d38c32bdfa129b32ba11b498620714a1dbc33645b7137b"
+    },
+    {
+      "file": ".github/workflows/update-project-previews.yml",
+      "sha256": "a688122168c095d12bb2391b2589a497240b347ef660407adac8e2c8dc9ebad9"
+    },
+    {
+      "file": ".github/workflows/update-stats.yml",
+      "sha256": "4d7a614c75cd04715a4de477ac4fc5d2a2d37f8237d3d8e51745e70b129c550b"
+    },
+    {
+      "file": ".github/workflows/video-count.yml",
+      "sha256": "371d978c77e06e3e15aad240f1b877531b98f2bb84e029ad4a5b242bd3f11ba5"
+    },
+    {
+      "file": ".github/workflows/xmr-btc.yml",
+      "sha256": "2a4911c846ba27c3000f66396c49c67f7007ba2d44c56cf8c44880c3e712c146"
+    },
+    {
+      "file": ".github/workflows/youtube-metrics.yml",
+      "sha256": "2501f36a1bba1ff9098f6162a7a56d1d6fca89611e4dd4e7afef6a6d107208e3"
+    },
+    {
+      "file": ".github/workflows/youtube-summed.yml",
+      "sha256": "e743f21ef261377e24c8b2f833b372d2fe718e14b1207b21a636e073158ce9fc"
+    },
+    {
+      "file": ".github/workflows/youtube.yml",
+      "sha256": "b32861c993622806b4a72e3fca076d86f72afcfd5a6b195417c793392e2e8790"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "f81df5e251a559d2d4f0d1d2c6231e89121e8391ba5fb85de08ef8abe4650980"
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "92644847e51f811d1663bf73158414891c12af51e20a0c9523013be07e79b17d"
+    },
+    {
+      "file": "README.md",
+      "sha256": "acc1c6bf146c03580d7db6fb08c8e2d89a29f64bacdd110aa2ca092670d06379"
+    },
+    {
+      "file": "data/metrics/youtube_enriched.csv",
+      "sha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7"
+    },
+    {
+      "file": "data/metrics/youtube_summary.json",
+      "sha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35"
+    },
+    {
+      "file": "data/project-previews.json",
+      "sha256": "04772b4300d31f122c894809d3dd34bef62d8b824fac6697d412da0edf1052fd"
+    },
+    {
+      "file": "data/xmr-btc/history.csv",
+      "sha256": "38c2203c0944d7ccfd3a9831426ceea7f82fc21e8b81ccc26549c9078d47468c"
+    },
+    {
+      "file": "data/xmr-btc/xmr-btc.json",
+      "sha256": "7f7c9f3feeb911f072d115e7b9749b6d463931b63be3b4a4a13a2e6e0c7c2684"
+    },
+    {
+      "file": "docs/blog-total.csv",
+      "sha256": "3c34c8a22d668a5b411c2d1c9e6a38091363011f66cda7751b268aedfdb0190e"
+    },
+    {
+      "file": "docs/blog-total.txt",
+      "sha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9"
+    },
+    {
+      "file": "docs/contributions.txt",
+      "sha256": "0b592c692713048fb10a6bce270a9e83557d469c7d9c8e4766a6356ea5f89452"
+    },
+    {
+      "file": "docs/css/brand.css",
+      "sha256": "bdbdafd6d6df82526b9e4fdf2a16d91a3f97cbcb3aedf5f759a009fb2dd60365"
+    },
+    {
+      "file": "docs/css/dashboard.css",
+      "sha256": "fb0ce95174aea24ab665e7467d232457b70500269fe007eb900258602460f47a"
+    },
+    {
+      "file": "docs/css/github-releases.css",
+      "sha256": "33ce41c83bc4216c9849ec29393744154c16df251f9cd8b5d05801912c22f92c"
+    },
+    {
+      "file": "docs/css/modern-stats.css",
+      "sha256": "6f714949de149a617b158056623975c57406fedce7c1f4ec9aef157197ea4ce6"
+    },
+    {
+      "file": "docs/css/stats.css",
+      "sha256": "5dd9db6a7080b33371f8800605ffd5fadeba80a800c7ade3a2bf185313c8c3af"
+    },
+    {
+      "file": "docs/index.html",
+      "sha256": "b6722cf971962ed33ba5e6d1bc1a65e7af0257e02b1528cf14aed29242a47e70"
+    },
+    {
+      "file": "docs/js/activity-pulse.js",
+      "sha256": "5f45cce4ee4036d513dbf2f6468c2b94ed2c101f2e0d0353060e9b5ea46ec42e"
+    },
+    {
+      "file": "docs/js/dashboard-controls.js",
+      "sha256": "431adb21d31f0411389748c27858411cccbd327f4a49ec04865f19ee441bb731"
+    },
+    {
+      "file": "docs/js/github-patterns.js",
+      "sha256": "7e68bc41f8d488319f51d4fca736f73ba2085cc8aaa22e21f23b623fe1d977b4"
+    },
+    {
+      "file": "docs/js/github-releases.js",
+      "sha256": "caafea0288180ca8662981ebf4eb03e27a230b1b6789b86ac9cdeada5a9e707e"
+    },
+    {
+      "file": "docs/js/while-away.js",
+      "sha256": "93e7eecc3fd2fa0053a0dc7640f4b10446de83ee859a3f10bbf19704bdfde481"
+    },
+    {
+      "file": "docs/js/yt-insights.js",
+      "sha256": "dc4c0cc49a1db7713c8767ceaba868c7368d4cddaa7d2589a0c2be0fcacdefd3"
+    },
+    {
+      "file": "docs/js/yt-metrics-card.js",
+      "sha256": "8277af4f3adf117c2c505393fb9620718b71300104461ff5f1602df0f8119b5b"
+    },
+    {
+      "file": "docs/js/yt-overlays.js",
+      "sha256": "78622daf63a3d4db7123502b5f16530100f4af32e97bdba5abdfd1b229476511"
+    },
+    {
+      "file": "docs/lifetime-contributions.txt",
+      "sha256": "bc13b93fa1102736cf1f7458e6ef7b5841fe43145e7a4689c39bb7dfbefdac0b"
+    },
+    {
+      "file": "docs/metrics/github_discovery_history.json",
+      "sha256": "f452c8332f359a090d8233b60c3eb559eb25700cee9acc91d87fd44c12088751"
+    },
+    {
+      "file": "docs/metrics/github_discovery_summary.json",
+      "sha256": "c1bb0bc5968348f0240fbeefe7e60b6b7f656a0229461cf6ba4d45f4e98aaf2d"
+    },
+    {
+      "file": "docs/metrics/github_releases_history.json",
+      "sha256": "a1831de90efa8e0553584debdcdc5d008d0ed6e7cbe565881964656ecba9b6c2"
+    },
+    {
+      "file": "docs/metrics/github_releases_summary.json",
+      "sha256": "4ae7acdd7aae3502a0d8d982d5d8483761b7bcbcb222a00f98304c1e1337adc4"
+    },
+    {
+      "file": "docs/metrics/youtube_enriched.csv",
+      "sha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7"
+    },
+    {
+      "file": "docs/metrics/youtube_summary.json",
+      "sha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35"
+    },
+    {
+      "file": "docs/release-downloads.txt",
+      "sha256": "189e0648059c1c8177d87748d393909bdd475a8b11f21d2cc1edf13463b25bb7"
+    },
+    {
+      "file": "docs/repos.txt",
+      "sha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+    },
+    {
+      "file": "docs/research/M08_DATA_SOURCE_AUDIT.md",
+      "sha256": "420fe59f5cd4be8e18bc6a20c3db108d530e2e3a123fc1e0ac5b2a92f500b2b1"
+    },
+    {
+      "file": "docs/total-subscribers.txt",
+      "sha256": "ef1de58fa9beaabbe5d9344615cd7c52bdf52c059911f055d3c191fd494fb9f3"
+    },
+    {
+      "file": "docs/video-count.txt",
+      "sha256": "0b231e6276c80498fc00f64b619c255a79c9a7eeaa68ade2c7e871923fc5e397"
+    },
+    {
+      "file": "docs/xmr-btc.json",
+      "sha256": "250baed4cb656f9f07c38ce403b2dc9ff36c66e87094cd1158e0f9ee6b00b079"
+    },
+    {
+      "file": "docs/youtube-sum.json",
+      "sha256": "9d9dce969721e700b86c0ce5ed32ed26f19a8979fdb258506d3d518d815b5467"
+    },
+    {
+      "file": "docs/youtube.json",
+      "sha256": "aa1c45c18a536a69fcf204f68bca65f6bbe17b8b53cce3372963505e7bd492b0"
+    },
+    {
+      "file": "docs/youtube/youtube-history-sum.csv",
+      "sha256": "2dd8fbe457df573b344bdb4d7a0e1930a80a5d2b8bae373efc35af600e9fbd85"
+    },
+    {
+      "file": "docs/youtube/youtube-history-summed.csv",
+      "sha256": "db0f32a7e601e927b21b2369b43b1c595b4a419a6ac1d5bef23b297d73375b94"
+    },
+    {
+      "file": "fetch_total_posts.py",
+      "sha256": "3ec4766d2175b6da97a264bdd2f5f7e3c707cb15b18c60ba3e46570911be787c"
+    },
+    {
+      "file": "generated/project-previews/404cache.webp",
+      "sha256": "d2d6918a74160e9dbe7fb2d1da42e22b389ed0d0f7e8226b3fbef1517b0c7fe6"
+    },
+    {
+      "file": "generated/project-previews/astrogenesis.webp",
+      "sha256": "dd5b8c5387ea0821a92e556ae440c4a831cfd48595768c08397ece5f0f4fa97f"
+    },
+    {
+      "file": "generated/project-previews/clipsift.webp",
+      "sha256": "91c6fd0ce916738e81a7ab15b9db56c223d5783149140dc8f98b4b3155f663e1"
+    },
+    {
+      "file": "generated/project-previews/font-size-tweak.webp",
+      "sha256": "11c0acf0f3bc307c1f801f6303537d4b3ddbf1fab654ac383e338f5603ce4918"
+    },
+    {
+      "file": "generated/project-previews/get-optimized.webp",
+      "sha256": "b68f5abc0ddd03e5ba900859fa736b8d7b59e45e5c7bc328c0e30bb1019d82e6"
+    },
+    {
+      "file": "generated/project-previews/hex-labs.webp",
+      "sha256": "e093bfd7ebc78715a66061c167af7dad698cb709de61685bf2a9b8e8d72d7821"
+    },
+    {
+      "file": "generated/project-previews/maintenance-goblin.webp",
+      "sha256": "ede648edbe8f5e6d732f675b516b00c22461258e670c519b78e95e10395dd016"
+    },
+    {
+      "file": "generated/project-previews/manifest.json",
+      "sha256": "9610d6bb891bca6647833fa5ca904e9ac7acbd1bd798e21147f1756877bef998"
+    },
+    {
+      "file": "generated/project-previews/virtual-stock-market.webp",
+      "sha256": "6eda2acbb6695e9d1a464635f42db791f44d81c4e239de933e0ae0b079b0e3ff"
+    },
+    {
+      "file": "generated/project-previews/youtube-tracker.webp",
+      "sha256": "4def5e48fa6b0c2187735b8fe9c1d5e5d05025dfc73a5ae21d02de55d2f0955f"
+    },
+    {
+      "file": "meta-prompts/create a token-efficient Codex context architecture prompt.md",
+      "sha256": "48b8af938041631f0bcc1ccc0514f1a54467bbf48cb4c5d369b74665f0509332"
+    },
+    {
+      "file": "meta-prompts/interactive-visual-discovery-workshop.md",
+      "sha256": "a291c6f0e406a6e3e284ddd5849063a2518fefa5d1e4be54a0cf4d9871ae8579"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "6e99bbccc79b4ac8220df84557770249bf81d8d35c1448f2859f527d9707fb49"
+    },
+    {
+      "file": "package.json",
+      "sha256": "00c707ce91a987091d8370ec82ee7e7fa83f3fd10ff483072d5c530a17ffc1d1"
+    },
+    {
+      "file": "scripts/capture-project-previews.js",
+      "sha256": "a9efcdb6625c8aad74dc7e6c834d706e755c4b1f5077675dc16d9add47888e43"
+    },
+    {
+      "file": "scripts/github_discovery_metrics.js",
+      "sha256": "4cddf13e0df08ca758decaf071f6b44abcdf501bfbd3720e07ecae3fe26d9050"
+    },
+    {
+      "file": "scripts/github_lifetime_stats.js",
+      "sha256": "a2fb53ac6d34873f53c07ca9a05e8be8443c5723e1fcd167dc1139a0ce717927"
+    },
+    {
+      "file": "scripts/github_release_config.js",
+      "sha256": "4c12ae1ef26a6e4211420aaba526ff4f64e00f192bb15e71d752947172db6685"
+    },
+    {
+      "file": "scripts/github_release_metrics.js",
+      "sha256": "d99c5599f5d6df200852174e8ae248b8d29d6dcce03287bdd092e98d0f7ed4b4"
+    },
+    {
+      "file": "scripts/project_metrics_config.js",
+      "sha256": "ffbc9290e1127d1ea4d7ba7937261881291accc4ddbf9f5702f8f60d730cc9fb"
+    },
+    {
+      "file": "scripts/update_stats.js",
+      "sha256": "fffc272414194bb2783b41f8930bbbc431a5ad6499c0bbf6bf1c8535b8e23c44"
+    },
+    {
+      "file": "scripts/update_total_subscribers.py",
+      "sha256": "7af30a4721e00ca5148cdbf11120f0eae9825a32dd9f4102fdfee08f6088dcb9"
+    },
+    {
+      "file": "scripts/yt_metrics.py",
+      "sha256": "a5d6373770603f4969d49f1df0c93f53a7cbe01a9945245d71834cc97ed2424f"
+    },
+    {
+      "file": "tests/github_discovery_metrics.test.js",
+      "sha256": "93c22e472c1cb3737ba627fa8ef4ad22d741bbbbbcfdd642b8e7570606e2046f"
+    },
+    {
+      "file": "tests/github_download_patterns.test.js",
+      "sha256": "1f0ca12cad41280e60bd37f47d5cad80a04d044adc3e9927f595c9a021370979"
+    },
+    {
+      "file": "tests/github_lifetime_stats.test.js",
+      "sha256": "0e3e9001e09bd0902f7a4d4e29dcbfd1f3bc93cb321f997362ec67a1670ffe6a"
+    },
+    {
+      "file": "tests/github_release_metrics.test.js",
+      "sha256": "3da49d8700da78ac23b2eca79bdd0e695fd078d1dc9760f02f0cb1a1756769b1"
+    },
+    {
+      "file": "tests/project_previews.test.js",
+      "sha256": "bedbe6a788855a38047621f500656adff01c1813b09bd69846a1f25db72b7c1d"
+    },
+    {
+      "file": "tests/test_fetch_total_posts.py",
+      "sha256": "1f25c720fda2d17f0ba03d73f937065ea452451d05838fdc9593df3a572b508a"
+    },
+    {
+      "file": "tests/while_away.test.js",
+      "sha256": "ba4a1228c1a7597cd2588d99648b668f7070bef39b58a6bf47869de3d69a8e09"
+    },
+    {
+      "file": "youtube/youtube-history.csv",
+      "sha256": "352f761225ae7a926d7f14e0c10698b3594f48fc76d4c2d3ea4d4569b5c81807"
+    }
+  ]
+}

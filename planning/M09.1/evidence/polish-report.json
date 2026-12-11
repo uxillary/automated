@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "name": "Self-hosted display and body fonts loaded",
+      "pass": true
+    },
+    {
+      "name": "Seven compact destinations and GitHub glyph",
+      "pass": true
+    },
+    {
+      "name": "Explorer and global scope controls accessible",
+      "pass": true
+    },
+    {
+      "name": "Cross-year dates explicitly formatted",
+      "pass": true
+    },
+    {
+      "name": "Chart keyboard updates inspector",
+      "pass": true
+    },
+    {
+      "name": "Chart hover crosshair visible",
+      "pass": true
+    },
+    {
+      "name": "Compact activity starts with five signals",
+      "pass": true
+    },
+    {
+      "name": "Older signals disclosed",
+      "pass": true
+    },
+    {
+      "name": "Momentum rows align",
+      "pass": true
+    },
+    {
+      "name": "Tracked and pending projects separated",
+      "pass": true
+    },
+    {
+      "name": "Pending identities omit empty metrics",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 768",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation opens",
+      "pass": true
+    },
+    {
+      "name": "Escape closes menu and restores focus",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation selects and closes",
+      "pass": true
+    },
+    {
+      "name": "Mobile project cards no overflow",
+      "pass": true
+    },
+    {
+      "name": "Light theme set",
+      "pass": true
+    },
+    {
+      "name": "No runtime or HTTP errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No remote asset/API requests",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "remote": []
+}

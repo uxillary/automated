@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a",
+    "name": "Resonance",
+    "direction": "Activity pulse / waveform"
+  },
+  {
+    "id": "b",
+    "name": "Ascent",
+    "direction": "Ascending analytics / growth"
+  },
+  {
+    "id": "c",
+    "name": "Signal A",
+    "direction": "A monogram with an activity waveform"
+  }
+]

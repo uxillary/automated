@@ -1,0 +1,277 @@
+{
+  "milestone": "M09.1B",
+  "checks": [
+    {
+      "name": "Seven destinations and one active item",
+      "pass": true
+    },
+    {
+      "name": "Actual overview totals retained",
+      "pass": true
+    },
+    {
+      "name": "Coverage warning visible; no unconfigured tracker panels",
+      "pass": true
+    },
+    {
+      "name": "Return comparison progressively disclosed",
+      "pass": true
+    },
+    {
+      "name": "Milestone has accessible progress",
+      "pass": true
+    },
+    {
+      "name": "GitHub chart mode total",
+      "pass": true
+    },
+    {
+      "name": "GitHub chart mode avg",
+      "pass": true
+    },
+    {
+      "name": "GitHub chart mode daily",
+      "pass": true
+    },
+    {
+      "name": "Repository discovery reachable",
+      "pass": true
+    },
+    {
+      "name": "Source mismatch warning visible",
+      "pass": true
+    },
+    {
+      "name": "Channel controls disclosed by default",
+      "pass": true
+    },
+    {
+      "name": "Published source stays distinct",
+      "pass": true
+    },
+    {
+      "name": "Empty cohort remains unavailable",
+      "pass": true
+    },
+    {
+      "name": "Metric, daily mode and overlays retained",
+      "pass": true
+    },
+    {
+      "name": "Website catalogue retained",
+      "pass": true
+    },
+    {
+      "name": "Publishing history reachable",
+      "pass": true
+    },
+    {
+      "name": "Pending identities disclosed",
+      "pass": true
+    },
+    {
+      "name": "Project search works",
+      "pass": true
+    },
+    {
+      "name": "Real activity retained",
+      "pass": true
+    },
+    {
+      "name": "Calendar period retained",
+      "pass": true
+    },
+    {
+      "name": "Private trackers stay inactive",
+      "pass": true
+    },
+    {
+      "name": "Local visibility controls retained",
+      "pass": true
+    },
+    {
+      "name": "Optional market history retained",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 overview",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 github",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 youtube",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 websites",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 projects",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 activity",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1440 settings",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 overview",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 github",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 youtube",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 websites",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 projects",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 activity",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 1024 settings",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 overview",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 github",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 youtube",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 websites",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 projects",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 activity",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 768 settings",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 overview",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 github",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 youtube",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 websites",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 projects",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 activity",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 390 settings",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 overview",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 github",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 youtube",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 websites",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 projects",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 activity",
+      "pass": true
+    },
+    {
+      "name": "No page overflow: 320 settings",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu opens",
+      "pass": true
+    },
+    {
+      "name": "Escape returns focus",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation closes on selection",
+      "pass": true
+    },
+    {
+      "name": "Light theme works",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion respected",
+      "pass": true
+    },
+    {
+      "name": "No runtime or HTTP errors",
+      "pass": true
+    },
+    {
+      "name": "No remote requests",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "screenshots": [
+    "m091b-overview-desktop.png",
+    "m091b-github-desktop.png",
+    "m091b-youtube-desktop.png",
+    "m091b-websites-desktop.png",
+    "m091b-projects-desktop.png",
+    "m091b-overview-mobile.png",
+    "m091b-overview-light.png"
+  ],
+  "overviewHeight": 1050
+}

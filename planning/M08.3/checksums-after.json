@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "comparedAt": "2026-12-09T04:40:37.910Z",
+  "checked": 25,
+  "unchanged": 25,
+  "independentCollectorUpdates": [],
+  "files": [
+    {
+      "file": "data/metrics/youtube_enriched.csv",
+      "beforeSha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7",
+      "afterSha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7",
+      "bytes": 105016,
+      "unchanged": true
+    },
+    {
+      "file": "data/metrics/youtube_summary.json",
+      "beforeSha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35",
+      "afterSha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35",
+      "bytes": 1163,
+      "unchanged": true
+    },
+    {
+      "file": "data/project-previews.json",
+      "beforeSha256": "04772b4300d31f122c894809d3dd34bef62d8b824fac6697d412da0edf1052fd",
+      "afterSha256": "04772b4300d31f122c894809d3dd34bef62d8b824fac6697d412da0edf1052fd",
+      "bytes": 1841,
+      "unchanged": true
+    },
+    {
+      "file": "data/xmr-btc/history.csv",
+      "beforeSha256": "38c2203c0944d7ccfd3a9831426ceea7f82fc21e8b81ccc26549c9078d47468c",
+      "afterSha256": "38c2203c0944d7ccfd3a9831426ceea7f82fc21e8b81ccc26549c9078d47468c",
+      "bytes": 60122,
+      "unchanged": true
+    },
+    {
+      "file": "data/xmr-btc/xmr-btc.json",
+      "beforeSha256": "7f7c9f3feeb911f072d115e7b9749b6d463931b63be3b4a4a13a2e6e0c7c2684",
+      "afterSha256": "7f7c9f3feeb911f072d115e7b9749b6d463931b63be3b4a4a13a2e6e0c7c2684",
+      "bytes": 81,
+      "unchanged": true
+    },
+    {
+      "file": "docs/blog-total.csv",
+      "beforeSha256": "3c34c8a22d668a5b411c2d1c9e6a38091363011f66cda7751b268aedfdb0190e",
+      "afterSha256": "3c34c8a22d668a5b411c2d1c9e6a38091363011f66cda7751b268aedfdb0190e",
+      "bytes": 27132,
+      "unchanged": true
+    },
+    {
+      "file": "docs/blog-total.txt",
+      "beforeSha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9",
+      "afterSha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9",
+      "bytes": 2,
+      "unchanged": true
+    },
+    {
+      "file": "docs/contributions.txt",
+      "beforeSha256": "0b592c692713048fb10a6bce270a9e83557d469c7d9c8e4766a6356ea5f89452",
+      "afterSha256": "0b592c692713048fb10a6bce270a9e83557d469c7d9c8e4766a6356ea5f89452",
+      "bytes": 4,
+      "unchanged": true
+    },
+    {
+      "file": "docs/lifetime-contributions.txt",
+      "beforeSha256": "bc13b93fa1102736cf1f7458e6ef7b5841fe43145e7a4689c39bb7dfbefdac0b",
+      "afterSha256": "bc13b93fa1102736cf1f7458e6ef7b5841fe43145e7a4689c39bb7dfbefdac0b",
+      "bytes": 6,
+      "unchanged": true
+    },
+    {
+      "file": "docs/metrics/github_discovery_history.json",
+      "beforeSha256": "f452c8332f359a090d8233b60c3eb559eb25700cee9acc91d87fd44c12088751",
+      "afterSha256": "f452c8332f359a090d8233b60c3eb559eb25700cee9acc91d87fd44c12088751",
+      "bytes": 44535,
+      "unchanged": true
+    },
+    {
+      "file": "docs/metrics/github_discovery_summary.json",
+      "beforeSha256": "c1bb0bc5968348f0240fbeefe7e60b6b7f656a0229461cf6ba4d45f4e98aaf2d",
+      "afterSha256": "c1bb0bc5968348f0240fbeefe7e60b6b7f656a0229461cf6ba4d45f4e98aaf2d",
+      "bytes": 3990,
+      "unchanged": true
+    },
+    {
+      "file": "docs/metrics/github_releases_history.json",
+      "beforeSha256": "a1831de90efa8e0553584debdcdc5d008d0ed6e7cbe565881964656ecba9b6c2",
+      "afterSha256": "a1831de90efa8e0553584debdcdc5d008d0ed6e7cbe565881964656ecba9b6c2",
+      "bytes": 81747,
+      "unchanged": true
+    },
+    {
+      "file": "docs/metrics/github_releases_summary.json",
+      "beforeSha256": "4ae7acdd7aae3502a0d8d982d5d8483761b7bcbcb222a00f98304c1e1337adc4",
+      "afterSha256": "4ae7acdd7aae3502a0d8d982d5d8483761b7bcbcb222a00f98304c1e1337adc4",
+      "bytes": 11176,
+      "unchanged": true
+    },
+    {
+      "file": "docs/metrics/youtube_enriched.csv",
+      "beforeSha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7",
+      "afterSha256": "257beb4c5304c7f650869c14de27fdd8ef784b0e02ae22bcb26ce4a5e1cf02a7",
+      "bytes": 105016,
+      "unchanged": true
+    },
+    {
+      "file": "docs/metrics/youtube_summary.json",
+      "beforeSha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35",
+      "afterSha256": "95ccab2d489f46e35407995b9ccf1f2ae5be8c014db773f27d3f298a0438be35",
+      "bytes": 1163,
+      "unchanged": true
+    },
+    {
+      "file": "docs/release-downloads.txt",
+      "beforeSha256": "189e0648059c1c8177d87748d393909bdd475a8b11f21d2cc1edf13463b25bb7",
+      "afterSha256": "189e0648059c1c8177d87748d393909bdd475a8b11f21d2cc1edf13463b25bb7",
+      "bytes": 6,
+      "unchanged": true
+    },
+    {
+      "file": "docs/repos.txt",
+      "beforeSha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8",
+      "afterSha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8",
+      "bytes": 2,
+      "unchanged": true
+    },
+    {
+      "file": "docs/total-subscribers.txt",
+      "beforeSha256": "ef1de58fa9beaabbe5d9344615cd7c52bdf52c059911f055d3c191fd494fb9f3",
+      "afterSha256": "ef1de58fa9beaabbe5d9344615cd7c52bdf52c059911f055d3c191fd494fb9f3",
+      "bytes": 5,
+      "unchanged": true
+    },
+    {
+      "file": "docs/video-count.txt",
+      "beforeSha256": "0b231e6276c80498fc00f64b619c255a79c9a7eeaa68ade2c7e871923fc5e397",
+      "afterSha256": "0b231e6276c80498fc00f64b619c255a79c9a7eeaa68ade2c7e871923fc5e397",
+      "bytes": 5,
+      "unchanged": true
+    },
+    {
+      "file": "docs/xmr-btc.json",
+      "beforeSha256": "250baed4cb656f9f07c38ce403b2dc9ff36c66e87094cd1158e0f9ee6b00b079",
+      "afterSha256": "250baed4cb656f9f07c38ce403b2dc9ff36c66e87094cd1158e0f9ee6b00b079",
+      "bytes": 83,
+      "unchanged": true
+    },
+    {
+      "file": "docs/youtube-sum.json",
+      "beforeSha256": "9d9dce969721e700b86c0ce5ed32ed26f19a8979fdb258506d3d518d815b5467",
+      "afterSha256": "9d9dce969721e700b86c0ce5ed32ed26f19a8979fdb258506d3d518d815b5467",
+      "bytes": 631,
+      "unchanged": true
+    },
+    {
+      "file": "docs/youtube.json",
+      "beforeSha256": "aa1c45c18a536a69fcf204f68bca65f6bbe17b8b53cce3372963505e7bd492b0",
+      "afterSha256": "aa1c45c18a536a69fcf204f68bca65f6bbe17b8b53cce3372963505e7bd492b0",
+      "bytes": 631,
+      "unchanged": true
+    },
+    {
+      "file": "docs/youtube/youtube-history-sum.csv",
+      "beforeSha256": "2dd8fbe457df573b344bdb4d7a0e1930a80a5d2b8bae373efc35af600e9fbd85",
+      "afterSha256": "2dd8fbe457df573b344bdb4d7a0e1930a80a5d2b8bae373efc35af600e9fbd85",
+      "bytes": 136789,
+      "unchanged": true
+    },
+    {
+      "file": "docs/youtube/youtube-history-summed.csv",
+      "beforeSha256": "db0f32a7e601e927b21b2369b43b1c595b4a419a6ac1d5bef23b297d73375b94",
+      "afterSha256": "db0f32a7e601e927b21b2369b43b1c595b4a419a6ac1d5bef23b297d73375b94",
+      "bytes": 21009,
+      "unchanged": true
+    },
+    {
+      "file": "youtube/youtube-history.csv",
+      "beforeSha256": "352f761225ae7a926d7f14e0c10698b3594f48fc76d4c2d3ea4d4569b5c81807",
+      "afterSha256": "352f761225ae7a926d7f14e0c10698b3594f48fc76d4c2d3ea4d4569b5c81807",
+      "bytes": 142880,
+      "unchanged": true
+    }
+  ]
+}

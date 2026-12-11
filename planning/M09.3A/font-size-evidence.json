@@ -1,0 +1,47 @@
+{
+  "checkedOn": "2026-12-10",
+  "readme": {
+    "url": "https://github.com/uxillary/font-size-tweak/blob/main/README.md",
+    "sha": "83d13b3601d319b86b082e612cb795010bc803d4",
+    "findings": [
+      "Repository describes the utility as free and open source.",
+      "Optional Pro section calls Pro a separate commercial edition."
+    ],
+    "excerpt": "## Optional: Font Size Tweak Pro\n\nFree remains an independent, MIT-licensed utility. If you want to keep named setups and revisit changes, [explore the separate Pro edition](https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=github_readme_compare). Pro is £7 GBP one-time for up to three devices, currently for UK customers; check its website for purchase availability.\n\n| Capability | Free | Pro |\n| --- | --- | --- |\n| Five classic size controls | Quick or individual adjustment | The same five areas |\n| Preview | Sample text and current/proposed values | Illustrative Current/Selected interface preview |\n| Captured Original restore and session Undo | Included | Included |\n| Named local presets and persistent History | Not included | Save selected sizes; restore recorded states after restarting |\n| Distribution | Portable, open source, no activation | Commercial installer with licence activation |\n\nBoth editions have the same Windows component limitations. Pro does not make unsupported interfaces respond, sync presets to the cloud or switch setups automatically between monitors. Continue using the [free download](https://github.com/uxillary/font-size-tweak/releases/latest) if its adjustment and recovery controls meet your needs.\n\n"
+  },
+  "releases": [
+    {
+      "id": 376794812,
+      "tag": "v1.1.0",
+      "publishedAt": "2026-08-26T00:35:59Z",
+      "url": "https://github.com/uxillary/font-size-tweak/releases/tag/v1.1.0",
+      "assets": [
+        {
+          "id": 529999169,
+          "name": "FontSizeTweak-v1.1.0.sha256"
+        },
+        {
+          "id": 529999176,
+          "name": "FontSizeTweak-v1.1.0.zip"
+        },
+        {
+          "id": 529998977,
+          "name": "FontSizeTweak.exe"
+        }
+      ]
+    },
+    {
+      "id": 233617246,
+      "tag": "v1.0.0",
+      "publishedAt": "2025-07-18T20:45:30Z",
+      "url": "https://github.com/uxillary/font-size-tweak/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "id": 274204651,
+          "name": "FontSizeTweak-v1.0.zip"
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only mapping evidence; not collector activation or historical snapshots."
+}

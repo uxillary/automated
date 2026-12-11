@@ -1,0 +1,4 @@
+'use strict';
+const C=require('./core.cjs');
+async function gscToken(env,{fetchImpl=fetch}={}){if(env.GSC_ACCESS_TOKEN)return env.GSC_ACCESS_TOKEN;if(!env.GSC_CLIENT_ID||!env.GSC_CLIENT_SECRET||!env.GSC_REFRESH_TOKEN)throw Error('Search Console OAuth configuration required');const request=C.transport({fetchImpl,hosts:['oauth2.googleapis.com']});const {data}=await request('https://oauth2.googleapis.com/token',{method:'POST',form:true,body:{grant_type:'refresh_token',client_id:env.GSC_CLIENT_ID,client_secret:env.GSC_CLIENT_SECRET,refresh_token:env.GSC_REFRESH_TOKEN}});if(typeof data.access_token!=='string'||!data.access_token.length||data.token_type?.toLowerCase()!=='bearer'||!Number.isFinite(data.expires_in)||data.expires_in<=0)throw C.fail('authentication');return data.access_token;}
+module.exports={gscToken};

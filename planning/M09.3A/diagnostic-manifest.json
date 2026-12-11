@@ -1,0 +1,18 @@
+{
+  "purpose": "Current local file versions needed on the reviewed GitHub ref before manual dispatch; no automatic publication",
+  "files": [
+    ".github/workflows/github-access-diagnostic.yml",
+    "scripts/github_access_diagnostic.cjs",
+    "tests/github_access_diagnostic.test.cjs",
+    "planning/M09.2/collectors/core.cjs",
+    "planning/M09.2/collectors/github.cjs",
+    "scripts/metrics/registry.js",
+    "scripts/metrics/time.js",
+    "scripts/metrics/catalog.js",
+    "scripts/metrics/health.js",
+    "scripts/github_discovery_metrics.js",
+    "scripts/project_metrics_config.js",
+    "data/project-registry.json",
+    "data/project-registry.schema.json"
+  ]
+}
