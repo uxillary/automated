@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "name": "dark primary and secondary palette text exceed 4.5:1",
+      "pass": true
+    },
+    {
+      "name": "light primary and secondary palette text exceed 4.5:1",
+      "pass": true
+    },
+    {
+      "name": "Small-screen rendered chart labels at least 11px",
+      "pass": true
+    },
+    {
+      "name": "Achievement remaining counts match observed totals",
+      "pass": true
+    },
+    {
+      "name": "Actual image-load failure reveals fallback",
+      "pass": true
+    }
+  ],
+  "paletteContrast": {
+    "dark": {
+      "text": 15.539858204961078,
+      "muted": 9.710987079191101
+    },
+    "light": {
+      "text": 15.732661451376083,
+      "muted": 6.90065160948075
+    }
+  },
+  "smallestRenderedChartLabel": 12.959821428571429
+}

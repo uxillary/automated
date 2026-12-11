@@ -1,7 +1,27 @@
 {
   "baselineAt": "2026-12-10T04:01:30.549Z",
-  "checkedAt": "2026-12-11T03:05:58.161Z",
+  "checkedAt": "2026-12-11T03:28:38.458Z",
   "filesChecked": 195,
-  "changed": [],
-  "pass": true
+  "changed": [
+    "data/metrics/youtube_enriched.csv",
+    "data/metrics/youtube_summary.json",
+    "data/xmr-btc/history.csv",
+    "data/xmr-btc/xmr-btc.json",
+    "docs/blog-total.csv",
+    "docs/contributions.txt",
+    "docs/lifetime-contributions.txt",
+    "docs/metrics/github_discovery_history.json",
+    "docs/metrics/github_discovery_summary.json",
+    "docs/metrics/github_releases_history.json",
+    "docs/metrics/github_releases_summary.json",
+    "docs/metrics/youtube_enriched.csv",
+    "docs/metrics/youtube_summary.json",
+    "docs/release-downloads.txt",
+    "docs/youtube-sum.json",
+    "docs/youtube.json",
+    "docs/youtube/youtube-history-sum.csv",
+    "docs/youtube/youtube-history-summed.csv",
+    "youtube/youtube-history.csv"
+  ],
+  "pass": false
 }

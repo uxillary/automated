@@ -1,0 +1,37 @@
+{
+  "milestone": "M09.1C",
+  "browser": "Native Windows Microsoft Edge",
+  "url": "http://127.0.0.1:4181/planning/M09.1/",
+  "method": "Native Ctrl+Plus input; browser menu and toolbar explicitly reported Zoom 200%. No CSS zoom or device-scale emulation.",
+  "checks": [
+    {
+      "name": "Original menu zoom 100%",
+      "pass": true
+    },
+    {
+      "name": "Native browser menu zoom 200%",
+      "pass": true
+    },
+    {
+      "name": "Overview reflow and mobile navigation",
+      "pass": true
+    },
+    {
+      "name": "GitHub chart labels and controls remain readable",
+      "pass": true
+    },
+    {
+      "name": "Calendar aligns and remains readable without horizontal page scrolling",
+      "pass": true
+    },
+    {
+      "name": "Selecting 25 November shows 2026-11-25 · 11 observed downloads",
+      "pass": true
+    },
+    {
+      "name": "Restored menu zoom 100% and overview",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

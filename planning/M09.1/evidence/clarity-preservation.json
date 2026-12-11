@@ -1,0 +1,16 @@
+{
+  "milestone": "M09.1C",
+  "revision": "cac7c4b0d55412e494c4ac0c4832d55743e1ab44",
+  "filesChecked": 77,
+  "protectedPaths": [
+    "data",
+    "docs",
+    "scripts",
+    ".github",
+    "youtube",
+    "planning/M09.3A"
+  ],
+  "unchanged": true,
+  "previewSnapshotUnchanged": true,
+  "legacyBaselineNote": "The 10 December baseline predates 19 committed collector updates already present when this pass began. Those observations were not reset or rewritten."
+}
