@@ -1,0 +1,84 @@
+{
+  "builtAt": "2026-12-11T04:38:41.264Z",
+  "commit": null,
+  "asOf": "2026-12-11",
+  "latestObservation": "2026-12-11",
+  "provenance": [
+    {
+      "file": "docs/metrics/github_releases_history.json",
+      "sha256": "57aa67d36b27f387ca5ba47d70cb3b4040655b2e80e313492eac9ed828eca363"
+    },
+    {
+      "file": "docs/metrics/github_discovery_history.json",
+      "sha256": "db8c8fd3686f521e28bfbdb73b56291099add439e2f0ff5eb84de24921939a44"
+    },
+    {
+      "file": "youtube/youtube-history.csv",
+      "sha256": "4bd9dc730fc81a572d8985a72c1d0d8679faa6cb2579dd843f5561bee17ffbfb"
+    },
+    {
+      "file": "docs/youtube/youtube-history-sum.csv",
+      "sha256": "7e05f9bc9a9acbc3d131b089beb31e696b96f7628faf462bf3d0cb19c1a2fbe2"
+    },
+    {
+      "file": "docs/youtube/youtube-history-summed.csv",
+      "sha256": "950d314ad2e7019e0a7cedf495b2e15a5242be52a1c4c2ba0b6337ae1d0d6357"
+    },
+    {
+      "file": "docs/metrics/youtube_enriched.csv",
+      "sha256": "10ed41ccb3ca4e50d2a16aab75a7efca1a5f306367fd9b1c74026a907ab13ba6"
+    },
+    {
+      "file": "docs/metrics/youtube_summary.json",
+      "sha256": "39abbaa6e0d73a47b04a0844f7e73e1db0b9692ed3afc5f71d7c04dc3418717a"
+    },
+    {
+      "file": "data/xmr-btc/history.csv",
+      "sha256": "0c7d469fd3c23c0149cd9d37112dd9985ebad983451e3cbae40c99011aeaf74c"
+    },
+    {
+      "file": "data/xmr-btc/xmr-btc.json",
+      "sha256": "bed3a43ff33e359e1ac4c37c924b34a4c0d11cef61529cab07f763d913be7af2"
+    },
+    {
+      "file": "data/project-registry.json",
+      "sha256": "583f6d854876169429d77b16e2f466b342d321e05cedf5844abba9979fbb6c77"
+    },
+    {
+      "file": "docs/blog-total.csv",
+      "sha256": "af70942cf548bda9ba8660ce82ef94a8b18a7d058d853ef3506c8133b249439c"
+    },
+    {
+      "file": "generated/project-previews/manifest.json",
+      "sha256": "9610d6bb891bca6647833fa5ca904e9ac7acbd1bd798e21147f1756877bef998"
+    },
+    {
+      "file": "docs/repos.txt",
+      "sha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+    },
+    {
+      "file": "docs/contributions.txt",
+      "sha256": "d1ff46f6ba3122341f579e279e26035dc9f2ccbcb3d5b2a2932db49cac9d8749"
+    },
+    {
+      "file": "docs/lifetime-contributions.txt",
+      "sha256": "b51ea394b7dbf105866f7669381acc9bb78a305b23aee5afabb9db21ceae746c"
+    },
+    {
+      "file": "docs/release-downloads.txt",
+      "sha256": "8d0c80fd853a8251b7c7ec8e70148080643d229796c068c3f56cef192b7d59c7"
+    },
+    {
+      "file": "docs/video-count.txt",
+      "sha256": "0b231e6276c80498fc00f64b619c255a79c9a7eeaa68ade2c7e871923fc5e397"
+    },
+    {
+      "file": "docs/total-subscribers.txt",
+      "sha256": "ef1de58fa9beaabbe5d9344615cd7c52bdf52c059911f055d3c191fd494fb9f3"
+    },
+    {
+      "file": "docs/blog-total.txt",
+      "sha256": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9"
+    }
+  ]
+}

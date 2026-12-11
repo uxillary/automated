@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Automated Metrics Tracker</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Automated snapshots of my projects, platforms and growth over time." />
+  <link rel="stylesheet" href="css/stats.css">
+  <link rel="stylesheet" href="css/modern-stats.css">
+  <link rel="stylesheet" href="css/brand.css">
+  <link rel="stylesheet" href="css/github-releases.css?v=7">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.4;
+      letter-spacing: .01em;
+    }
+
+    .container {
+      max-width: 1240px;
+      padding: 28px 16px 46px;
+    }
+
+    .dashboard-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .title-block h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.5rem, 1.9vw, 2rem);
+      font-weight: 760;
+      letter-spacing: .01em;
+    }
+
+    .title-block h1 i {
+      margin-right: 10px;
+      color: #ff3945;
+      filter: drop-shadow(0 4px 10px rgba(255, 0, 32, .28));
+    }
+
+    .section-title i, .control-label i, summary i {
+      margin-right: 7px;
+      color: var(--accent);
+    }
+
+    .control-label i {
+      width: 14px;
+      text-align: center;
+    }
+
+    .icon-heading {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .title-block p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 10px;
+    }
+
+    .control-toggle {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      background: var(--card-bg);
+      color: var(--fg);
+      font-size: .9rem;
+    }
+    .control-stack {
+      display: grid;
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .control-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .chip-btn {
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--fg);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: .84rem;
+      cursor: pointer;
+    }
+    .chip-btn.active {
+      border-color: rgba(99, 102, 241, .8);
+      background: rgba(99, 102, 241, .14);
+    }
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 9px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card-bg);
+      font-size: .82rem;
+    }
+    .selection-badge {
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    #kpiGrid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 14px;
+      padding: 0;
+    }
+
+    .kpi-card {
+      grid-column: span 1;
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      background: linear-gradient(160deg, var(--surface-soft), var(--card-bg));
+      box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
+      position: relative;
+      overflow: hidden;
+    }
+    .kpi-icon { display:grid; place-items:center; width:34px; height:34px; margin-bottom:14px; border-radius:10px; background:color-mix(in srgb,var(--kpi-color,var(--accent)) 16%,transparent); color:var(--kpi-color,var(--accent)); font-size:1rem; }
+    .kpi-card::after { content:""; position:absolute; width:90px; height:90px; right:-38px; top:-42px; border-radius:50%; background:color-mix(in srgb,var(--kpi-color,var(--accent)) 10%,transparent); pointer-events:none; }
+    .kpi-card[data-metric="subscribers"] { --kpi-color:#ff4d5a; }
+    .kpi-card[data-metric="views"] { --kpi-color:#36c9a0; }
+    .kpi-card[data-metric="videos"] { --kpi-color:#f5b44c; }
+    .kpi-card[data-metric="efficiency"] { --kpi-color:#a78bfa; }
+    .kpi-card.kpi-primary {
+      grid-column: span 2;
+      padding: 22px;
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+      background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 13%, var(--card-bg)), var(--card-bg));
+    }
+
+    .kpi-label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: .8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-weight: 650;
+    }
+
+    .kpi-value {
+      font-size: clamp(1.15rem, 1.6vw, 1.55rem);
+      font-weight: 780;
+      letter-spacing: .01em;
+    }
+    .kpi-primary .kpi-value { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.035em; }
+    .kpi-delta { display:inline-flex; margin-top:10px; padding:4px 8px; border-radius:999px; background:color-mix(in srgb,var(--accent-2) 14%,transparent); color:var(--accent-2); font-size:.8rem; font-weight:700; }
+
+    .kpi-sub {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: .8rem;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.03rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+
+    .chart-header, .table-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .chart-subtitle, .table-subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    #chartCard {
+      padding: 24px 24px 18px;
+      border-color: color-mix(in srgb, var(--accent) 34%, var(--border));
+    }
+    #chartCard .section-title { font-size:1.28rem; }
+    #growthChart { min-height:390px; }
+
+    #tableCard {
+      padding: 14px 16px 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: transparent;
+    }
+
+    th, td {
+      padding: .88rem .9rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--table-head);
+      font-size: .76rem;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      color: var(--muted);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    th.sortable.active {
+      color: var(--fg);
+    }
+    .sort-arrow { margin-left: 5px; opacity: .75; }
+
+    .channel {
+      font-weight: 650;
+    }
+
+    .right {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .totals {
+      font-weight: 700;
+      background: var(--table-total);
+    }
+
+    #statsTable tbody tr:not(.totals):hover {
+      background: var(--surface-soft);
+    }
+    #statsTable tbody tr.is-dimmed {
+      opacity: .48;
+    }
+    #statsTable tbody tr.is-highlight {
+      background: rgba(99, 102, 241, .15);
+    }
+    .table-scroll { overflow-x:auto; border:1px solid var(--border); border-radius:12px; }
+    .table-scroll table { min-width:920px; }
+    #statsTable th:first-child, #statsTable td:first-child { position:sticky; left:0; z-index:1; background:var(--card-bg); }
+    #statsTable th:first-child { background:var(--table-head); z-index:2; }
+    #statsTable .totals td:first-child { background:var(--table-total); }
+    .primary-controls { padding-bottom:14px; border-bottom:1px solid var(--border); }
+    .control-label { color:var(--muted); font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; min-width:64px; }
+    .secondary-controls { color:var(--muted); }
+    .secondary-controls summary, .secondary-insights summary { cursor:pointer; font-size:.84rem; font-weight:650; }
+    .secondary-controls[open] summary, .secondary-insights[open] summary { margin-bottom:12px; }
+    .secondary-insights { padding:2px 4px; }
+    .secondary-insights > summary { color:var(--muted); text-align:center; list-style-position:inside; }
+
+    .theme-toggle {
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--fg);
+      border-radius: 10px;
+      padding: 7px 11px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    canvas {
+      max-width: 100%;
+    }
+
+    @media (max-width: 1140px) {
+      #kpiGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        padding: 18px 10px 32px;
+      }
+      .control-row {
+        align-items: flex-start;
+      }
+      .dashboard-header {
+        margin-bottom: 12px;
+      }
+      #kpiGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .kpi-card.kpi-primary { grid-column:span 1; }
+      #growthChart { min-height:320px; }
+      .card {
+        border-radius: 14px;
+      }
+      th, td {
+        padding: .72rem .68rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container stack">
+  <header class="card section dashboard-header site-header">
+    <div class="title-block">
+      <h1><i class="fa-solid fa-chart-simple" aria-hidden="true"></i>Automated Metrics Tracker</h1>
+      <p>Automated snapshots of my projects, platforms and growth over time.</p>
+    </div>
+    <div class="controls">
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light color theme"><i class="fa-solid fa-sun" aria-hidden="true"></i> Light mode</button>
+    </div>
+  </header>
+
+  <section class="activity-pulse" aria-labelledby="activityPulseTitle">
+    <header class="platform-heading pulse-heading">
+      <h2 id="activityPulseTitle"><i class="fa-solid fa-wave-square" aria-hidden="true"></i>Activity Pulse</h2>
+      <p>A quick read on recent activity across GitHub and YouTube.</p>
+    </header>
+    <p class="pulse-updated" id="activityPulseUpdated" aria-live="polite"></p>
+    <div class="pulse-grid" id="activityPulse" aria-live="polite" aria-busy="true">
+      <p class="pulse-state">Loading current activity…</p>
+    </div>
+    <section class="while-away" id="whileAway" aria-labelledby="whileAwayTitle" hidden>
+      <div class="while-away-main">
+        <h3 id="whileAwayTitle">While you were away</h3>
+        <p class="while-away-summary" id="whileAwaySummary" role="status" aria-live="polite">Loading visit comparison…</p>
+      </div>
+      <div class="while-away-details" id="whileAwayDetails"></div>
+      <p class="while-away-privacy">Visit comparison is stored only in this browser.</p>
+    </section>
+  </section>
+
+  <section class="github-section stack" id="githubReleases" aria-labelledby="githubReleasesTitle">
+    <header class="platform-heading">
+      <h2 id="githubReleasesTitle"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</h2>
+      <p>Release downloads across my published apps.</p>
+    </header>
+
+    <div class="card section github-chart-card">
+      <div class="chart-header">
+        <div><h3 class="section-title icon-heading"><i class="fa-solid fa-cloud-arrow-down" aria-hidden="true"></i>Download Activity</h3><p class="chart-subtitle" id="githubChartStatus" role="status" aria-live="polite">Loading snapshots…</p></div>
+        <div class="github-chart-controls">
+          <div class="github-view-toggle" id="githubViewTabs" role="tablist" aria-label="Download chart mode">
+            <button type="button" class="chip-btn" id="githubTabCumulative" role="tab" aria-controls="githubDownloadsPanel" data-github-view="cumulative" aria-selected="false" tabindex="-1">Cumulative</button>
+            <button type="button" class="chip-btn active" id="githubTabDaily" role="tab" aria-controls="githubDownloadsPanel" data-github-view="daily" aria-selected="true" tabindex="0">Daily downloads</button>
+            <button type="button" class="chip-btn" id="githubTabTrend" role="tab" aria-controls="githubDownloadsPanel" data-github-view="trend" aria-selected="false" tabindex="-1">Trend</button>
+          </div>
+          <div class="github-range-toggle" role="group" aria-label="Download chart time range">
+            <button type="button" class="chip-btn" data-github-range="7" aria-pressed="false" aria-label="Show last 7 days">7D</button>
+            <button type="button" class="chip-btn" data-github-range="30" aria-pressed="false" aria-label="Show last 30 days">30D</button>
+            <button type="button" class="chip-btn" data-github-range="90" aria-pressed="false" aria-label="Show last 90 days">90D</button>
+            <button type="button" class="chip-btn active" data-github-range="all" aria-pressed="true" aria-label="Show all available history">All</button>
+          </div>
+        </div>
+      </div>
+      <dl class="github-activity-summary" id="githubActivitySummary" aria-label="Download activity summary">
+        <div><dt>Downloads in period</dt><dd id="githubPeriodDownloads">—</dd></div>
+        <div><dt>Average per valid day</dt><dd id="githubPeriodAverage">—</dd></div>
+        <div><dt>Peak valid day</dt><dd id="githubPeriodPeak">—</dd></div>
+      </dl>
+      <div class="github-chart-wrap" id="githubDownloadsPanel" role="tabpanel" aria-labelledby="githubTabDaily" tabindex="0">
+        <p class="github-chart-empty" id="githubChartEmpty" role="status" hidden></p>
+        <canvas id="githubDownloadsChart" aria-label="GitHub download activity chart" role="img"></canvas>
+      </div>
+    </div>
+
+    <section class="github-patterns" id="githubPatterns" aria-labelledby="githubPatternsTitle" aria-live="polite" aria-busy="true">
+      <header class="github-patterns-header">
+        <div><h3 id="githubPatternsTitle">Patterns &amp; Momentum</h3><p id="githubPatternObservation" class="github-pattern-observation" role="status">Collecting download history…</p></div>
+      </header>
+      <div class="github-pattern-layout">
+        <dl class="github-pattern-stats" id="githubPatternStats" aria-label="Download patterns"></dl>
+        <div class="github-weekdays" id="githubWeekdays" aria-label="Average downloads by weekday"></div>
+      </div>
+      <p class="github-pattern-note" id="githubPatternNote"></p>
+    </section>
+
+    <div class="grid-2 github-performance-grid">
+      <div class="card" id="githubApps"><h3 class="section-title">Project Performance</h3><p class="github-state">Loading tracked project totals…</p></div>
+      <div class="card github-milestones-card" id="githubMilestone"><h3 class="section-title">Milestones &amp; Records</h3><p class="github-state">Loading milestone history…</p></div>
+    </div>
+
+    <section class="card github-download-heatmap" id="githubDownloadHeatmap" aria-labelledby="githubHeatmapTitle" aria-busy="true">
+      <header class="github-heatmap-header">
+        <div><h3 id="githubHeatmapTitle">Download Calendar</h3><p>Recorded daily release-download activity.</p></div>
+        <p id="githubHeatmapStreak" class="github-heatmap-streak"></p>
+      </header>
+      <p id="githubHeatmapSummary" class="github-heatmap-summary" role="status" aria-live="polite">Loading valid daily observations…</p>
+      <div id="githubHeatmapLegend" class="github-heatmap-legend" aria-label="Activity intensity legend"></div>
+      <div class="github-heatmap-layout">
+        <div class="github-heatmap-weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+        <div id="githubHeatmapScroll" class="github-heatmap-scroll" tabindex="0" role="region" aria-label="Scrollable GitHub download calendar"></div>
+      </div>
+      <p class="sr-only" id="githubHeatmapKeyboardHelp">Use Left and Right Arrow keys to move between recorded dates. Home and End move to the first and latest recorded dates.</p>
+    </section>
+
+    <details class="secondary-insights card github-insights">
+      <summary><i class="fa-regular fa-lightbulb" aria-hidden="true"></i>View release insights</summary>
+      <div id="githubReleaseInsights" class="github-insight-grid"><p class="github-state">Loading release details…</p></div>
+    </details>
+  </section>
+
+  <section class="youtube-section stack" id="youtube" aria-labelledby="youtubeTitle">
+  <header class="platform-heading youtube-heading">
+    <h2 id="youtubeTitle"><i class="fa-brands fa-youtube" aria-hidden="true"></i>YouTube</h2>
+    <p>Channel performance and audience growth.</p>
+  </header>
+  <div class="card section youtube-controls">
+    <div class="control-stack">
+      <div class="control-row primary-controls">
+        <span class="control-label"><i class="fa-regular fa-calendar" aria-hidden="true"></i>Range</span>
+        <div class="control-group" id="timeRangeControls" role="group" aria-label="Time range controls"></div>
+        <span class="selection-badge" id="selectionBadge">All channels selected</span>
+      </div>
+      <div class="control-row">
+        <span class="control-label"><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Channels</span>
+        <div class="control-group" id="channelFilterControls" role="group" aria-label="Channel filters"></div>
+      </div>
+      <details class="secondary-controls">
+        <summary><i class="fa-solid fa-sliders" aria-hidden="true"></i>Chart display options</summary>
+        <div class="control-row"><span class="control-label"><i class="fa-solid fa-crosshairs" aria-hidden="true"></i>Focus</span><div class="control-group" id="focusModeControls" role="group" aria-label="Metric focus mode"></div></div>
+        <div class="control-row"><span class="control-label"><i class="fa-solid fa-chart-line" aria-hidden="true"></i>Series</span><div class="control-group" id="datasetToggleControls" role="group" aria-label="Dataset toggles"></div></div>
+        <p class="selection-badge">Upload markers are inferred from observed video-count increases.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="section" id="kpiGrid" data-focus-group="overview growth efficiency">
+    <div class="kpi-card">
+      <span class="kpi-label">Total Subscribers</span>
+      <div class="kpi-value">—</div>
+      <div class="kpi-sub">Across all tracked channels</div>
+    </div>
+  </div>
+
+  <div class="card section" id="chartCard" data-focus-group="overview growth">
+    <div class="chart-header">
+      <h2 class="section-title icon-heading"><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>Growth Overview</h2>
+      <p class="chart-subtitle">Subscribers, views, videos, and moving averages</p>
+    </div>
+    <canvas id="growthChart" width="600" height="300"></canvas>
+  </div>
+
+  <div class="section" id="analyticsGrid" data-focus-group="overview growth milestones">
+    <div class="card" id="milestonesMount">
+      <!-- Will be replaced by Next Milestones JS; left here as a slot -->
+    </div>
+  </div>
+
+  <details class="secondary-insights">
+    <summary><i class="fa-regular fa-lightbulb" aria-hidden="true"></i>View creator insights and activity</summary>
+  <div class="grid-2 section" id="insightGrid" data-focus-group="overview growth efficiency milestones">
+    <div class="card" id="channelHighlightsMount">
+      <!-- Channel highlights injected by JS -->
+    </div>
+    <div class="card" id="insightsMount">
+      <!-- Insight summary injected by JS -->
+    </div>
+  </div>
+
+  <div class="grid-2 section" id="creatorSignalsGrid" data-focus-group="overview growth efficiency milestones">
+    <div class="card" id="activityMount"></div>
+    <div class="card" id="focusMount"></div>
+  </div>
+  </details>
+
+  <div class="card section" id="tableCard" data-focus-group="overview efficiency">
+    <div class="table-header">
+      <h2 class="section-title icon-heading"><i class="fa-solid fa-table-list" aria-hidden="true"></i>Channel Breakdown</h2>
+      <p class="table-subtitle">Latest per-channel totals</p>
+    </div>
+    <div class="table-scroll" role="region" aria-label="Scrollable channel breakdown" tabindex="0"><table id="statsTable">
+    <thead>
+      <tr>
+        <th>Channel</th>
+        <th class="sortable" data-sort-key="subscribers">Subscribers<span class="sort-arrow"></span></th>
+        <th class="sortable" data-sort-key="videos">Videos<span class="sort-arrow"></span></th>
+        <th class="sortable" data-sort-key="views">Views<span class="sort-arrow"></span></th>
+        <th class="sortable" data-sort-key="viewsPerVideo">Views/Video<span class="sort-arrow"></span></th>
+        <th class="sortable" data-sort-key="subsPerVideo">Subs/Video<span class="sort-arrow"></span></th>
+        <th>Views/Sub</th>
+        <th>Last Updated</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td colspan="8">Loading...</td></tr>
+    </tbody>
+  </table></div>
+  </div>
+  </section>
+
+  <script src="js/dashboard-controls.js?v=2"></script>
+
+  <script src="js/yt-overlays.js?v=2"></script>
+  <script src="js/yt-insights.js"></script>
+  <script src="js/github-patterns.js?v=3"></script>
+  <script src="js/while-away.js?v=1"></script>
+  <script src="js/github-releases.js?v=10"></script>
+  <script src="js/activity-pulse.js"></script>
+
+  <script>
+    (function() {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      if (!btn) return;
+
+      const setTheme = (theme) => {
+        root.setAttribute('data-theme', theme);
+        const isDark = theme === 'dark';
+        btn.innerHTML = `<i class="fa-solid ${isDark ? 'fa-sun' : 'fa-moon'}" aria-hidden="true"></i> ${isDark ? 'Light' : 'Dark'} mode`;
+        btn.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} color theme`);
+        window.dispatchEvent(new Event('themechange'));
+      };
+
+      const updateChartTheme = () => {
+        const c = window.ytChart;
+        if (!c) return;
+        const style = getComputedStyle(root);
+        const fg = style.getPropertyValue('--fg').trim();
+        const muted = style.getPropertyValue('--muted').trim();
+        const border = style.getPropertyValue('--border').trim();
+        c.options.color = fg;
+        Object.values(c.options.scales || {}).forEach(scale => {
+          if (scale.ticks) scale.ticks.color = muted;
+          if (scale.grid) scale.grid.color = border;
+        });
+        c.update('none');
+      };
+
+      setTheme('dark');
+      btn.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        setTheme(next);
+        updateChartTheme();
+      });
+
+      // Chart builds asynchronously.
+      setTimeout(updateChartTheme, 250);
+    })();
+
+  </script>
+
+</div>
+</body>
+</html>

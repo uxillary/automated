@@ -1,0 +1,60 @@
+name: Deploy dashboard
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  # Collector commits made with GITHUB_TOKEN do not trigger another push
+  # workflow. workflow_run rebuilds from main after their outputs are saved.
+  workflow_run:
+    workflows:
+      - Blog Post Total Counter
+      - GitHub Discovery Metrics
+      - GitHub Lifetime Stats
+      - GitHub Release Metrics
+      - Update project previews
+      - Update Stats
+      - YouTube Video Count
+      - XMR-BTC Price Tracker
+      - YouTube Metrics (Derived)
+      - YouTube Combined Stats (Summed)
+      - YouTube Combined Stats
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Failed collectors can still persist partial data and source-health updates.
+    # Build and validate those artifacts rather than hiding their health result.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build latest public dashboard data
+        run: GITHUB_SHA=$(git rev-parse HEAD) node scripts/build-dashboard.cjs
+      - name: Verify data integration
+        run: node --test tests/dashboard.test.js tests/data_foundation.test.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Publish dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4

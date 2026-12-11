@@ -65,7 +65,27 @@ This repo uses GitHub Actions to automatically:
 Live site:
 ➡️ https://uxillary.github.io/automated/
 
-This renders the data visually with JavaScript. JSON is used for live stats display, while CSV files power long-term tracking.
+The redesigned dashboard is served from `docs/index.html`, with production assets
+under `docs/dashboard/`. The previous dashboard remains at
+https://uxillary.github.io/automated/legacy.html.
+
+The **Deploy dashboard** Actions workflow builds the browser data from current
+repository histories and counters using `npm run build:dashboard`, then publishes
+`docs/` to GitHub Pages. It runs on pushes to `main`, after existing collector
+workflows finish (including bot commits), and on manual dispatch. Pages uses
+**GitHub Actions** as its publishing source. No provider credentials enter the
+browser; source dates, missing observations and unconfigured trackers stay visible.
+
+To build and inspect production locally:
+
+```sh
+npm run build:dashboard
+node scripts/dashboard-server.cjs
+```
+
+Open http://127.0.0.1:4182/automated/. Run `npm run verify:dashboard` for browser
+checks using installed Microsoft Edge, or set `DASHBOARD_URL` to check a deployed
+URL. The deployment stamp and source hashes are in `dashboard/deployment.json`.
 
 ---
 
