@@ -1026,10 +1026,10 @@
     {
       "projectId": "font-size-tweak",
       "date": "2026-12-10",
-      "views": null,
-      "uniqueVisitors": null,
-      "clones": null,
-      "uniqueCloners": null,
+      "views": 17,
+      "uniqueVisitors": 7,
+      "clones": 25,
+      "uniqueCloners": 9,
       "stars": 11,
       "forks": 0,
       "subscribers": 1
@@ -1037,6 +1037,17 @@
     {
       "projectId": "font-size-tweak",
       "date": "2026-12-11",
+      "views": 2,
+      "uniqueVisitors": 2,
+      "clones": 2,
+      "uniqueCloners": 2,
+      "stars": 11,
+      "forks": 0,
+      "subscribers": 1
+    },
+    {
+      "projectId": "font-size-tweak",
+      "date": "2026-12-12",
       "views": null,
       "uniqueVisitors": null,
       "clones": null,
@@ -2049,10 +2060,10 @@
     {
       "projectId": "maintenance-goblin",
       "date": "2026-12-10",
-      "views": null,
-      "uniqueVisitors": null,
-      "clones": null,
-      "uniqueCloners": null,
+      "views": 0,
+      "uniqueVisitors": 0,
+      "clones": 0,
+      "uniqueCloners": 0,
       "stars": 0,
       "forks": 0,
       "subscribers": 1
@@ -2060,6 +2071,17 @@
     {
       "projectId": "maintenance-goblin",
       "date": "2026-12-11",
+      "views": 2,
+      "uniqueVisitors": 1,
+      "clones": 0,
+      "uniqueCloners": 0,
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 1
+    },
+    {
+      "projectId": "maintenance-goblin",
+      "date": "2026-12-12",
       "views": null,
       "uniqueVisitors": null,
       "clones": null,
