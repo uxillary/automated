@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "Download activity card and growth explorer both visible",
+      "pass": true
+    },
+    {
+      "name": "Daily bars match recorded intervals, including gaps",
+      "pass": true
+    },
+    {
+      "name": "Overview total chart control",
+      "pass": true
+    },
+    {
+      "name": "Overview avg chart control",
+      "pass": true
+    },
+    {
+      "name": "Overview daily chart control",
+      "pass": true
+    },
+    {
+      "name": "Keyboard date inspection",
+      "pass": true
+    },
+    {
+      "name": "Project filter scopes download history",
+      "pass": true
+    },
+    {
+      "name": "Period filter updates download dates",
+      "pass": true
+    },
+    {
+      "name": "No overflow at 1024",
+      "pass": true
+    },
+    {
+      "name": "No overflow at 768",
+      "pass": true
+    },
+    {
+      "name": "No overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "No overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "GitHub download chart preserved",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
