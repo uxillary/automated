@@ -86,6 +86,8 @@ node scripts/dashboard-server.cjs
 Open http://127.0.0.1:4182/automated/. Run `npm run verify:dashboard` for browser
 checks using installed Microsoft Edge, or set `DASHBOARD_URL` to check a deployed
 URL. The deployment stamp and source hashes are in `dashboard/deployment.json`.
+Run `node scripts/verify-chart-inspection.cjs` for focused desktop hover, mobile tap,
+and keyboard checks of exact daily download values.
 
 ---
 
