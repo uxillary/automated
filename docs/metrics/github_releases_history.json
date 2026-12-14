@@ -37,6 +37,13 @@
         "tag": "v0.1.0",
         "publishedAt": "2025-09-17T00:20:58Z",
         "prerelease": false
+      },
+      "uxillary/maintenance-goblin#481253034": {
+        "repository": "uxillary/maintenance-goblin",
+        "name": "Maintenance Goblin v0.3.0",
+        "tag": "v0.3.0",
+        "publishedAt": "2026-12-14T07:45:27Z",
+        "prerelease": false
       }
     },
     "assets": {
@@ -81,6 +88,18 @@
         "release": "uxillary/maintenance-goblin#247813517",
         "name": "MaintenanceGoblin.exe",
         "size": 28890618
+      },
+      "uxillary/maintenance-goblin#481253034#878424283": {
+        "repository": "uxillary/maintenance-goblin",
+        "release": "uxillary/maintenance-goblin#481253034",
+        "name": "MaintenanceGoblin.exe",
+        "size": 22270190
+      },
+      "uxillary/maintenance-goblin#481253034#878424790": {
+        "repository": "uxillary/maintenance-goblin",
+        "release": "uxillary/maintenance-goblin#481253034",
+        "name": "MaintenanceGoblin.exe.sha256",
+        "size": 89
       }
     }
   },
@@ -2222,6 +2241,32 @@
         "uxillary/maintenance-goblin#375299671#526542692": 11,
         "uxillary/maintenance-goblin#375299671#526542691": 1,
         "uxillary/maintenance-goblin#247813517#294023669": 12
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "total": 2108,
+      "repositories": {
+        "uxillary/font-size-tweak": 2074,
+        "uxillary/maintenance-goblin": 34
+      },
+      "releases": {
+        "uxillary/font-size-tweak#376794812": 1012,
+        "uxillary/font-size-tweak#233617246": 1062,
+        "uxillary/maintenance-goblin#481253034": 7,
+        "uxillary/maintenance-goblin#375299671": 14,
+        "uxillary/maintenance-goblin#247813517": 13
+      },
+      "assets": {
+        "uxillary/font-size-tweak#376794812#529999169": 31,
+        "uxillary/font-size-tweak#376794812#529999176": 178,
+        "uxillary/font-size-tweak#376794812#529998977": 803,
+        "uxillary/font-size-tweak#233617246#274204651": 1062,
+        "uxillary/maintenance-goblin#481253034#878424283": 4,
+        "uxillary/maintenance-goblin#481253034#878424790": 3,
+        "uxillary/maintenance-goblin#375299671#526542692": 12,
+        "uxillary/maintenance-goblin#375299671#526542691": 2,
+        "uxillary/maintenance-goblin#247813517#294023669": 13
       }
     }
   ]
