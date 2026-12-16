@@ -7,30 +7,22 @@
       "label": "FontSize Tweak",
       "repository": "uxillary/font-size-tweak",
       "latestObservationDate": "2026-12-16",
-      "latestTrafficObservationDate": "2026-12-13",
-      "latestCompleteTrafficDate": "2026-12-13",
+      "latestTrafficObservationDate": "2026-12-15",
+      "latestCompleteTrafficDate": "2026-12-15",
       "latestTotalsObservationDate": "2026-12-16",
-      "viewsWindowStartDate": "2026-12-07",
-      "viewsWindowEndDate": "2026-12-13",
-      "clonesWindowStartDate": "2026-12-07",
-      "clonesWindowEndDate": "2026-12-13",
-      "latestDailyViews": 12,
-      "latestDailyUniqueVisitors": 6,
-      "latestDailyClones": 1,
-      "latestDailyUniqueCloners": 1,
+      "viewsWindowStartDate": "2026-12-09",
+      "viewsWindowEndDate": "2026-12-15",
+      "clonesWindowStartDate": "2026-12-09",
+      "clonesWindowEndDate": "2026-12-15",
+      "latestDailyViews": 6,
+      "latestDailyUniqueVisitors": 5,
+      "latestDailyClones": 2,
+      "latestDailyUniqueCloners": 2,
       "currentStars": 11,
       "currentForks": 0,
       "currentSubscribers": 1,
-      "views7Days": 43,
+      "views7Days": 48,
       "uniqueVisitorsDaily7Days": [
-        {
-          "date": "2026-12-07",
-          "uniqueVisitors": 3
-        },
-        {
-          "date": "2026-12-08",
-          "uniqueVisitors": 3
-        },
         {
           "date": "2026-12-09",
           "uniqueVisitors": 3
@@ -50,18 +42,18 @@
         {
           "date": "2026-12-13",
           "uniqueVisitors": 6
+        },
+        {
+          "date": "2026-12-14",
+          "uniqueVisitors": 6
+        },
+        {
+          "date": "2026-12-15",
+          "uniqueVisitors": 5
         }
       ],
-      "clones7Days": 55,
+      "clones7Days": 41,
       "uniqueClonersDaily7Days": [
-        {
-          "date": "2026-12-07",
-          "uniqueCloners": 10
-        },
-        {
-          "date": "2026-12-08",
-          "uniqueCloners": 5
-        },
         {
           "date": "2026-12-09",
           "uniqueCloners": 1
@@ -81,6 +73,14 @@
         {
           "date": "2026-12-13",
           "uniqueCloners": 1
+        },
+        {
+          "date": "2026-12-14",
+          "uniqueCloners": 4
+        },
+        {
+          "date": "2026-12-15",
+          "uniqueCloners": 2
         }
       ],
       "availableHistoryStart": "2026-09-10",
@@ -88,11 +88,11 @@
       "collectedAt": null,
       "dataFreshness": {
         "asOf": "2026-12-16",
-        "views": "delayed",
-        "clones": "delayed"
+        "views": "current",
+        "clones": "current"
       },
       "coverage": {
-        "observations": 97,
+        "observations": 98,
         "daysWithViews": 7,
         "daysWithClones": 7,
         "expectedDaysIn7DayWindow": 7,
@@ -110,30 +110,22 @@
       "label": "Maintenance Goblin",
       "repository": "uxillary/maintenance-goblin",
       "latestObservationDate": "2026-12-16",
-      "latestTrafficObservationDate": "2026-12-13",
-      "latestCompleteTrafficDate": "2026-12-13",
+      "latestTrafficObservationDate": "2026-12-15",
+      "latestCompleteTrafficDate": "2026-12-15",
       "latestTotalsObservationDate": "2026-12-16",
-      "viewsWindowStartDate": "2026-12-07",
-      "viewsWindowEndDate": "2026-12-13",
-      "clonesWindowStartDate": "2026-12-07",
-      "clonesWindowEndDate": "2026-12-13",
+      "viewsWindowStartDate": "2026-12-09",
+      "viewsWindowEndDate": "2026-12-15",
+      "clonesWindowStartDate": "2026-12-09",
+      "clonesWindowEndDate": "2026-12-15",
       "latestDailyViews": 0,
       "latestDailyUniqueVisitors": 0,
-      "latestDailyClones": 3,
-      "latestDailyUniqueCloners": 3,
+      "latestDailyClones": 97,
+      "latestDailyUniqueCloners": 40,
       "currentStars": 0,
       "currentForks": 0,
       "currentSubscribers": 1,
-      "views7Days": 3,
+      "views7Days": 2,
       "uniqueVisitorsDaily7Days": [
-        {
-          "date": "2026-12-07",
-          "uniqueVisitors": 1
-        },
-        {
-          "date": "2026-12-08",
-          "uniqueVisitors": 0
-        },
         {
           "date": "2026-12-09",
           "uniqueVisitors": 0
@@ -152,19 +144,19 @@
         },
         {
           "date": "2026-12-13",
+          "uniqueVisitors": 0
+        },
+        {
+          "date": "2026-12-14",
+          "uniqueVisitors": 0
+        },
+        {
+          "date": "2026-12-15",
           "uniqueVisitors": 0
         }
       ],
-      "clones7Days": 13,
+      "clones7Days": 147,
       "uniqueClonersDaily7Days": [
-        {
-          "date": "2026-12-07",
-          "uniqueCloners": 2
-        },
-        {
-          "date": "2026-12-08",
-          "uniqueCloners": 1
-        },
         {
           "date": "2026-12-09",
           "uniqueCloners": 1
@@ -184,6 +176,14 @@
         {
           "date": "2026-12-13",
           "uniqueCloners": 3
+        },
+        {
+          "date": "2026-12-14",
+          "uniqueCloners": 19
+        },
+        {
+          "date": "2026-12-15",
+          "uniqueCloners": 40
         }
       ],
       "availableHistoryStart": "2026-09-10",
@@ -191,11 +191,11 @@
       "collectedAt": null,
       "dataFreshness": {
         "asOf": "2026-12-16",
-        "views": "delayed",
-        "clones": "delayed"
+        "views": "current",
+        "clones": "current"
       },
       "coverage": {
-        "observations": 97,
+        "observations": 98,
         "daysWithViews": 7,
         "daysWithClones": 7,
         "expectedDaysIn7DayWindow": 7,
@@ -219,10 +219,10 @@
         "resourceKey": "uxillary/font-size-tweak",
         "endpoint": "clones",
         "status": "success",
-        "lastAttemptAt": "2026-12-16T00:17:04.653Z",
-        "lastSuccessAt": "2026-12-16T00:17:04.653Z",
+        "lastAttemptAt": "2026-12-16T15:20:04.556Z",
+        "lastSuccessAt": "2026-12-16T15:20:04.556Z",
         "lastFailureAt": null,
-        "lastObservationDate": "2026-12-13",
+        "lastObservationDate": "2026-12-15",
         "errorCategory": null
       },
       {
@@ -232,8 +232,8 @@
         "resourceKey": "uxillary/font-size-tweak",
         "endpoint": "repository",
         "status": "success",
-        "lastAttemptAt": "2026-12-16T00:17:04.653Z",
-        "lastSuccessAt": "2026-12-16T00:17:04.653Z",
+        "lastAttemptAt": "2026-12-16T15:20:04.556Z",
+        "lastSuccessAt": "2026-12-16T15:20:04.556Z",
         "lastFailureAt": null,
         "lastObservationDate": "2026-12-16",
         "errorCategory": null
@@ -245,10 +245,10 @@
         "resourceKey": "uxillary/font-size-tweak",
         "endpoint": "views",
         "status": "success",
-        "lastAttemptAt": "2026-12-16T00:17:04.653Z",
-        "lastSuccessAt": "2026-12-16T00:17:04.653Z",
+        "lastAttemptAt": "2026-12-16T15:20:04.556Z",
+        "lastSuccessAt": "2026-12-16T15:20:04.556Z",
         "lastFailureAt": null,
-        "lastObservationDate": "2026-12-13",
+        "lastObservationDate": "2026-12-15",
         "errorCategory": null
       },
       {
@@ -258,10 +258,10 @@
         "resourceKey": "uxillary/maintenance-goblin",
         "endpoint": "clones",
         "status": "success",
-        "lastAttemptAt": "2026-12-16T00:17:04.653Z",
-        "lastSuccessAt": "2026-12-16T00:17:04.653Z",
+        "lastAttemptAt": "2026-12-16T15:20:04.556Z",
+        "lastSuccessAt": "2026-12-16T15:20:04.556Z",
         "lastFailureAt": null,
-        "lastObservationDate": "2026-12-13",
+        "lastObservationDate": "2026-12-15",
         "errorCategory": null
       },
       {
@@ -271,8 +271,8 @@
         "resourceKey": "uxillary/maintenance-goblin",
         "endpoint": "repository",
         "status": "success",
-        "lastAttemptAt": "2026-12-16T00:17:04.653Z",
-        "lastSuccessAt": "2026-12-16T00:17:04.653Z",
+        "lastAttemptAt": "2026-12-16T15:20:04.556Z",
+        "lastSuccessAt": "2026-12-16T15:20:04.556Z",
         "lastFailureAt": null,
         "lastObservationDate": "2026-12-16",
         "errorCategory": null
@@ -284,10 +284,10 @@
         "resourceKey": "uxillary/maintenance-goblin",
         "endpoint": "views",
         "status": "success",
-        "lastAttemptAt": "2026-12-16T00:17:04.653Z",
-        "lastSuccessAt": "2026-12-16T00:17:04.653Z",
+        "lastAttemptAt": "2026-12-16T15:20:04.556Z",
+        "lastSuccessAt": "2026-12-16T15:20:04.556Z",
         "lastFailureAt": null,
-        "lastObservationDate": "2026-12-13",
+        "lastObservationDate": "2026-12-15",
         "errorCategory": null
       }
     ]
