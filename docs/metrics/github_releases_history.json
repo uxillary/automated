@@ -2507,6 +2507,35 @@
         "uxillary/maintenance-goblin#375299671#526542691": 2,
         "uxillary/maintenance-goblin#247813517#294023669": 13
       }
+    },
+    {
+      "date": "2026-12-23",
+      "total": 2195,
+      "repositories": {
+        "uxillary/font-size-tweak": 2152,
+        "uxillary/maintenance-goblin": 43
+      },
+      "releases": {
+        "uxillary/font-size-tweak#376794812": 1090,
+        "uxillary/font-size-tweak#233617246": 1062,
+        "uxillary/maintenance-goblin#488696879": 6,
+        "uxillary/maintenance-goblin#481253034": 10,
+        "uxillary/maintenance-goblin#375299671": 14,
+        "uxillary/maintenance-goblin#247813517": 13
+      },
+      "assets": {
+        "uxillary/font-size-tweak#376794812#529999169": 32,
+        "uxillary/font-size-tweak#376794812#529999176": 199,
+        "uxillary/font-size-tweak#376794812#529998977": 859,
+        "uxillary/font-size-tweak#233617246#274204651": 1062,
+        "uxillary/maintenance-goblin#488696879#904018301": 4,
+        "uxillary/maintenance-goblin#488696879#904018651": 2,
+        "uxillary/maintenance-goblin#481253034#878424283": 7,
+        "uxillary/maintenance-goblin#481253034#878424790": 3,
+        "uxillary/maintenance-goblin#375299671#526542692": 12,
+        "uxillary/maintenance-goblin#375299671#526542691": 2,
+        "uxillary/maintenance-goblin#247813517#294023669": 13
+      }
     }
   ]
 }
