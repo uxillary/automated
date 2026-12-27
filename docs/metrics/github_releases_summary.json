@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "ready",
-  "latestSnapshotDate": "2026-12-26",
-  "currentTotalDownloads": 2236,
+  "latestSnapshotDate": "2026-12-27",
+  "currentTotalDownloads": 2245,
   "milestoneThresholds": [
     100,
     250,
@@ -12,20 +12,20 @@
     5000,
     10000
   ],
-  "gainSincePreviousSnapshot": 12,
-  "gain7Days": 84,
-  "gain30Days": 283,
-  "averageDaily7Days": 12,
-  "averageDaily30Days": 9.433333333333334,
+  "gainSincePreviousSnapshot": 9,
+  "gain7Days": 89,
+  "gain30Days": 287,
+  "averageDaily7Days": 12.714285714285714,
+  "averageDaily30Days": 9.566666666666666,
   "trackedRepositoryCount": 2,
   "trackedReleaseCount": 7,
   "repositories": [
     {
       "repo": "uxillary/font-size-tweak",
       "label": "FontSize Tweak",
-      "downloads": 2190,
-      "gain7": 79,
-      "gain30": 256
+      "downloads": 2199,
+      "gain7": 84,
+      "gain30": 260
     },
     {
       "repo": "uxillary/maintenance-goblin",
@@ -43,7 +43,7 @@
       "tag": "v1.1.1",
       "publishedAt": "2026-12-24T01:54:27Z",
       "prerelease": false,
-      "downloads": 29
+      "downloads": 36
     },
     {
       "id": "uxillary/font-size-tweak#376794812",
@@ -52,7 +52,7 @@
       "tag": "v1.1.0",
       "publishedAt": "2026-08-26T00:35:59Z",
       "prerelease": false,
-      "downloads": 1098
+      "downloads": 1099
     },
     {
       "id": "uxillary/font-size-tweak#233617246",
@@ -61,7 +61,7 @@
       "tag": "v1.0.0",
       "publishedAt": "2025-07-18T20:45:30Z",
       "prerelease": false,
-      "downloads": 1063
+      "downloads": 1064
     },
     {
       "id": "uxillary/maintenance-goblin#488696879",
@@ -115,7 +115,7 @@
       "release": "uxillary/font-size-tweak#495495050",
       "name": "FontSizeTweak-v1.1.1.zip",
       "size": 13680529,
-      "downloads": 7
+      "downloads": 8
     },
     {
       "id": "uxillary/font-size-tweak#495495050#931699600",
@@ -123,7 +123,7 @@
       "release": "uxillary/font-size-tweak#495495050",
       "name": "FontSizeTweak.exe",
       "size": 13828123,
-      "downloads": 20
+      "downloads": 26
     },
     {
       "id": "uxillary/font-size-tweak#376794812#529999169",
@@ -147,7 +147,7 @@
       "release": "uxillary/font-size-tweak#376794812",
       "name": "FontSizeTweak.exe",
       "size": 19864943,
-      "downloads": 863
+      "downloads": 864
     },
     {
       "id": "uxillary/font-size-tweak#233617246#274204651",
@@ -155,7 +155,7 @@
       "release": "uxillary/font-size-tweak#233617246",
       "name": "FontSizeTweak-v1.0.zip",
       "size": 28181316,
-      "downloads": 1063
+      "downloads": 1064
     },
     {
       "id": "uxillary/maintenance-goblin#488696879#904018301",
@@ -217,16 +217,16 @@
   "topRepository": {
     "repo": "uxillary/font-size-tweak",
     "label": "FontSize Tweak",
-    "downloads": 2190,
-    "gain7": 79,
-    "gain30": 256
+    "downloads": 2199,
+    "gain7": 84,
+    "gain30": 260
   },
   "fastestGrowingRepository": {
     "repo": "uxillary/font-size-tweak",
     "label": "FontSize Tweak",
-    "downloads": 2190,
-    "gain7": 79,
-    "gain30": 256
+    "downloads": 2199,
+    "gain7": 84,
+    "gain30": 260
   },
   "highestDownloadedRelease": {
     "id": "uxillary/font-size-tweak#376794812",
@@ -235,7 +235,7 @@
     "tag": "v1.1.0",
     "publishedAt": "2026-08-26T00:35:59Z",
     "prerelease": false,
-    "downloads": 1098
+    "downloads": 1099
   },
   "highestDownloadedAsset": {
     "id": "uxillary/font-size-tweak#233617246#274204651",
@@ -243,7 +243,7 @@
     "release": "uxillary/font-size-tweak#233617246",
     "name": "FontSizeTweak-v1.0.zip",
     "size": 28181316,
-    "downloads": 1063
+    "downloads": 1064
   },
   "newestRelease": {
     "id": "uxillary/font-size-tweak#495495050",
@@ -252,12 +252,12 @@
     "tag": "v1.1.1",
     "publishedAt": "2026-12-24T01:54:27Z",
     "prerelease": false,
-    "downloads": 29
+    "downloads": 36
   },
   "milestones": {
     "latestAchieved": 1000,
     "next": 2500,
-    "progressPercent": 82.4
+    "progressPercent": 83
   },
   "daily": [
     {
@@ -683,6 +683,10 @@
     {
       "date": "2026-12-26",
       "downloads": 12
+    },
+    {
+      "date": "2026-12-27",
+      "downloads": 9
     }
   ]
 }
