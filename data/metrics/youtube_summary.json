@@ -1,37 +1,37 @@
 {
-  "last_updated": "2026-12-26T03:55:54+00:00",
+  "last_updated": "2026-12-27T03:36:47+00:00",
   "current": {
     "subscribers": 827,
-    "views": 943735,
+    "views": 943911,
     "videos": 501
   },
   "rolling": {
     "subs_per_day_7": 0.14285714285714285,
     "subs_per_day_30": 0.16666666666666666,
-    "views_per_day_7": 289.7142857142857,
-    "views_per_day_30": 263.03333333333336
+    "views_per_day_7": 298.42857142857144,
+    "views_per_day_30": 230.1
   },
   "ratios": {
-    "views_per_video": 1883.7025948103792,
-    "views_per_sub": 1141.1547762998791,
+    "views_per_video": 1884.0538922155688,
+    "views_per_sub": 1141.3675937122127,
     "subs_per_video": 1.6506986027944113
   },
   "projection": {
-    "slope_subs_per_day": 0.12849808307143726,
+    "slope_subs_per_day": 0.12754361483786478,
     "next_50": {
       "target": 850,
-      "eta_days": 178.99099698797355,
-      "eta_date": "2027-06-23T03:42:56.139760910+00:00"
+      "eta_days": 180.33046992778054,
+      "eta_date": "2027-06-25T11:32:39.601760235+00:00"
     },
     "next_100": {
       "target": 900,
-      "eta_days": 568.1018600053073,
-      "eta_date": "2028-07-16T06:22:34.704458550+00:00"
+      "eta_days": 572.353230640347,
+      "eta_date": "2028-07-21T12:05:26.127325980+00:00"
     },
     "to_1000": {
       "target": 1000,
-      "eta_days": 1346.323586039975,
-      "eta_date": "2030-09-02T11:41:51.833853840+00:00"
+      "eta_days": 1356.3987520654798,
+      "eta_date": "2030-09-13T13:10:59.178457454+00:00"
     }
   },
   "source_csv": "docs/youtube/youtube-history-summed.csv",
