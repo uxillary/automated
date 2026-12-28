@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:38:01.603Z",
+  "generatedAt": "2026-12-28T11:34:13.019Z",
   "viewport": {
     "width": 1440,
     "height": 900
@@ -16,21 +16,21 @@
       "status": "success",
       "image": "hex-labs.webp",
       "url": "https://hex-labs.pages.dev",
-      "capturedAt": "2026-12-14T19:20:26.638Z",
+      "capturedAt": "2026-12-28T11:33:59.543Z",
       "existingPreview": true
     },
     "virtual-stock-market": {
       "status": "success",
       "image": "virtual-stock-market.webp",
       "url": "https://404cache.pages.dev",
-      "capturedAt": "2026-12-21T10:37:50.242Z",
+      "capturedAt": "2026-12-28T11:34:02.010Z",
       "existingPreview": true
     },
     "youtube-tracker": {
       "status": "success",
       "image": "youtube-tracker.webp",
       "url": "https://uxillary.github.io/automated/",
-      "capturedAt": "2026-12-21T10:37:52.421Z",
+      "capturedAt": "2026-12-28T11:34:04.411Z",
       "existingPreview": true
     },
     "clipsift": {
@@ -44,7 +44,7 @@
       "status": "success",
       "image": "get-optimized.webp",
       "url": "https://get-optimized.pages.dev",
-      "capturedAt": "2026-10-12T10:52:48.676Z",
+      "capturedAt": "2026-12-28T11:34:08.791Z",
       "existingPreview": true
     },
     "maintenance-goblin": {
@@ -58,7 +58,7 @@
       "status": "success",
       "image": "font-size-tweak.webp",
       "url": "https://uxillary.github.io/font-size-tweak/",
-      "capturedAt": "2026-12-14T19:20:40.710Z",
+      "capturedAt": "2026-12-28T11:34:12.889Z",
       "existingPreview": true
     },
     "astrogenesis": {
