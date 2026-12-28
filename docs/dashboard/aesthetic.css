@@ -43,3 +43,22 @@ body{font-size:13px;line-height:1.5}.subtitle:empty{display:none}.page-header{mi
 
 /* Exact values stay close to the selected day on mouse, touch and keyboard. */
 .refined-chart .chart-wrap{position:relative}.chart-tooltip{position:absolute;z-index:2;pointer-events:none;max-width:calc(100% - 16px);padding:9px 12px;border:1px solid var(--cyan);border-radius:9px;background:var(--panel-2);color:var(--text);box-shadow:var(--shadow);font-size:12px;font-variant-numeric:tabular-nums}.chart-tooltip[hidden]{display:none}.chart-tooltip time{display:block;color:var(--muted);font-size:11px;margin-bottom:4px}.chart-tooltip strong{display:block}.chart-tooltip small{font-weight:400}.chart-help{font-size:11px}.chart-help:before{display:none!important}.refined-chart .chart-inspector{font-size:12px}.refined-chart .chart-inspector small{font-size:11px}
+
+.clone-spikes { margin-bottom: var(--gap); }
+.clone-spike-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 12px; }
+.clone-spike-repo { min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel-2); }
+.clone-spike-repo header, .clone-spike-date { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: 12px; }
+.clone-spike-repo h3 { margin: 0 0 3px; font-size: 14px; }
+.clone-spike-repo ol, .clone-spike-actions ul { list-style: none; margin: 0; padding: 0; }
+.clone-spike { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.clone-spike:last-child { padding-bottom: 0; border-bottom: 0; }
+.clone-spike-date { font-variant-numeric: tabular-nums; }
+.clone-spike-date strong { color: var(--teal); }
+.clone-spike-bar { height: 4px; margin: 5px 0 6px; border-radius: 4px; background: var(--line); }
+.clone-spike-bar span { display: block; height: 100%; border-radius: inherit; background: var(--teal); }
+.clone-spike-metrics { display: flex; flex-wrap: wrap; column-gap: 12px; }
+.clone-spike-events { display: grid; gap: 2px; margin-top: 5px; overflow-wrap: anywhere; }
+.clone-spike-actions ul { padding-inline-start: 12px; }
+.clone-spike-actions li { padding-top: 5px; }
+.clone-spike-actions small { display: block; color: var(--muted); }
+.clone-spike-method { margin-top: 12px; }

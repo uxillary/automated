@@ -62,3 +62,39 @@ test('published entry uses packaged assets and projects valid browser data', () 
   assert.equal(context.window.AUTOMATED_DATA.end, expected.end);
   assert.equal(context.window.AUTOMATED_DATA.youtubeRaw.sourceRows, expected.youtubeRaw.sourceRows);
 });
+
+test('clone peaks join only nearby activity from the same repository', () => {
+  const M09Model = require('../docs/dashboard/model');
+  const window = { M09Model };
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'docs/dashboard/details.js'), 'utf8'), { window });
+  const date = '2026-12-15', repository = 'owner/one';
+  const observation = (day, metric, value, availability = 'available') => ({
+    date: day, resource: 'one', metric: `github.repo.${metric}`, value, availability,
+  });
+  const data = {
+    start: '2026-12-12', end: '2026-12-16',
+    projects: [{ id: 'one', name: 'Repo one', resources: ['one'], repository, verified: true }],
+    observations: [observation(date, 'clones', 97), observation(date, 'views', 0),
+      observation(date, 'unique-cloners', 40), observation('2026-12-16', 'clones', 200, 'partial')],
+    rawReleaseEvents: [
+      { repository, date: '2026-12-14', tag: 'v1.0', name: 'Release' },
+      { repository: 'owner/two', date, tag: 'other-repo' },
+      { repository, date: '2026-12-13', tag: 'outside-window' },
+    ],
+    workflowRuns: { [repository]: { from: '2026-12-12', through: '2026-12-17', runs: [
+      { id: 42, date: '2026-12-14', name: '<Build>', trigger: 'push', status: 'success' },
+    ] } },
+  };
+  const model = M09Model.create(data, 'all', 'all');
+  const html = window.M091Details.discovery(data, {}, model, {
+    date: value => value, num: value => value ?? '—', cards: () => '', chartPanel: () => '',
+  });
+  assert.match(html, /97 clones/);
+  assert.match(html, /40 unique cloners/);
+  assert.match(html, /0 repo views/);
+  assert.match(html, /— asset downloads/);
+  assert.match(html, /releases\/tag\/v1\.0/);
+  assert.match(html, /actions\/runs\/42/);
+  assert.match(html, /&lt;Build&gt;/);
+  assert.doesNotMatch(html, /200 clones|other-repo|outside-window/);
+});

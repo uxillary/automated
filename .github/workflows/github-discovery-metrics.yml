@@ -36,6 +36,9 @@ jobs:
           METRICS_GITHUB_TOKEN: ${{ secrets.METRICS_GITHUB_TOKEN }}
         run: node scripts/github_discovery_metrics.js
 
+      - name: Collect public workflow runs
+        run: node scripts/github_workflow_runs.js
+
       - name: Validate generated files
         run: |
           node -e "JSON.parse(require('fs').readFileSync('docs/metrics/github_discovery_history.json'))"
@@ -46,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/metrics/github_discovery_history.json docs/metrics/github_discovery_summary.json
+          git add docs/metrics/github_discovery_history.json docs/metrics/github_discovery_summary.json docs/metrics/github_workflow_runs.json
           if git diff --cached --quiet; then
             echo "No GitHub discovery metrics changes."
             exit 0

@@ -18,6 +18,13 @@ const data={schemaVersion:1,asOf,end:releases.snapshots.at(-1).date,start:releas
 const latest=raw.rows.filter(r=>r.date===raw.lastObservation),total=metric=>latest.length===raw.channels.length&&latest.every(r=>r[metric]!=null)?latest.reduce((n,r)=>n+r[metric],0):null;data.youtube={date:raw.lastObservation,subscribers:total('subscribers'),views:total('views'),videos:total('videos'),history:data.youtubeReported.rows};
 data.provenance=['docs/metrics/github_releases_history.json','docs/metrics/github_discovery_history.json','youtube/youtube-history.csv','docs/youtube/youtube-history-sum.csv','docs/youtube/youtube-history-summed.csv','docs/metrics/youtube_enriched.csv','docs/metrics/youtube_summary.json','data/xmr-btc/history.csv','data/xmr-btc/xmr-btc.json','data/project-registry.json','docs/blog-total.csv','generated/project-previews/manifest.json',...Object.values(counterSpecs).map(v=>v[0])].map(source);
 
+const workflowRunsFile='docs/metrics/github_workflow_runs.json';
+data.repositoryNames=Object.fromEntries(registry.repositories.map(repository=>[repository.id,repository.fullName]));
+data.workflowRuns={};
+if(fs.existsSync(path.join(ROOT,workflowRunsFile))){
+  data.workflowRuns=json(workflowRunsFile).repositories;
+  data.provenance.push(source(workflowRunsFile));
+}
 const dates=[...data.observations.map(r=>r.date),raw.lastObservation,published.lastObservation,data.youtubeReported.lastObservation,data.market.lastObservation,data.publishing.lastObservation].filter(Boolean).sort();
 data.end=dates.at(-1)||data.end;
 data.builtAt=new Date().toISOString();
