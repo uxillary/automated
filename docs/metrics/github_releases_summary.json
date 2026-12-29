@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "ready",
-  "latestSnapshotDate": "2026-12-28",
-  "currentTotalDownloads": 2255,
+  "latestSnapshotDate": "2026-12-29",
+  "currentTotalDownloads": 2271,
   "milestoneThresholds": [
     100,
     250,
@@ -12,20 +12,20 @@
     5000,
     10000
   ],
-  "gainSincePreviousSnapshot": 10,
-  "gain7Days": 86,
-  "gain30Days": 284,
-  "averageDaily7Days": 12.285714285714286,
-  "averageDaily30Days": 9.466666666666667,
+  "gainSincePreviousSnapshot": 16,
+  "gain7Days": 98,
+  "gain30Days": 289,
+  "averageDaily7Days": 14,
+  "averageDaily30Days": 9.633333333333333,
   "trackedRepositoryCount": 2,
   "trackedReleaseCount": 7,
   "repositories": [
     {
       "repo": "uxillary/font-size-tweak",
       "label": "FontSize Tweak",
-      "downloads": 2209,
-      "gain7": 83,
-      "gain30": 257
+      "downloads": 2225,
+      "gain7": 95,
+      "gain30": 262
     },
     {
       "repo": "uxillary/maintenance-goblin",
@@ -43,7 +43,7 @@
       "tag": "v1.1.1",
       "publishedAt": "2026-12-24T01:54:27Z",
       "prerelease": false,
-      "downloads": 46
+      "downloads": 61
     },
     {
       "id": "uxillary/font-size-tweak#376794812",
@@ -52,7 +52,7 @@
       "tag": "v1.1.0",
       "publishedAt": "2026-08-26T00:35:59Z",
       "prerelease": false,
-      "downloads": 1099
+      "downloads": 1100
     },
     {
       "id": "uxillary/font-size-tweak#233617246",
@@ -115,7 +115,7 @@
       "release": "uxillary/font-size-tweak#495495050",
       "name": "FontSizeTweak-v1.1.1.zip",
       "size": 13680529,
-      "downloads": 11
+      "downloads": 13
     },
     {
       "id": "uxillary/font-size-tweak#495495050#931699600",
@@ -123,7 +123,7 @@
       "release": "uxillary/font-size-tweak#495495050",
       "name": "FontSizeTweak.exe",
       "size": 13828123,
-      "downloads": 33
+      "downloads": 46
     },
     {
       "id": "uxillary/font-size-tweak#376794812#529999169",
@@ -147,7 +147,7 @@
       "release": "uxillary/font-size-tweak#376794812",
       "name": "FontSizeTweak.exe",
       "size": 19864943,
-      "downloads": 864
+      "downloads": 865
     },
     {
       "id": "uxillary/font-size-tweak#233617246#274204651",
@@ -217,16 +217,16 @@
   "topRepository": {
     "repo": "uxillary/font-size-tweak",
     "label": "FontSize Tweak",
-    "downloads": 2209,
-    "gain7": 83,
-    "gain30": 257
+    "downloads": 2225,
+    "gain7": 95,
+    "gain30": 262
   },
   "fastestGrowingRepository": {
     "repo": "uxillary/font-size-tweak",
     "label": "FontSize Tweak",
-    "downloads": 2209,
-    "gain7": 83,
-    "gain30": 257
+    "downloads": 2225,
+    "gain7": 95,
+    "gain30": 262
   },
   "highestDownloadedRelease": {
     "id": "uxillary/font-size-tweak#376794812",
@@ -235,7 +235,7 @@
     "tag": "v1.1.0",
     "publishedAt": "2026-08-26T00:35:59Z",
     "prerelease": false,
-    "downloads": 1099
+    "downloads": 1100
   },
   "highestDownloadedAsset": {
     "id": "uxillary/font-size-tweak#233617246#274204651",
@@ -252,12 +252,12 @@
     "tag": "v1.1.1",
     "publishedAt": "2026-12-24T01:54:27Z",
     "prerelease": false,
-    "downloads": 46
+    "downloads": 61
   },
   "milestones": {
     "latestAchieved": 1000,
     "next": 2500,
-    "progressPercent": 83.7
+    "progressPercent": 84.7
   },
   "daily": [
     {
@@ -691,6 +691,10 @@
     {
       "date": "2026-12-28",
       "downloads": 10
+    },
+    {
+      "date": "2026-12-29",
+      "downloads": 16
     }
   ]
 }
