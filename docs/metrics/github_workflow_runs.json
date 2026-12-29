@@ -2,9 +2,30 @@
   "version": 1,
   "repositories": {
     "uxillary/font-size-tweak": {
-      "from": "2026-09-20",
-      "through": "2026-12-18",
+      "from": "2026-10-01",
+      "through": "2026-12-29",
       "runs": [
+        {
+          "id": 52192818302,
+          "date": "2026-12-28",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
+        {
+          "id": 51486467455,
+          "date": "2026-12-24",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
+        {
+          "id": 51485233577,
+          "date": "2026-12-24",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
         {
           "id": 48832071120,
           "date": "2026-12-11",
@@ -81,62 +102,48 @@
           "name": "pages build and deployment",
           "trigger": "dynamic",
           "status": "success"
-        },
-        {
-          "id": 36732511483,
-          "date": "2026-09-30",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
-        },
-        {
-          "id": 36625741455,
-          "date": "2026-09-29",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
-        },
-        {
-          "id": 36620818567,
-          "date": "2026-09-29",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
-        },
-        {
-          "id": 36617115052,
-          "date": "2026-09-29",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
-        },
-        {
-          "id": 36582500501,
-          "date": "2026-09-29",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
-        },
-        {
-          "id": 36035157534,
-          "date": "2026-09-24",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
-        },
-        {
-          "id": 36034486671,
-          "date": "2026-09-24",
-          "name": "pages build and deployment",
-          "trigger": "dynamic",
-          "status": "success"
         }
       ]
     },
     "uxillary/maintenance-goblin": {
-      "from": "2026-09-20",
-      "through": "2026-12-18",
+      "from": "2026-10-01",
+      "through": "2026-12-29",
       "runs": [
+        {
+          "id": 50510085816,
+          "date": "2026-12-19",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
+        {
+          "id": 50430492481,
+          "date": "2026-12-19",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
+        {
+          "id": 50430196020,
+          "date": "2026-12-19",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
+        {
+          "id": 50430100920,
+          "date": "2026-12-19",
+          "name": "build-and-release",
+          "trigger": "push",
+          "status": "failure"
+        },
+        {
+          "id": 50429999040,
+          "date": "2026-12-19",
+          "name": "pages build and deployment",
+          "trigger": "dynamic",
+          "status": "success"
+        },
         {
           "id": 49382616028,
           "date": "2026-12-14",
