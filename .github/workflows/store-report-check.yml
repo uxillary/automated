@@ -1,0 +1,74 @@
+name: Check Store install reporting
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/store-report-check.yml]
+permissions: {}
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare aggregate install results without writing counters
+        env:
+          TENANT: ${{ secrets.MS_STORE_TENANT_ID }}
+          CLIENT: ${{ secrets.MS_STORE_CLIENT_ID }}
+          KEY: ${{ secrets.MS_STORE_CLIENT_SECRET }}
+        run: |
+          node --input-type=module <<'JS'
+          import { setTimeout as wait } from 'node:timers/promises';
+          const service = 'https://manage.devcenter.microsoft.com';
+          const {TENANT, CLIENT, KEY} = process.env;
+          const auth = await fetch('https://login.microsoftonline.com/' + encodeURIComponent(TENANT) + '/oauth2/token', {
+            method:'POST', redirect:'error', body: new URLSearchParams({
+              grant_type:'client_credentials', client_id:CLIENT, client_secret:KEY, resource:service
+            })
+          });
+          const token = (await auth.json()).access_token;
+          if (!token) throw Error('Microsoft sign-in failed');
+          async function read(path, label) {
+            const res = await fetch(service + path, { redirect:'error', signal:AbortSignal.timeout(30000),
+              headers:{Authorization:'Bearer ' + token} });
+            if(!res.ok) { console.log(label, 'HTTP', res.status); return; }
+            return res.json();
+          }
+          const date = days => new Date(Date.now() - days*86400000);
+          const iso = days => date(days).toISOString().slice(0,10);
+          const us = days => date(days).toLocaleDateString('en-US',{timeZone:'UTC'});
+          const applicationId = '9N137QZ9NH21';
+          const recent = {startDate:us(30),endDate:us(0)};
+          const long = {startDate:'2015-07-29',endDate:iso(0)};
+          console.log('UTC query end',iso(0));
+          for(const [name, params] of Object.entries({
+            monthly:{...long, groupby:'date',aggregationLevel:'month',top:'10000'},
+            recentDaily:{...recent,groupby:'date',aggregationLevel:'day'},
+            recentDefault:recent,
+            recentIso:{startDate:iso(30),endDate:iso(0)},
+            recentToYesterday:{...recent,endDate:us(1)},
+            recentMonthly:{...recent,groupby:'date',aggregationLevel:'month'},
+            fullDefault:long,
+            recentByProduct:{...recent,groupby:'applicationName'}
+          })) {
+            const r = await read('/v1.0/my/analytics/installs?' + new URLSearchParams({applicationId,...params}),name);
+            if(r) {
+              const rows = r.Value ?? r.value;
+              if(Array.isArray(rows)) {
+                const valid = rows.every(x=>x.applicationId?.toUpperCase()===applicationId && Number.isSafeInteger(x.successfulInstallCount));
+                console.log(name, 'rows', rows.length, 'successful installs', !rows.length ? 'no data' :
+                  valid ? rows.reduce((n,x)=>n+x.successfulInstallCount,0) : 'unexpected fields');
+              } else console.log(name,'unexpected report');
+            }
+            await wait(5200);
+          }
+          const meta = await read('/consumer/insights/v1.1/ScheduledDataset','Insights catalogue');
+          const sets = meta?.value ?? meta?.Value;
+          if(Array.isArray(sets)) {
+            const installs = sets.find(s=>/^installs$/i.test(s.datasetName??s.dataSetName??s.name));
+            console.log('Insights install dataset', installs ? 'available' : 'unavailable');
+            if(installs) console.log('Schema',Object.keys(installs).join(','),JSON.stringify(installs.selectableColumns??[]).slice(0,500));
+          }
+          JS
