@@ -113,8 +113,9 @@ To enable it, set the Actions repository secrets `MS_STORE_TENANT_ID`,
 `MS_STORE_CLIENT_ID` and `MS_STORE_CLIENT_SECRET` using the
 [Partner Center analytics setup](https://learn.microsoft.com/en-us/windows/uwp/monetize/access-analytics-data-using-windows-store-services).
 The workflow publishes only the combined successful install count in
-`docs/store-installs.txt`. Empty or incomplete reports leave the previous file
-in place and flag the workflow after the GitHub counts are published.
+`docs/store-installs.txt`. A confirmed zero-row report contributes zero for that
+product. Incomplete reports or a drop in the lifetime total keep the previous
+file in place and flag the workflow after the GitHub counts are published.
 
 The release scan uses the public owner endpoint for `uxillary`, then filters out
 every repository whose GitHub `fork` flag is set, rather than querying releases

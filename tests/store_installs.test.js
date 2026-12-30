@@ -44,14 +44,20 @@ test('authenticates once, sums monthly installs once per Store ID and replaces t
   assert.equal(fs.readFileSync(file, 'utf8'), '22\n');
 });
 
-test('failed, empty, partial or invalid responses leave the published number intact', async t => {
+test('an explicit zero-row report does not suppress the other product', async () => {
+  const results = [token, response({ Value: [], TotalCount: 0 }),
+    response({ Value: [row('9EXAMPLE0002', 17)], TotalCount: 1 })];
+  assert.equal(await collect(env, async () => results.shift()), 17);
+});
+
+test('failed, unconfirmed, decreasing, partial or invalid responses leave the published number intact', async t => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'store-test-'));
   const file = path.join(dir, 'store-installs.txt');
   t.after(() => { fs.unlinkSync(file); fs.rmdirSync(dir); });
   fs.writeFileSync(file, '78\n');
   const id = '9EXAMPLE0002';
   for (const bad of [
-    { ok: false, status: 403 }, response({ Value: [] }), response({ Value: [row(id, -1)] }),
+    { ok: false, status: 403 }, response({ Value: [] }), response({ Value: [], TotalCount: 0 }), response({ Value: [row(id, -1)] }),
     response({ Value: [row(id, '3')] }), response({ Value: [row('other', 5)] }),
     response({ Value: [row(id, 2)], TotalCount: 3 }),
     response({ Value: [row(id, 2)], '@nextLink': 'https://example.com' })

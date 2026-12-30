@@ -39,9 +39,15 @@ async function collect(env, fetchImpl = fetch, now = new Date()) {
     }, 'Install report for ' + applicationId);
     const rows = result.Value ?? result.value;
     const count = result.TotalCount ?? result.totalCount;
-    if (!Array.isArray(rows) || !rows.length || result['@nextLink'] || result['@odata.nextLink'] ||
+    if (!Array.isArray(rows)) throw new StoreError('Missing Store rows for ' + applicationId);
+    if (result['@nextLink'] || result['@odata.nextLink'] ||
         (count != null && count !== rows.length)) {
-      throw new StoreError('Empty or incomplete Store report for ' + applicationId);
+      throw new StoreError('Incomplete Store report for ' + applicationId + ' (' + rows.length + ' rows)');
+    }
+    if (!rows.length) {
+      // A reserved or newly listed product may have no reported installs yet.
+      if (count !== 0) throw new StoreError('Unconfirmed empty report for ' + applicationId);
+      console.log('No install rows reported for ' + applicationId + ' (TotalCount 0).');
     }
     for (const row of rows) {
       const n = row.successfulInstallCount;
@@ -55,8 +61,8 @@ async function collect(env, fetchImpl = fetch, now = new Date()) {
 
 async function run(env = process.env, fetchImpl = fetch, file = 'docs/store-installs.txt') {
   const total = await collect(env, fetchImpl);
-  if (!total && fs.existsSync(file) && Number(fs.readFileSync(file, 'utf8')) > 0) {
-    throw new StoreError('Unexpected zero Store installs');
+  if (fs.existsSync(file) && Number(fs.readFileSync(file, 'utf8')) > total) {
+    throw new StoreError('Store total decreased; keeping the prior count pending review');
   }
   fs.writeFileSync(file, total + '\n');
   console.log('Microsoft Store installs: ' + total);
