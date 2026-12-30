@@ -2,8 +2,8 @@
   "version": 1,
   "repositories": {
     "uxillary/font-size-tweak": {
-      "from": "2026-10-01",
-      "through": "2026-12-29",
+      "from": "2026-10-02",
+      "through": "2026-12-30",
       "runs": [
         {
           "id": 52192818302,
@@ -106,8 +106,8 @@
       ]
     },
     "uxillary/maintenance-goblin": {
-      "from": "2026-10-01",
-      "through": "2026-12-29",
+      "from": "2026-10-02",
+      "through": "2026-12-30",
       "runs": [
         {
           "id": 50510085816,
