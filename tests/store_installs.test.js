@@ -72,3 +72,11 @@ test('invalid configuration fails before sending credentials', async () => {
   await assert.rejects(collect({ ...env, MS_STORE_TENANT_ID: 'invalid' }, assert.fail), /credentials/);
   await assert.rejects(collect({ ...env, MS_STORE_APP_IDS: '' }, assert.fail), /APP_IDS/);
 });
+
+test('retries only the rate-limited product and respects the retry window', async () => {
+  const limited = seconds => ({ status: 429, headers: new Headers({ 'Retry-After': seconds }) });
+  const first = response({ Value: [row('9EXAMPLE0001', 3)] });
+  const results = [token, first, limited('1'), response({ Value: [row('9EXAMPLE0002', 5)] })];
+  assert.equal(await collect(env, async () => results.shift()), 8);
+  await assert.rejects(collect(env, async () => limited('3600')), /retry window/);
+});

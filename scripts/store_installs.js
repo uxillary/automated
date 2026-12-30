@@ -5,8 +5,19 @@ class StoreError extends Error {}
 const service = 'https://manage.devcenter.microsoft.com';
 const installs = service + '/v1.0/my/analytics/installs';
 
-async function request(fetchImpl, url, options, context) {
+async function request(fetchImpl, url, options, context, attempt = 0) {
   const response = await fetchImpl(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(30000) });
+  if (response.status === 429 && attempt < 3) {
+    const retry = response.headers.get('retry-after');
+    const delay = !retry ? [10, 30, 65][attempt] :
+      /^\d+$/.test(retry) ? Number(retry) : Math.ceil((Date.parse(retry) - Date.now()) / 1000);
+    if (!Number.isFinite(delay) || delay > 180) throw new StoreError(context + ' rate limited beyond retry window');
+    const seconds = Math.max(1, delay);
+    console.log(context + ' rate limited; retrying in ' + seconds + 's.');
+    await response.body?.cancel();
+    await new Promise(resolve => setTimeout(resolve, seconds * 1000));
+    return request(fetchImpl, url, options, context, attempt + 1);
+  }
   if (!response.ok) throw new StoreError(context + ' returned HTTP ' + response.status);
   return response.json();
 }
