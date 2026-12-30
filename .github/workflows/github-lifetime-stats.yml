@@ -50,7 +50,9 @@ jobs:
             exit 0
           fi
           node scripts/store_installs.js
-          echo "updated=true" >> "$GITHUB_OUTPUT"
+          if [ -f docs/store-installs.txt ]; then
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Validate generated files
         run: |

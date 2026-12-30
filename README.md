@@ -113,11 +113,10 @@ To enable it, set the Actions repository secrets `MS_STORE_TENANT_ID`,
 `MS_STORE_CLIENT_ID` and `MS_STORE_CLIENT_SECRET` using the
 [Partner Center analytics setup](https://learn.microsoft.com/en-us/windows/uwp/monetize/access-analytics-data-using-windows-store-services).
 The workflow publishes only the combined successful install count in
-`docs/store-installs.txt`. When no product has rows, the workflow warns and
-keeps the last verified count. The initial count was verified in Partner
-Center's ZenPlay Installs chart on 2026-12-30. A complete, non-decreasing API
-total replaces that snapshot, never adds to it. Incomplete reports or a
-drop in the lifetime total flag the workflow and keep the previous file.
+`docs/store-installs.txt`. The file is first created when Microsoft returns
+install rows. Until then the homepage shows GitHub downloads only. Empty
+reports never create a count or erase an earlier API total. Incomplete
+reports and decreases in the lifetime total flag the workflow for review.
 
 The release scan uses the public owner endpoint for `uxillary`, then filters out
 every repository whose GitHub `fork` flag is set, rather than querying releases

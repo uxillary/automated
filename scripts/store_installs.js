@@ -76,11 +76,15 @@ async function collect(env, fetchImpl = fetch, now = new Date()) {
 async function run(env = process.env, fetchImpl = fetch, file = 'docs/store-installs.txt') {
   const total = await collect(env, fetchImpl);
   if (total === null) {
-    const prior = fs.existsSync(file) ? fs.readFileSync(file, 'utf8').trim() : '';
-    if (!/^\d+$/.test(prior) || !Number.isSafeInteger(Number(prior))) {
-      throw new StoreError('No Store install rows and no verified count available');
+    if (!fs.existsSync(file)) {
+      console.warn('::warning::No install rows from Microsoft yet. Store counter remains unpublished.');
+      return;
     }
-    console.warn('::warning::No Store install rows. Retaining the previous confirmed total of ' + prior + '.');
+    const prior = fs.readFileSync(file, 'utf8').trim();
+    if (!/^\d+$/.test(prior) || !Number.isSafeInteger(Number(prior))) {
+      throw new StoreError('Invalid previous Store counter');
+    }
+    console.warn('::warning::No Store install rows. Retaining the previous API total of ' + prior + '.');
     return;
   }
   if (fs.existsSync(file) && Number(fs.readFileSync(file, 'utf8')) > total) {

@@ -44,7 +44,7 @@ test('authenticates once, sums monthly installs once per Store ID and replaces t
   assert.equal(fs.readFileSync(file, 'utf8'), '22\n');
 });
 
-test('no rows preserve a verified total until Microsoft catches up, without adding it twice', async t => {
+test('empty reports never seed a count and subsequent refreshes only use API totals', async t => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'store-test-'));
   const file = path.join(dir, 'store-installs.txt');
   t.after(() => { fs.unlinkSync(file); fs.rmdirSync(dir); });
@@ -53,12 +53,12 @@ test('no rows preserve a verified total until Microsoft catches up, without addi
     const results = [token, empty, report];
     await run(env, async () => results.shift(), file);
   };
-  await assert.rejects(sync(empty), /no verified count/);
-  fs.writeFileSync(file, '1\n');
   await sync(empty);
-  assert.equal(fs.readFileSync(file, 'utf8'), '1\n');
-  for (const n of [1, 2]) {
+  assert.equal(fs.existsSync(file), false);
+  for (const n of [3, 3, 5]) {
     await sync(response({ Value: [row('9EXAMPLE0002', n)], TotalCount: 1 }));
+    assert.equal(fs.readFileSync(file, 'utf8'), n + '\n');
+    await sync(empty);
     assert.equal(fs.readFileSync(file, 'utf8'), n + '\n');
   }
 });
