@@ -30,45 +30,53 @@ jobs:
           });
           const token = (await auth.json()).access_token;
           if (!token) throw Error('Microsoft sign-in failed');
-          async function read(path, label) {
-            const res = await fetch(service + path, { redirect:'error', signal:AbortSignal.timeout(30000),
-              headers:{Authorization:'Bearer ' + token} });
-            if(!res.ok) { console.log(label, 'HTTP', res.status); return; }
-            return res.json();
-          }
-          const date = days => new Date(Date.now() - days*86400000);
-          const iso = days => date(days).toISOString().slice(0,10);
-          const us = days => date(days).toLocaleDateString('en-US',{timeZone:'UTC'});
-          const applicationId = '9N137QZ9NH21';
-          const recent = {startDate:us(30),endDate:us(0)};
-          const long = {startDate:'2015-07-29',endDate:iso(0)};
-          console.log('UTC query end',iso(0));
-          for(const [name, params] of Object.entries({
-            monthly:{...long, groupby:'date',aggregationLevel:'month',top:'10000'},
-            recentDaily:{...recent,groupby:'date',aggregationLevel:'day'},
-            recentDefault:recent,
-            recentIso:{startDate:iso(30),endDate:iso(0)},
-            recentToYesterday:{...recent,endDate:us(1)},
-            recentMonthly:{...recent,groupby:'date',aggregationLevel:'month'},
-            fullDefault:long,
-            recentByProduct:{...recent,groupby:'applicationName'}
-          })) {
-            const r = await read('/v1.0/my/analytics/installs?' + new URLSearchParams({applicationId,...params}),name);
-            if(r) {
-              const rows = r.Value ?? r.value;
-              if(Array.isArray(rows)) {
-                const valid = rows.every(x=>x.applicationId?.toUpperCase()===applicationId && Number.isSafeInteger(x.successfulInstallCount));
-                console.log(name, 'rows', rows.length, 'successful installs', !rows.length ? 'no data' :
-                  valid ? rows.reduce((n,x)=>n+x.successfulInstallCount,0) : 'unexpected fields');
-              } else console.log(name,'unexpected report');
+          const root = service + '/consumer/insights/v1.1/';
+          async function api(path, data) {
+            const res = await fetch(root + path,{
+              method:data ? 'POST':'GET',redirect:'error',signal:AbortSignal.timeout(30000),
+              headers:{Authorization:'Bearer ' + token,'Content-Type':'application/json'},
+              body:data ? JSON.stringify(data):undefined
+            });
+            console.log('probe',path.split('/')[0],res.status);
+            const json = await res.json().catch(()=>null);
+            if(!res.ok || !Array.isArray(json?.value)) {
+              console.log('probe response code',Number(json?.statusCode) || res.status);
+              throw Error('No usable response from Insights');
             }
-            await wait(5200);
+            return json.value;
           }
-          const meta = await read('/consumer/insights/v1.1/ScheduledDataset','Insights catalogue');
-          const sets = meta?.value ?? meta?.Value;
-          if(Array.isArray(sets)) {
-            const installs = sets.find(s=>/^installs$/i.test(s.datasetName??s.dataSetName??s.name));
-            console.log('Insights install dataset', installs ? 'available' : 'unavailable');
-            if(installs) console.log('Schema',Object.keys(installs).join(','),JSON.stringify(installs.selectableColumns??[]).slice(0,500));
+          const dataset=(await api('ScheduledDataset')).find(s=>s.datasetName==='Installs');
+          if(!dataset) throw Error('Installs unavailable');
+          console.log('probe metrics',JSON.stringify(dataset.availableMetrics),JSON.stringify(dataset.aggregationToDateRangeMapping));
+          const metric=dataset.availableMetrics.find(m=>/^successfull?installcount$|^installs?$|^installcount$/i.test(m));
+          if(!metric)throw Error('Review install count metric');
+          const query="SELECT ProductId, "+metric+" FROM Installs WHERE ProductId IN ('9N137QZ9NH21') TIMESPAN LAST_30_DAYS AGGREGATED Daily";
+          const name='AdamJ ZenPlay install comparison';
+          const existing=(await api('ScheduledQueries')).find(q=>q.name===name && q.query===query);
+          const q=existing??(await api('ScheduledQueries',{Query:query,Name:name,Description:'Compare ZenPlay install totals with the Partner Center Installs chart.'}))[0];
+          if(!q?.queryId)throw Error('Check query creation');
+          const report=(await api('ScheduledReport',{QueryId:q.queryId,ReportName:name,executeNow:true}))[0];
+          if(!report?.reportId)throw Error('Check report creation');
+          for(let i=0;i<12;i++) {
+            await wait(15000);
+            const result=(await api('ScheduledReport/execution/'+encodeURIComponent(report.reportId)))[0];
+            console.log('probe report',String(result?.executionStatus).replace(/[^a-zA-Z ]/g,'').slice(0,34));
+            if(!result || !result.reportAccessSecureLink) {
+              if(result?.executionStatus==='Failed')break;
+              continue;
+            }
+            const link=new URL(result.reportAccessSecureLink);
+            if(link.protocol!=='https:'|| !link.hostname.endsWith('.blob.core.windows.net')) throw Error('Review report host');
+            const download=await fetch(link,{redirect:'error',signal:AbortSignal.timeout(30000)});
+            if(!download.ok)throw Error('Could not download report');
+            const rows=(await download.text()).replaceAll('"','').trim().split(/\r?\n/);
+            const fields=rows.shift().split(/[,\t]/);
+            console.log('probe schema',fields.map(x=>/^[a-zA-Z ]+$/.test(x)?x:'unknown').join(','),'rows',rows.length);
+            const j=fields.findIndex(f=>f.toLowerCase()===metric.toLowerCase());
+            if(j!==-1 && rows.length){
+              const total=rows.reduce((n,line)=>n+Number(line.split(/[,\t]/)[j]),0);
+              if(Number.isSafeInteger(total)) console.log('probe successful installs',total);
+            }
+            break;
           }
           JS
