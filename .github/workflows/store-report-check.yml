@@ -39,6 +39,7 @@ jobs:
             });
             console.log('probe',path.split('/')[0],res.status);
             const json = await res.json().catch(()=>null);
+            if(!data && path==='ScheduledQueries' && res.status===404)return [];
             if(!res.ok || !Array.isArray(json?.value)) {
               console.log('probe response code',Number(json?.statusCode) || res.status);
               throw Error('No usable response from Insights');
