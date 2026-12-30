@@ -1,0 +1,70 @@
+'use strict';
+
+const fs = require('node:fs');
+class StoreError extends Error {}
+const service = 'https://manage.devcenter.microsoft.com';
+const installs = service + '/v1.0/my/analytics/installs';
+
+async function request(fetchImpl, url, options, context) {
+  const response = await fetchImpl(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(30000) });
+  if (!response.ok) throw new StoreError(context + ' returned HTTP ' + response.status);
+  return response.json();
+}
+
+async function collect(env, fetchImpl = fetch, now = new Date()) {
+  const { MS_STORE_TENANT_ID: tenant, MS_STORE_CLIENT_ID: client, MS_STORE_CLIENT_SECRET: secret } = env;
+  const ids = new Set((env.MS_STORE_APP_IDS || '').trim().toUpperCase().split(/[,\s]+/));
+  if (![...ids].every(id => /^[A-Z0-9]{12}$/.test(id))) throw new StoreError('Check MS_STORE_APP_IDS');
+  const guid = /^[a-f\d]{8}-(?:[a-f\d]{4}-){3}[a-f\d]{12}$/i;
+  if (!guid.test(tenant) || !guid.test(client) || !secret) throw new StoreError('Check Store credentials');
+
+  const auth = await request(fetchImpl, 'https://login.microsoftonline.com/' + tenant + '/oauth2/token', {
+    method: 'POST',
+    body: new URLSearchParams({
+      grant_type: 'client_credentials', client_id: client, client_secret: secret, resource: service
+    })
+  }, 'Microsoft sign-in');
+  if (!auth.access_token) throw new StoreError('Missing Microsoft access token');
+
+  let total = 0;
+  for (const applicationId of ids) {
+    // Monthly grouping keeps a full history well below the 10,000 row page limit.
+    const url = new URL(installs);
+    url.search = new URLSearchParams({
+      applicationId, startDate: '2015-07-29', endDate: now.toISOString().slice(0, 10),
+      groupby: 'date', aggregationLevel: 'month', top: '10000'
+    });
+    const result = await request(fetchImpl, url, {
+      headers: { Authorization: 'Bearer ' + auth.access_token }
+    }, 'Install report for ' + applicationId);
+    const rows = result.Value ?? result.value;
+    const count = result.TotalCount ?? result.totalCount;
+    if (!Array.isArray(rows) || !rows.length || result['@nextLink'] || result['@odata.nextLink'] ||
+        (count != null && count !== rows.length)) {
+      throw new StoreError('Empty or incomplete Store report for ' + applicationId);
+    }
+    for (const row of rows) {
+      const n = row.successfulInstallCount;
+      if (row.applicationId?.toUpperCase() !== applicationId || !Number.isSafeInteger(n) || n < 0 ||
+          !Number.isSafeInteger(total + n)) throw new StoreError('Invalid Store install data');
+      total += n;
+    }
+  }
+  return total;
+}
+
+async function run(env = process.env, fetchImpl = fetch, file = 'docs/store-installs.txt') {
+  const total = await collect(env, fetchImpl);
+  if (!total && fs.existsSync(file) && Number(fs.readFileSync(file, 'utf8')) > 0) {
+    throw new StoreError('Unexpected zero Store installs');
+  }
+  fs.writeFileSync(file, total + '\n');
+  console.log('Microsoft Store installs: ' + total);
+}
+
+module.exports = { collect, run };
+if (require.main === module) run().catch(error => {
+  // Never log response bodies, tokens or client credentials.
+  console.error(error instanceof StoreError ? error.message : 'Check Store configuration and install reports.');
+  process.exitCode = 1;
+});

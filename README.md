@@ -94,7 +94,7 @@ and keyboard checks of exact daily download values.
 ## GitHub Lifetime Statistics
 
 The `GitHub Lifetime Stats` workflow runs daily at **02:23 UTC** and can also be
-started manually with `workflow_dispatch`. It publishes two plain-integer files:
+started manually with `workflow_dispatch`. It publishes two GitHub counters as plain integers:
 
 - `docs/lifetime-contributions.txt` is the authenticated contribution-calendar
   total from account creation through the time of the run. The script fetches the
@@ -107,6 +107,14 @@ started manually with `workflow_dispatch`. It publishes two plain-integer files:
   generated source-code ZIP and tar archives, clones, packages, workflow
   artifacts, GitHub Pages traffic, externally hosted downloads, and deleted
   releases or assets are not included.
+
+The optional Microsoft Store step counts Font Size Tweak Pro and ZenPlay.
+To enable it, set the Actions repository secrets `MS_STORE_TENANT_ID`,
+`MS_STORE_CLIENT_ID` and `MS_STORE_CLIENT_SECRET` using the
+[Partner Center analytics setup](https://learn.microsoft.com/en-us/windows/uwp/monetize/access-analytics-data-using-windows-store-services).
+The workflow publishes only the combined successful install count in
+`docs/store-installs.txt`. Empty or incomplete reports leave the previous file
+in place and flag the workflow after the GitHub counts are published.
 
 The release scan uses the public owner endpoint for `uxillary`, then filters out
 every repository whose GitHub `fork` flag is set, rather than querying releases

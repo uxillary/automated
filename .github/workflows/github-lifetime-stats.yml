@@ -1,6 +1,11 @@
 name: GitHub Lifetime Stats
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/store_installs.js
+      - .github/workflows/github-lifetime-stats.yml
   schedule:
     - cron: '23 2 * * *'
   workflow_dispatch:
@@ -31,6 +36,22 @@ jobs:
           GH_TOKEN: ${{ secrets.API_GITHUB }}
         run: node scripts/github_lifetime_stats.js
 
+      - name: Update Microsoft Store installs
+        id: store
+        continue-on-error: true
+        env:
+          MS_STORE_APP_IDS: "9P0ZTNSDHV6G,9N137QZ9NH21" # Font Size Tweak Pro, ZenPlay
+          MS_STORE_TENANT_ID: ${{ secrets.MS_STORE_TENANT_ID }}
+          MS_STORE_CLIENT_ID: ${{ secrets.MS_STORE_CLIENT_ID }}
+          MS_STORE_CLIENT_SECRET: ${{ secrets.MS_STORE_CLIENT_SECRET }}
+        run: |
+          if [ -z "${MS_STORE_TENANT_ID}${MS_STORE_CLIENT_ID}${MS_STORE_CLIENT_SECRET}" ]; then
+            echo "Store credentials not configured. Skipping Store refresh."
+            exit 0
+          fi
+          node scripts/store_installs.js
+          echo "updated=true" >> "$GITHUB_OUTPUT"
+
       - name: Validate generated files
         run: |
           for file in docs/lifetime-contributions.txt docs/release-downloads.txt; do
@@ -43,6 +64,10 @@ jobs:
           git config user.name "uxillary"
           git config user.email "adam@ajstudios.dev"
           git add docs/lifetime-contributions.txt docs/release-downloads.txt
+          if [ "${{ steps.store.outputs.updated }}" = "true" ]; then
+            grep -Eq '^[0-9]+$' docs/store-installs.txt
+            git add docs/store-installs.txt
+          fi
           if git diff --cached --quiet; then
             echo "No GitHub lifetime statistics changes to commit."
             exit 0
@@ -50,3 +75,9 @@ jobs:
           git commit -m "Update GitHub stats [skip ci]"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Report failed Store refresh after publishing GitHub counts
+        if: steps.store.outcome == 'failure'
+        run: |
+          echo "::error::Store installs were not refreshed. Check API credentials and app IDs."
+          exit 1
