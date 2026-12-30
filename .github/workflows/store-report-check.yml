@@ -46,24 +46,19 @@ jobs:
             }
             return json.value;
           }
-          const dataset=(await api('ScheduledDataset')).find(s=>s.datasetName==='Installs');
-          if(!dataset) throw Error('Installs unavailable');
-          console.log('probe metrics',JSON.stringify(dataset.availableMetrics),JSON.stringify(dataset.aggregationToDateRangeMapping));
-          const metric=dataset.availableMetrics.find(m=>/^successfull?installcount$|^installs?$|^installcount$/i.test(m));
-          if(!metric)throw Error('Review install count metric');
-          const query="SELECT ProductId, "+metric+" FROM Installs WHERE ProductId IN ('9N137QZ9NH21') TIMESPAN LAST_30_DAYS AGGREGATED Daily";
           const name='AdamJ ZenPlay install comparison';
-          const existing=(await api('ScheduledQueries')).find(q=>q.name===name && q.query===query);
-          const q=existing??(await api('ScheduledQueries',{Query:query,Name:name,Description:'Compare ZenPlay install totals with the Partner Center Installs chart.'}))[0];
-          if(!q?.queryId)throw Error('Check query creation');
-          const report=(await api('ScheduledReport',{QueryId:q.queryId,ReportName:name,executeNow:true}))[0];
-          if(!report?.reportId)throw Error('Check report creation');
-          for(let i=0;i<12;i++) {
-            await wait(15000);
-            const result=(await api('ScheduledReport/execution/'+encodeURIComponent(report.reportId)))[0];
+          const reports=await api('ScheduledReport');
+          const report=reports.find(r=>r.reportName===name);
+          if(!report)throw Error('Comparison report unavailable');
+          console.log('probe state',String(report.reportStatus).replace(/[^a-zA-Z ]/g,'').slice(0,30));
+          const metric='SuccessfulInstallCount';
+          for(let i=0;i<1;i++) {
+            const results=await api('ScheduledReport/execution/'+encodeURIComponent(report.reportId));
+            console.log('probe executions',results.length,'keys',Object.keys(results[0]??{}).join(','));
+            const result=results[0];
             console.log('probe report',String(result?.executionStatus).replace(/[^a-zA-Z ]/g,'').slice(0,34));
-            if(!result || !result.reportAccessSecureLink) {
-              if(result?.executionStatus==='Failed')break;
+            if(!result?.reportAccessSecureLink) {
+              if(!result?.reportAccessSecureLink)throw Error('Export unavailable');
               continue;
             }
             const link=new URL(result.reportAccessSecureLink);
