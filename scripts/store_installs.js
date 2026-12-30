@@ -38,6 +38,7 @@ async function collect(env, fetchImpl = fetch, now = new Date()) {
   if (!auth.access_token) throw new StoreError('Missing Microsoft access token');
 
   let total = 0;
+  let hasRows = false;
   for (const applicationId of ids) {
     // Monthly grouping keeps a full history well below the 10,000 row page limit.
     const url = new URL(installs);
@@ -56,10 +57,12 @@ async function collect(env, fetchImpl = fetch, now = new Date()) {
       throw new StoreError('Incomplete Store report for ' + applicationId + ' (' + rows.length + ' rows)');
     }
     if (!rows.length) {
-      // A reserved or newly listed product may have no reported installs yet.
+      // TotalCount measures rows. No rows does not confirm zero installs.
       if (count !== 0) throw new StoreError('Unconfirmed empty report for ' + applicationId);
       console.log('No install rows reported for ' + applicationId + ' (TotalCount 0).');
+      continue;
     }
+    hasRows = true;
     for (const row of rows) {
       const n = row.successfulInstallCount;
       if (row.applicationId?.toUpperCase() !== applicationId || !Number.isSafeInteger(n) || n < 0 ||
@@ -67,11 +70,19 @@ async function collect(env, fetchImpl = fetch, now = new Date()) {
       total += n;
     }
   }
-  return total;
+  return hasRows ? total : null;
 }
 
 async function run(env = process.env, fetchImpl = fetch, file = 'docs/store-installs.txt') {
   const total = await collect(env, fetchImpl);
+  if (total === null) {
+    const prior = fs.existsSync(file) ? fs.readFileSync(file, 'utf8').trim() : '';
+    if (!/^\d+$/.test(prior) || !Number.isSafeInteger(Number(prior))) {
+      throw new StoreError('No Store install rows and no verified count available');
+    }
+    console.warn('::warning::No Store install rows. Retaining the previous confirmed total of ' + prior + '.');
+    return;
+  }
   if (fs.existsSync(file) && Number(fs.readFileSync(file, 'utf8')) > total) {
     throw new StoreError('Store total decreased; keeping the prior count pending review');
   }
