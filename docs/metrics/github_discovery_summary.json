@@ -6,27 +6,23 @@
       "projectId": "font-size-tweak",
       "label": "FontSize Tweak",
       "repository": "uxillary/font-size-tweak",
-      "latestObservationDate": "2026-12-30",
-      "latestTrafficObservationDate": "2026-12-29",
-      "latestCompleteTrafficDate": "2026-12-29",
-      "latestTotalsObservationDate": "2026-12-30",
-      "viewsWindowStartDate": "2026-12-23",
-      "viewsWindowEndDate": "2026-12-29",
-      "clonesWindowStartDate": "2026-12-23",
-      "clonesWindowEndDate": "2026-12-29",
-      "latestDailyViews": 7,
-      "latestDailyUniqueVisitors": 4,
-      "latestDailyClones": 1,
-      "latestDailyUniqueCloners": 1,
+      "latestObservationDate": "2026-12-31",
+      "latestTrafficObservationDate": "2026-12-30",
+      "latestCompleteTrafficDate": "2026-12-30",
+      "latestTotalsObservationDate": "2026-12-31",
+      "viewsWindowStartDate": "2026-12-24",
+      "viewsWindowEndDate": "2026-12-30",
+      "clonesWindowStartDate": "2026-12-24",
+      "clonesWindowEndDate": "2026-12-30",
+      "latestDailyViews": 13,
+      "latestDailyUniqueVisitors": 7,
+      "latestDailyClones": 6,
+      "latestDailyUniqueCloners": 6,
       "currentStars": 11,
       "currentForks": 0,
       "currentSubscribers": 1,
-      "views7Days": 47,
+      "views7Days": 59,
       "uniqueVisitorsDaily7Days": [
-        {
-          "date": "2026-12-23",
-          "uniqueVisitors": 1
-        },
         {
           "date": "2026-12-24",
           "uniqueVisitors": 3
@@ -50,14 +46,14 @@
         {
           "date": "2026-12-29",
           "uniqueVisitors": 4
+        },
+        {
+          "date": "2026-12-30",
+          "uniqueVisitors": 7
         }
       ],
-      "clones7Days": 54,
+      "clones7Days": 60,
       "uniqueClonersDaily7Days": [
-        {
-          "date": "2026-12-23",
-          "uniqueCloners": 0
-        },
         {
           "date": "2026-12-24",
           "uniqueCloners": 14
@@ -81,18 +77,22 @@
         {
           "date": "2026-12-29",
           "uniqueCloners": 1
+        },
+        {
+          "date": "2026-12-30",
+          "uniqueCloners": 6
         }
       ],
       "availableHistoryStart": "2026-09-10",
-      "availableHistoryEnd": "2026-12-30",
+      "availableHistoryEnd": "2026-12-31",
       "collectedAt": null,
       "dataFreshness": {
-        "asOf": "2026-12-30",
+        "asOf": "2026-12-31",
         "views": "current",
         "clones": "current"
       },
       "coverage": {
-        "observations": 112,
+        "observations": 113,
         "daysWithViews": 7,
         "daysWithClones": 7,
         "expectedDaysIn7DayWindow": 7,
@@ -109,27 +109,23 @@
       "projectId": "maintenance-goblin",
       "label": "Maintenance Goblin",
       "repository": "uxillary/maintenance-goblin",
-      "latestObservationDate": "2026-12-30",
-      "latestTrafficObservationDate": "2026-12-29",
-      "latestCompleteTrafficDate": "2026-12-29",
-      "latestTotalsObservationDate": "2026-12-30",
-      "viewsWindowStartDate": "2026-12-23",
-      "viewsWindowEndDate": "2026-12-29",
-      "clonesWindowStartDate": "2026-12-23",
-      "clonesWindowEndDate": "2026-12-29",
-      "latestDailyViews": 9,
+      "latestObservationDate": "2026-12-31",
+      "latestTrafficObservationDate": "2026-12-30",
+      "latestCompleteTrafficDate": "2026-12-30",
+      "latestTotalsObservationDate": "2026-12-31",
+      "viewsWindowStartDate": "2026-12-24",
+      "viewsWindowEndDate": "2026-12-30",
+      "clonesWindowStartDate": "2026-12-24",
+      "clonesWindowEndDate": "2026-12-30",
+      "latestDailyViews": 6,
       "latestDailyUniqueVisitors": 3,
-      "latestDailyClones": 1,
-      "latestDailyUniqueCloners": 1,
+      "latestDailyClones": 5,
+      "latestDailyUniqueCloners": 3,
       "currentStars": 0,
       "currentForks": 0,
       "currentSubscribers": 1,
-      "views7Days": 21,
+      "views7Days": 26,
       "uniqueVisitorsDaily7Days": [
-        {
-          "date": "2026-12-23",
-          "uniqueVisitors": 1
-        },
         {
           "date": "2026-12-24",
           "uniqueVisitors": 1
@@ -153,14 +149,14 @@
         {
           "date": "2026-12-29",
           "uniqueVisitors": 3
+        },
+        {
+          "date": "2026-12-30",
+          "uniqueVisitors": 3
         }
       ],
-      "clones7Days": 11,
+      "clones7Days": 16,
       "uniqueClonersDaily7Days": [
-        {
-          "date": "2026-12-23",
-          "uniqueCloners": 0
-        },
         {
           "date": "2026-12-24",
           "uniqueCloners": 0
@@ -184,18 +180,22 @@
         {
           "date": "2026-12-29",
           "uniqueCloners": 1
+        },
+        {
+          "date": "2026-12-30",
+          "uniqueCloners": 3
         }
       ],
       "availableHistoryStart": "2026-09-10",
-      "availableHistoryEnd": "2026-12-30",
+      "availableHistoryEnd": "2026-12-31",
       "collectedAt": null,
       "dataFreshness": {
-        "asOf": "2026-12-30",
+        "asOf": "2026-12-31",
         "views": "current",
         "clones": "current"
       },
       "coverage": {
-        "observations": 112,
+        "observations": 113,
         "daysWithViews": 7,
         "daysWithClones": 7,
         "expectedDaysIn7DayWindow": 7,
@@ -219,21 +219,8 @@
         "resourceKey": "uxillary/font-size-tweak",
         "endpoint": "clones",
         "status": "success",
-        "lastAttemptAt": "2026-12-30T11:48:19.909Z",
-        "lastSuccessAt": "2026-12-30T11:48:19.909Z",
-        "lastFailureAt": null,
-        "lastObservationDate": "2026-12-29",
-        "errorCategory": null
-      },
-      {
-        "source": "github",
-        "resourceType": "repository",
-        "resourceId": "font-size-tweak-repo",
-        "resourceKey": "uxillary/font-size-tweak",
-        "endpoint": "repository",
-        "status": "success",
-        "lastAttemptAt": "2026-12-30T11:48:19.909Z",
-        "lastSuccessAt": "2026-12-30T11:48:19.909Z",
+        "lastAttemptAt": "2026-12-31T12:13:59.384Z",
+        "lastSuccessAt": "2026-12-31T12:13:59.384Z",
         "lastFailureAt": null,
         "lastObservationDate": "2026-12-30",
         "errorCategory": null
@@ -243,12 +230,25 @@
         "resourceType": "repository",
         "resourceId": "font-size-tweak-repo",
         "resourceKey": "uxillary/font-size-tweak",
+        "endpoint": "repository",
+        "status": "success",
+        "lastAttemptAt": "2026-12-31T12:13:59.384Z",
+        "lastSuccessAt": "2026-12-31T12:13:59.384Z",
+        "lastFailureAt": null,
+        "lastObservationDate": "2026-12-31",
+        "errorCategory": null
+      },
+      {
+        "source": "github",
+        "resourceType": "repository",
+        "resourceId": "font-size-tweak-repo",
+        "resourceKey": "uxillary/font-size-tweak",
         "endpoint": "views",
         "status": "success",
-        "lastAttemptAt": "2026-12-30T11:48:19.909Z",
-        "lastSuccessAt": "2026-12-30T11:48:19.909Z",
+        "lastAttemptAt": "2026-12-31T12:13:59.384Z",
+        "lastSuccessAt": "2026-12-31T12:13:59.384Z",
         "lastFailureAt": null,
-        "lastObservationDate": "2026-12-29",
+        "lastObservationDate": "2026-12-30",
         "errorCategory": null
       },
       {
@@ -258,21 +258,8 @@
         "resourceKey": "uxillary/maintenance-goblin",
         "endpoint": "clones",
         "status": "success",
-        "lastAttemptAt": "2026-12-30T11:48:19.909Z",
-        "lastSuccessAt": "2026-12-30T11:48:19.909Z",
-        "lastFailureAt": null,
-        "lastObservationDate": "2026-12-29",
-        "errorCategory": null
-      },
-      {
-        "source": "github",
-        "resourceType": "repository",
-        "resourceId": "maintenance-goblin-repo",
-        "resourceKey": "uxillary/maintenance-goblin",
-        "endpoint": "repository",
-        "status": "success",
-        "lastAttemptAt": "2026-12-30T11:48:19.909Z",
-        "lastSuccessAt": "2026-12-30T11:48:19.909Z",
+        "lastAttemptAt": "2026-12-31T12:13:59.384Z",
+        "lastSuccessAt": "2026-12-31T12:13:59.384Z",
         "lastFailureAt": null,
         "lastObservationDate": "2026-12-30",
         "errorCategory": null
@@ -282,12 +269,25 @@
         "resourceType": "repository",
         "resourceId": "maintenance-goblin-repo",
         "resourceKey": "uxillary/maintenance-goblin",
+        "endpoint": "repository",
+        "status": "success",
+        "lastAttemptAt": "2026-12-31T12:13:59.384Z",
+        "lastSuccessAt": "2026-12-31T12:13:59.384Z",
+        "lastFailureAt": null,
+        "lastObservationDate": "2026-12-31",
+        "errorCategory": null
+      },
+      {
+        "source": "github",
+        "resourceType": "repository",
+        "resourceId": "maintenance-goblin-repo",
+        "resourceKey": "uxillary/maintenance-goblin",
         "endpoint": "views",
         "status": "success",
-        "lastAttemptAt": "2026-12-30T11:48:19.909Z",
-        "lastSuccessAt": "2026-12-30T11:48:19.909Z",
+        "lastAttemptAt": "2026-12-31T12:13:59.384Z",
+        "lastSuccessAt": "2026-12-31T12:13:59.384Z",
         "lastFailureAt": null,
-        "lastObservationDate": "2026-12-29",
+        "lastObservationDate": "2026-12-30",
         "errorCategory": null
       }
     ]

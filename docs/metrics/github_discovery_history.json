@@ -1246,6 +1246,17 @@
     {
       "projectId": "font-size-tweak",
       "date": "2026-12-30",
+      "views": 13,
+      "uniqueVisitors": 7,
+      "clones": 6,
+      "uniqueCloners": 6,
+      "stars": 11,
+      "forks": 0,
+      "subscribers": 1
+    },
+    {
+      "projectId": "font-size-tweak",
+      "date": "2026-12-31",
       "views": null,
       "uniqueVisitors": null,
       "clones": null,
@@ -2478,6 +2489,17 @@
     {
       "projectId": "maintenance-goblin",
       "date": "2026-12-30",
+      "views": 6,
+      "uniqueVisitors": 3,
+      "clones": 5,
+      "uniqueCloners": 3,
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 1
+    },
+    {
+      "projectId": "maintenance-goblin",
+      "date": "2026-12-31",
       "views": null,
       "uniqueVisitors": null,
       "clones": null,
